@@ -11,6 +11,7 @@ repo_depends:
   - python-pyvcf3
 repo_makedepends:
   - python-biopython
+  - htslib
 update_on:
   - source: pypi
     pypi: pyfaidx
