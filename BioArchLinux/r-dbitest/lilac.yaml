@@ -5,6 +5,7 @@ maintainers:
 repo_depends:
 - r-blob
 - r-callr
+- r-cli
 - r-dbi
 - r-desc
 - r-hms

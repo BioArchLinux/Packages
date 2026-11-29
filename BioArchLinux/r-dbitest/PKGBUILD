@@ -12,6 +12,7 @@ license=('LGPL-2.1-or-later')
 depends=(
   r-blob
   r-callr
+  r-cli
   r-dbi
   r-desc
   r-hms
@@ -24,6 +25,7 @@ depends=(
   r-withr
 )
 optdepends=(
+  r-bit64
   r-clipr
   r-constructive
   r-debugme
