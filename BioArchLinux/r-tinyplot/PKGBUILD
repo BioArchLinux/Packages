@@ -1,7 +1,7 @@
 # Maintainer: Shun Wang <shuonwang [at] gmail [dot] com>
 
 _pkgname=tinyplot
-_pkgver=0.8.0
+_pkgver=0.8.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -22,8 +22,8 @@ optdepends=(
   r-knitr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('5df6658d81fbeb18a93b298f45ee9491')
-b2sums=('f196f4a5276be886d655123801243f5732db3da4dfe4fcdc236cafa55e388271205862120360b6492e4c3ff1da74481d8d7795ca8580ab865b55c1212c97075d')
+md5sums=('8deb2d750d7a3a17229f7894e7dd0f09')
+b2sums=('17fb9dc49276434fbeee1d7f693d0263998236e94e3d7a8b97b1ed74b03e6a70b3763713034c001c96108632b4bdc86625f014385da8be8c8979db203e49f88c')
 
 build() {
   mkdir build
