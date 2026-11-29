@@ -13,6 +13,7 @@ depends=(
   r-annotationfilter
   r-biobase
   r-biocgenerics
+  r-dplyr
   r-igraph
   r-iranges
   r-lazyeval
@@ -30,7 +31,6 @@ optdepends=(
   r-arrow
   r-biocstyle
   r-complexheatmap
-  r-dplyr
   r-dt
   r-ggplot2
   r-gplots
@@ -40,7 +40,6 @@ optdepends=(
   r-knitr
   r-limma
   r-matrixstats
-  r-msdata
   r-msdatahub
   r-norm
   r-pcamethods

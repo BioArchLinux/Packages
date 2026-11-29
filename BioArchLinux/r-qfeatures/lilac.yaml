@@ -6,6 +6,7 @@ repo_depends:
 - r-annotationfilter
 - r-biobase
 - r-biocgenerics
+- r-dplyr
 - r-igraph
 - r-iranges
 - r-lazyeval
