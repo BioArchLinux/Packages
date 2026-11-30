@@ -7,7 +7,6 @@ repo_depends:
 - r-complexheatmap
 - r-dplyr
 - r-forcats
-- r-ggbump
 - r-ggh4x
 - r-ggplot2
 - r-ggraph
