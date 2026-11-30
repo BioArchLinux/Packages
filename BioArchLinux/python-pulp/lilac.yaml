@@ -12,4 +12,5 @@ update_on:
 - source: github
   github: coin-or/pulp
   use_max_tag: true
+  include_regex: '^v(?:[0-2]|3\.[0-3])(?:\.\d+)*$'
   prefix: v
