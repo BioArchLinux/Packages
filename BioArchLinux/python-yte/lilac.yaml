@@ -6,7 +6,9 @@ repo_depends:
 - python-dpath
 - python-plac
 
-pre_build_script: update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
+pre_build_script: |
+  if _G.newver:
+    update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
 
 post_build: git_pkgbuild_commit
 
@@ -15,6 +17,3 @@ update_on:
   github: koesterlab/yte
   use_max_tag: true
   prefix: v
-- source: manual
-  manual: 1
-- alias: python

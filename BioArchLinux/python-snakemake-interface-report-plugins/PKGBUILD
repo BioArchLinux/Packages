@@ -1,16 +1,17 @@
 # Maintainer: Michael Schubert <mschu.dev at gmail> github.com/mschubert/PKGBUILDs
 pkgname=python-snakemake-interface-report-plugins
 _name=${pkgname#python-}
-pkgver=2.0.1
+pkgver=1.3.0
 pkgrel=1
 pkgdesc="The interface for Snakemake report plugins"
 arch=('any')
 url="https://github.com/snakemake/snakemake-interface-report-plugins"
 license=('MIT')
-depends=(python-snakemake-interface-common)
+depends=('python-snakemake-interface-common>=1.16.0'
+         'python-snakemake-interface-common<2.0.0')
 makedepends=(python-build python-installer python-wheel python-poetry-core python-setuptools)
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
-sha256sums=('ab625f6c63c274a9d06ccc398753f7d7c8be8429729b654c659a042240328b09')
+sha256sums=('a926dee1be31a20050272c64c03656975e7c3bc1a46885807c927d523ebf0b9c')
 
 build() {
     cd "$_name-$pkgver"

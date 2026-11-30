@@ -2,7 +2,12 @@ maintainers:
 - github: kashyapchhatbar
   email: kashyap.cc@gmail.com
 
-pre_build_script: update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
+repo_depends:
+- python-argparse_dataclass
+
+pre_build_script: |
+  if _G.newver:
+    update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
 
 post_build: git_pkgbuild_commit
 
@@ -11,6 +16,4 @@ update_on:
   github: snakemake/snakemake-interface-common
   use_max_tag: true
   prefix: v
-- source: manual
-  manual: 1
-- alias: python
+- include_regex: v1\..*
