@@ -10,13 +10,13 @@ repo_depends:
 - r-ggplot2
 - r-ggrepel
 - r-gridextra
-- r-gsignal
 - r-igraph
 - r-matrixstats
 - r-rarpack
 - r-rcolorbrewer
 - r-reshape2
 - r-rgl
+- r-rlang
 - r-tidyr
 update_on:
 - source: rpkgs
