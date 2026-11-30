@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=diffcyt
-_pkgver=1.32.1
+_pkgver=1.34.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -34,8 +34,8 @@ optdepends=(
   r-testthat
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('8c033efdf8109450dfa4eba1edfa8294')
-b2sums=('20bf8a0d71233caf74eae68e89fba234a825129660f0f3030ac8af41df806a8deeafab9ea4ac98bfdcd4b1c5ae5c782f49ad664a187052d00f66183ef5c5542f')
+md5sums=('88a2431fe5b7ab0363cfc81d661443bd')
+b2sums=('17995a9373874f76769612473ec50836e7acfd88fec78c6c9fa29167f64af57da6de505949ba64e3fc9fb69a245022ea625ca702097538a7c96edf12885ec4c9')
 
 build() {
   mkdir build
