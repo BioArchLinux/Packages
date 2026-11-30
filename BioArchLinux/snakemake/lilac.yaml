@@ -2,7 +2,9 @@ maintainers:
 - github: kashyapchhatbar
   email: kashyap.cc@gmail.com
 
-pre_build_script: update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
+pre_build_script: |
+  if _G.newver:
+    update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
 
 post_build: git_pkgbuild_commit
 
@@ -16,10 +18,10 @@ repo_depends:
 - python-snakemake-interface-executor-plugins
 - python-snakemake-interface-logger-plugins
 - python-snakemake-interface-report-plugins
+- python-snakemake-interface-scheduler-plugins
 - python-snakemake-interface-storage-plugins
 - python-throttler
 - python-yte
-- python-biopython
 - python-smart_open
 
 update_on:
@@ -27,6 +29,3 @@ update_on:
   github: snakemake/snakemake
   use_max_tag: true
   prefix: v
-- source: manual
-  manual: 1
-- alias: python

@@ -5,7 +5,9 @@ maintainers:
 repo_depends:
 - python-snakemake-interface-common
 
-pre_build_script: update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
+pre_build_script: |
+  if _G.newver:
+    update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
 
 post_build: git_pkgbuild_commit
 
@@ -14,6 +16,4 @@ update_on:
   github: snakemake/snakemake-interface-logger-plugins
   use_max_tag: true
   prefix: v
-- source: manual
-  manual: 1
-- alias: python
+  include_regex: v(?:1|2)\..*

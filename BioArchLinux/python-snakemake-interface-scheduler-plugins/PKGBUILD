@@ -1,0 +1,25 @@
+# Maintainer: Kashyap Chhatbar
+
+_name=snakemake-interface-scheduler-plugins
+pkgname=python-$_name
+pkgver=2.0.2
+pkgrel=2
+pkgdesc="Stable interface for interactions between Snakemake and its scheduler plugins"
+arch=('any')
+url="https://github.com/snakemake/$_name"
+license=('MIT')
+depends=('python-snakemake-interface-common>=1.20.1')
+makedepends=('python-build' 'python-hatchling' 'python-installer' 'python-wheel')
+source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
+sha256sums=('d582b20e8f963a70d917b4648802fcd058975b3062ab94d7c57134964fa4a747')
+
+build() {
+  cd "$_name-$pkgver"
+  python -m build --wheel --no-isolation
+}
+
+package() {
+  cd "$_name-$pkgver"
+  python -m installer --destdir="$pkgdir" dist/*.whl
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

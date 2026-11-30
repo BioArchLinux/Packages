@@ -2,13 +2,14 @@
 pkgname=python-snakemake-interface-common
 _name=${pkgname#python-}
 pkgver=1.24.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Common functions and classes for Snakemake and its plugins"
 arch=('any')
 url="https://github.com/snakemake/snakemake-interface-common"
 license=('MIT')
-makedepends=(python-build python-installer python-wheel python-poetry-core python-setuptools)
-depends=(python)
+depends=('python-argparse_dataclass>=2.0.0' 'python-configargparse>=1.7'
+         'python-packaging>=26.1')
+makedepends=(python-build python-installer python-setuptools python-wheel)
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
 sha256sums=('e3a0117f8afedd859d31ae6fc96086e735b09196e7f5612da332faff6dd50020')
 

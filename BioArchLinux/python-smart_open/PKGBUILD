@@ -3,8 +3,9 @@
 
 pkgname=python-smart_open
 _pkgname=smart_open
+epoch=1
 pkgver=7.7.1
-pkgrel=1
+pkgrel=3
 pkgdesc="Library for efficient streaming of very large files from/to S3, HDFS, WebHDFS, HTTP, or local (compressed) files"
 arch=('any')
 license=('MIT')
@@ -15,14 +16,15 @@ optdepends=("python-boto3: AWS support"
 	"python-paramiko: SSH support"
 	"python-zstandard: zstd support")
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools' 'python-setuptools-scm')
-provides=("python-smart-open")
+provides=("python-smart_open=7.7.1" "python-smart-open")
 conflicts=("python-smart-open")
 source=("${pkgname}-${pkgver}.tar.gz"::"https://github.com/RaRe-Technologies/${_pkgname}/archive/v${pkgver}.tar.gz")
-sha256sums=('a43c9e75c10944a2b9cee93bc3775b00d586d3c89575bcce0e672932b00707f1')
+sha512sums=('3a93543ba571ed4632f0d4396efabd1f69a13e29059a63292d01e687b7949db82bc2830350ea143c045798f7a03aac3bd13cc1c4cc1de0e15bf62eed978b5ba6')
 
 build() {
 	cd "${srcdir}/${_pkgname}-${pkgver}"
-	python -m build --wheel --no-isolation
+	SETUPTOOLS_SCM_PRETEND_VERSION_FOR_SMART_OPEN="$pkgver" \
+		python -m build --wheel --no-isolation
 }
 
 package() {
