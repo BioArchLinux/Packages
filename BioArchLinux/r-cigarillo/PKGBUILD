@@ -30,7 +30,7 @@ optdepends=(
 )
 
 source=(
-  "https://bioconductor.posit.co/packages/3.23/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
+  "https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
 )
 
 sha256sums=('38e618f95d321cc0b68b3aa65225384ee68ac8af51cc8cf3cf40bb878fd92c12')
