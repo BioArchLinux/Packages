@@ -15,6 +15,7 @@ depends=(
   r-ggplot2
   r-gtable
   r-lifecycle
+  r-marquee
   r-polyclip
   r-rcpp
   r-rcppeigen
