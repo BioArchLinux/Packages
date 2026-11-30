@@ -1,7 +1,7 @@
 # Maintainer: Pekka Ristola <pekkarr [at] protonmail [dot] com>
 
 _pkgname=gee
-_pkgver=4.13-30
+_pkgver=4.13-31
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -17,8 +17,8 @@ makedepends=(
   gcc-fortran
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('6a862f0bfd35281cf0a99165cc26cc70')
-b2sums=('1729b9ffdde6dde0459d0b3f6ee5c87308376cf07f3b89584196c82cf9946eb2c66a41327ba76f9f389d0da104d9090602da9daea8c21044acd610037539c10e')
+md5sums=('c91f3efff2a9e10a3a266816e8583db6')
+b2sums=('dd352292769a3757c9c1e66bac7522083c8d3459822ce9f61845ff057143d31f801f208f68f26380fa27a474ad593374c87e1014e85ca32d594292d3fafc7226')
 
 build() {
   mkdir build
