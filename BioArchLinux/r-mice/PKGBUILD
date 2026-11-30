@@ -13,13 +13,10 @@ license=('GPL-2.0-or-later')
 depends=(
   r-broom
   r-dplyr
-  r-glmnet
-  r-mitml
   r-rcpp
   r-tidyr
 )
 makedepends=(
-  r-cpp11
 )
 checkdepends=(
   r-testthat
@@ -28,13 +25,19 @@ optdepends=(
   r-broom.mixed
   r-furrr
   r-future
+  r-future.apply
+  r-glmnet
+  r-globals
   r-haven
+  r-kernlab
   r-knitr
   r-literanger
   r-lme4
   r-miceadds
+  r-mitml
   r-pan
   r-parallelly
+  r-progressr
   r-purrr
   r-randomforest
   r-ranger
