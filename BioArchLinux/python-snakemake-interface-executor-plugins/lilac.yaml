@@ -18,4 +18,4 @@ update_on:
   github: snakemake/snakemake-interface-executor-plugins
   use_max_tag: true
   prefix: v
-- include_regex: v9\..*
+  include_regex: v9\..*

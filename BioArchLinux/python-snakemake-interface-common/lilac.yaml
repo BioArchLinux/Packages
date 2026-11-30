@@ -16,4 +16,4 @@ update_on:
   github: snakemake/snakemake-interface-common
   use_max_tag: true
   prefix: v
-- include_regex: v1\..*
+  include_regex: v1\..*

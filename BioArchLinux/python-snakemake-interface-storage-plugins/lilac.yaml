@@ -18,4 +18,4 @@ update_on:
   github: snakemake/snakemake-interface-storage-plugins
   use_max_tag: true
   prefix: v
-- include_regex: v4\..*
+  include_regex: v4\..*
