@@ -1,0 +1,23 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- r-cli
+- r-glue
+- r-jpeg
+- r-lifecycle
+- r-png
+- r-rlang
+- r-s7
+- r-systemfonts
+- r-textshaping
+- r-vctrs
+repo_makedepends:
+- r-cpp11
+update_on:
+- source: rpkgs
+  pkgname: marquee
+  repo: cran
+  md5: true
+- alias: r
