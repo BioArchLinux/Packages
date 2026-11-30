@@ -25,6 +25,7 @@ depends=(
   r-tidyr
   r-tidytree
   r-treeio
+  r-treelayout
   r-yulab.utils
 )
 optdepends=(

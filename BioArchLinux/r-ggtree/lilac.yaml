@@ -17,6 +17,7 @@ repo_depends:
 - r-tidyr
 - r-tidytree
 - r-treeio
+- r-treelayout
 - r-yulab.utils
 update_on:
 - regex: ggtree_([\d._-]+).tar.gz
