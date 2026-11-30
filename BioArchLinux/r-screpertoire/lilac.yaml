@@ -4,7 +4,6 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-dplyr
-- r-evmix
 - r-ggalluvial
 - r-ggdendro
 - r-ggplot2
@@ -23,6 +22,7 @@ repo_depends:
 - r-lifecycle
 - r-purrr
 - r-immapex
+- r-biocparallel
 update_on:
 - source: rpkgs
   pkgname: scRepertoire
