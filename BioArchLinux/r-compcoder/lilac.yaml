@@ -13,13 +13,13 @@ repo_depends:
 - r-limma
 - r-markdown
 - r-matrixstats
-- r-modeest
 - r-phylolm
 - r-rmarkdown
 - r-rocr
 - r-shiny
 - r-shinydashboard
 - r-sm
+- r-statip
 - r-stringr
 - r-vioplot
 repo_makedepends:
