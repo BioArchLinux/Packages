@@ -4,8 +4,8 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-biocgenerics
+- r-cigarillo
 - r-dplyr
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicranges
 - r-ggplot2
@@ -17,6 +17,7 @@ repo_depends:
 - r-rsamtools
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-summarizedexperiment
 - r-tfbstools
 update_on:
