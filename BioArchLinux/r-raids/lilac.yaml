@@ -5,19 +5,24 @@ maintainers:
 repo_depends:
 - r-annotationdbi
 - r-annotationfilter
+- r-biocparallel
 - r-bsgenome
+- r-bsgenome.hsapiens.ucsc.hg38
 - r-dplyr
 - r-ensembldb
 - r-gdsfmt
 - r-genesis
+- r-genio
 - r-genomicranges
 - r-ggplot2
 - r-iranges
 - r-matrixgenerics
+- r-philentropy
 - r-proc
 - r-rlang
 - r-rsamtools
 - r-s4vectors
+- r-seqinfo
 - r-snprelate
 - r-stringr
 - r-variantannotation
