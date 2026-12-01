@@ -8,7 +8,7 @@ pkgrel=10
 pkgdesc="Plot a Correlogram"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
-license=('GPL-3.0-only')
+license=('MIT')
 depends=(
   r
 )
