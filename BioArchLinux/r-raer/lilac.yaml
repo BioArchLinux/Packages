@@ -16,6 +16,7 @@ repo_depends:
 - r-rsamtools
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-singlecellexperiment
 - r-summarizedexperiment
 repo_makedepends:
