@@ -1,9 +1,9 @@
 # Maintainer: Christos Longros <chris.longros@gmail.com>
 _pkgname=brms
-_pkgver=2.23.0
+_pkgver=2.24.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=3
+pkgrel=1
 pkgdesc="Bayesian Regression Models using 'Stan'"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -28,40 +28,41 @@ depends=(
   r-rstantools
 )
 optdepends=(
-  r-emmeans
-  r-cmdstanr
-  r-projpred
-  r-priorsense
-  r-shinystan
-  r-splines2
-  r-rwiener
-  r-rtdists
-  r-extradistr
-  r-processx
-  r-mice
-  r-spdep
-  r-mnormt
-  r-lme4
-  r-mcmcglmm
   r-ape
   r-arm
-  r-statmod
-  r-digest
-  r-diffobj
   r-betareg
-  r-r.rsp
-  r-gtable
-  r-shiny
-  r-knitr
-  r-rmarkdown
-  r-ragg
+  r-cmdstanr
   r-colorspace
-  r-mirai
+  r-diffobj
+  r-digest
+  r-emmeans
+  r-extradistr
   r-future.mirai
+  r-gtable
+  r-knitr
+  r-lme4
+  r-mcmcglmm
+  r-mice
+  r-mirai
+  r-mnormt
+  r-priorsense
+  r-processx
+  r-projpred
+  r-r.rsp
+  r-ragg
+  r-rmarkdown
+  r-rtdists
+  r-rwiener
+  r-shiny
+  r-shinystan
+  r-spdep
+  r-splines2
+  r-stanli
+  r-statmod
   r-testthat
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('e590eda39674cccda783081afb1c27b3')
+md5sums=('87e2a892dd729782f0f62974e9d4289a')
 build() {
   mkdir build
   R CMD INSTALL -l build "$_pkgname"
