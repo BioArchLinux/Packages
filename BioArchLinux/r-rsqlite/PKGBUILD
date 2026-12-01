@@ -2,7 +2,7 @@
 # Contributor: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=RSQLite
-_pkgver=3.53.3
+_pkgver=3.54.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -45,8 +45,8 @@ optdepends=(
   r-xml2
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('82267c88d52a98b0a3b988bc63d4fefd')
-b2sums=('219976da99c753fd2b59bf96d856f2ce629f4bf7ef39e420cb96232aa95bff5b180490e7a12111e39f1dddf261415b49dcf1594bd411483efba493a06ee4a1ef')
+md5sums=('f173842da4ab0f5fb9099a3fa60b41ce')
+b2sums=('5aa6d91355e0b48128bacd62a7f35ea59ab983f9176343b6d3246ec50a15d139562ddee99fcc2a64074c9ce912e0464fc4c9d3276355825cafb9e35d46c65107')
 
 prepare() {
   cd "$_pkgname/src"
