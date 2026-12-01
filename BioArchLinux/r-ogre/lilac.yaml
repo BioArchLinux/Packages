@@ -14,6 +14,7 @@ repo_depends:
 - r-iranges
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-shiny
 - r-shinybs
 - r-shinydashboard
