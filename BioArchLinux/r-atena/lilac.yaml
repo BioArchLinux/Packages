@@ -6,6 +6,7 @@ repo_depends:
 - r-annotationhub
 - r-biocgenerics
 - r-biocparallel
+- r-cigarillo
 - r-cli
 - r-genomeinfodb
 - r-genomicalignments
@@ -16,6 +17,7 @@ repo_depends:
 - r-matrixstats
 - r-rsamtools
 - r-s4vectors
+- r-seqinfo
 - r-sparsematrixstats
 - r-squarem
 - r-summarizedexperiment

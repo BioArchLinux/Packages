@@ -13,6 +13,7 @@ depends=(
   r-annotationhub
   r-biocgenerics
   r-biocparallel
+  r-cigarillo
   r-cli
   r-genomeinfodb
   r-genomicalignments
