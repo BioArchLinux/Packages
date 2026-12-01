@@ -17,6 +17,7 @@ depends=(
   r-circlize
   r-complexheatmap
   r-cowplot
+  r-dplyr
   r-dt
   r-edger
   r-experimenthub
@@ -27,6 +28,7 @@ depends=(
   r-jsonlite
   r-limma
   r-magick
+  r-markdown
   r-matrixgenerics
   r-paletteer
   r-plotly
@@ -34,7 +36,9 @@ depends=(
   r-rlang
   r-rtracklayer
   r-s4vectors
+  r-scales
   r-scater
+  r-scrapper
   r-scuttle
   r-sessioninfo
   r-shiny
@@ -45,7 +49,6 @@ depends=(
   r-summarizedexperiment
   r-tibble
   r-viridislite
-  r-dplyr
 )
 checkdepends=(
   r-testthat
@@ -56,12 +59,14 @@ optdepends=(
   r-covr
   r-dropletutils
   r-here
+  r-htmltools
   r-knitr
   r-lobstr
   r-rcolorbrewer
   r-refmanager
   r-rmarkdown
   r-testthat
+  r-xml2
 )
 source=("https://bioconductor.org/packages/release/data/experiment/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
         "fix-tests.patch")

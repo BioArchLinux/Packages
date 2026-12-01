@@ -39,6 +39,9 @@ repo_depends:
 - r-tibble
 - r-viridislite
 - r-dplyr
+- r-markdown
+- r-scales
+- r-scrapper
 repo_makedepends:
 - r-testthat
 update_on:
