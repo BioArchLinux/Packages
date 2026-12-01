@@ -7,10 +7,10 @@ repo_depends:
 - r-demuxmix
 - r-dplyr
 - r-ensembldb
-- r-genomeinfodb
 - r-iranges
 - r-kernelknn
 - r-matrixgenerics
+- r-seqinfo
 - r-singlecellexperiment
 - r-summarizedexperiment
 - r-variantannotation

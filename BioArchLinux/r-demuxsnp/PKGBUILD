@@ -32,6 +32,7 @@ optdepends=(
   r-complexheatmap
   r-dittoseq
   r-ensdb.hsapiens.v86
+  r-fitdistrplus
   r-ggpubr
   r-knitr
   r-refmanager
