@@ -5,7 +5,7 @@ _pkgver=2.8.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
-pkgdesc="Easy single cell analysis platform for enrichment"
+pkgdesc="Easy single-cell analysis platform for enrichment"
 arch=(any)
 url="https://bioconductor.org/packages/$_pkgname"
 license=('MIT')
@@ -33,12 +33,15 @@ optdepends=(
   r-knitr
   r-msigdb
   r-patchwork
+  r-plaid
   r-rlang
   r-rmarkdown
+  r-s4vectors
   r-scran
   r-seurat
   r-seuratobject
   r-singlecellexperiment
+  r-spatialexperiment
   r-spelling
   r-stringr
   r-testthat
