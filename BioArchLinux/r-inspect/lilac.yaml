@@ -8,7 +8,6 @@ repo_depends:
 - r-biocparallel
 - r-deseq2
 - r-desolve
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicfeatures
 - r-genomicranges
@@ -20,6 +19,7 @@ repo_depends:
 - r-rsamtools
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-shiny
 - r-summarizedexperiment
 - r-txdb.mmusculus.ucsc.mm9.knowngene
