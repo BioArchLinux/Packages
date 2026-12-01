@@ -4,15 +4,16 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-biocgenerics
-- r-genomeinfodb
 - r-genomicranges
 - r-ggplot2
 - r-gviz
 - r-iranges
+- r-lifecycle
 - r-matrixgenerics
 - r-rlang
 - r-rsamtools
 - r-s4vectors
+- r-seqinfo
 - r-variantannotation
 repo_makedepends:
 - r-testthat
