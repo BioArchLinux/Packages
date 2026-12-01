@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=ShortRead
-_pkgver=1.70.0
+_pkgver=1.72.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -38,8 +38,8 @@ optdepends=(
   r-yeastnagalakshmi
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('856d3095a8ffbcfcbd0ac30436d46b90')
-b2sums=('4d5a3ee64f28cd198596017ed8fbcb04f815a65608a666ea194908a3ebfcbc2c06cb437cba92fc2a5d423f5ff0be31be29b896b841136802239218f9bd69217c')
+md5sums=('bb4cf3fc54bc65a400e246b43c04da5a')
+b2sums=('80af95b43ac4e719943f10066fa2a20a182a0bc983ef71634d1a317e1f0b91d0290c7c8ede502529d8ddfa01cf24d6283e50402ff2d8d6dd1cbf578b90e32597')
 
 build() {
   mkdir build
