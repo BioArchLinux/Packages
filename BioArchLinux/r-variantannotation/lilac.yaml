@@ -8,8 +8,8 @@ repo_depends:
 - r-biocgenerics
 - r-biostrings
 - r-bsgenome
+- r-curl
 - r-dbi
-- r-genomeinfodb
 - r-genomicfeatures
 - r-genomicranges
 - r-iranges
@@ -17,6 +17,7 @@ repo_depends:
 - r-rsamtools
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-summarizedexperiment
 - r-xvector
 repo_makedepends:
