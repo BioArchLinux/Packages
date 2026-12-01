@@ -7,7 +7,6 @@ repo_depends:
 - r-biocgenerics
 - r-biocparallel
 - r-biostrings
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicranges
 - r-hwriter
@@ -16,6 +15,7 @@ repo_depends:
 - r-pwalign
 - r-rsamtools
 - r-s4vectors
+- r-seqinfo
 repo_makedepends:
 - r-rhtslib
 - r-xvector
