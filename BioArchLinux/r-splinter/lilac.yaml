@@ -6,7 +6,6 @@ repo_depends:
 - r-biomart
 - r-biostrings
 - r-bsgenome.mmusculus.ucsc.mm9
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicfeatures
 - r-genomicranges
@@ -17,6 +16,7 @@ repo_depends:
 - r-plyr
 - r-pwalign
 - r-s4vectors
+- r-seqinfo
 - r-seqlogo
 - r-stringr
 update_on:
