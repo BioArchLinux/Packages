@@ -1,10 +1,10 @@
 # Maintainer: Guoyi Zhang
 
 _pkgname=cigarillo
-_pkgver=1.2.1
+_pkgver=1.4.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=3
+pkgrel=4
 pkgdesc="Efficient manipulation of CIGAR strings"
 arch=('x86_64')
 url="https://bioconductor.org/packages/$_pkgname"
@@ -33,7 +33,7 @@ source=(
   "https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
 )
 
-sha256sums=('38e618f95d321cc0b68b3aa65225384ee68ac8af51cc8cf3cf40bb878fd92c12')
+sha256sums=('ce0f557b6685b51308c218e9634adf4d3443d5f80cb0b4bb575da02c969c2297')
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
 }
