@@ -5,8 +5,8 @@ maintainers:
 repo_depends:
 - r-clusterprofiler
 - r-goprofiles
-- r-org.hs.eg.db
 - r-stringr
+- r-withr
 update_on:
 - source: rpkgs
   pkgname: goSorensen

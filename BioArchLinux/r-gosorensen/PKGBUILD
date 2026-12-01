@@ -12,37 +12,39 @@ license=('GPL-3.0-only')
 depends=(
   r-clusterprofiler
   r-goprofiles
-  r-org.hs.eg.db
   r-stringr
+  r-withr
 )
 
 optdepends=(
-  r-biocstyle
-  r-knitr
-  r-rmarkdown
+  r-annotationdbi
   r-biocmanager
-  r-org.at.tair.db
+  r-biocstyle
+  r-dt
+  r-ggplot2
+  r-ggrepel
+  r-go.db
+  r-knitr
+  r-magick
   r-org.ag.eg.db
+  r-org.at.tair.db
   r-org.bt.eg.db
   r-org.ce.eg.db
   r-org.cf.eg.db
   r-org.dm.eg.db
   r-org.dr.eg.db
-  r-org.ecsakai.eg.db
   r-org.eck12.eg.db
+  r-org.ecsakai.eg.db
   r-org.gg.eg.db
+  r-org.hs.eg.db
   r-org.mm.eg.db
   r-org.mmu.eg.db
+  r-org.pt.eg.db
   r-org.rn.eg.db
   r-org.sc.sgd.db
   r-org.ss.eg.db
-  r-org.pt.eg.db
   r-org.xl.eg.db
-  r-dt
-  r-ggplot2
-  r-ggrepel
-  r-go.db
-  r-magick
+  r-rmarkdown
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('0db3f01975cc5c46cd233ea5f8beb362')
