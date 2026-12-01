@@ -14,7 +14,6 @@ repo_depends:
 - r-rcolorbrewer
 - r-rcpp
 - r-rlang
-- r-rtracklayer
 repo_makedepends:
 - r-testthat
 - r-xml2
