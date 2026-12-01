@@ -10,10 +10,11 @@ arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
 license=('MIT')
 depends=(
-  r
+  r-ellipse
 )
 optdepends=(
   r-gridbase
+  r-hexbin
   r-knitr
   r-psych
   r-rmarkdown
