@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=SPLINTER
-_pkgver=1.38.0
+_pkgver=1.39.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -34,8 +34,8 @@ optdepends=(
   r-txdbmaker
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('39ee0e51178a2dacb3e4aceb40a1cf9b')
-b2sums=('dd9fceb269bf7516e1d75face297ff7df6c7fa91979dd16a55030035a181407d4861a20433d37b78f3e97202e6abd9e20468de83087b48a98788a6be46c67984')
+md5sums=('7399eac9aada5166916ee770e16a1e66')
+b2sums=('758277c5ed26b2db0a0891fe1bf06422e827c586641afc685a8fc19111769ce26890deb80c9452311d791760d36fab44b955ac56d7848995acc928a19e0e765f')
 
 build() {
   mkdir build
