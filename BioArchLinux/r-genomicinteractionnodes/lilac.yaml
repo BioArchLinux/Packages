@@ -4,7 +4,6 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-annotationdbi
-- r-genomeinfodb
 - r-genomicfeatures
 - r-genomicranges
 - r-go.db
@@ -12,6 +11,7 @@ repo_depends:
 - r-iranges
 - r-rbgl
 - r-s4vectors
+- r-seqinfo
 repo_makedepends:
 - r-org.hs.eg.db
 - r-testthat
