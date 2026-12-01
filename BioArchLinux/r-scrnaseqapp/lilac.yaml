@@ -48,6 +48,9 @@ repo_depends:
 - r-xfun
 - r-xml2
 - r-colourpicker
+- r-biocgenerics
+- r-markdown
+- r-promises
 repo_makedepends:
 - r-testthat
 update_on:

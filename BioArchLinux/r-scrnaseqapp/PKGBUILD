@@ -11,8 +11,10 @@ url="https://bioconductor.org/packages/$_pkgname"
 license=('GPL-3.0-only')
 depends=(
   r-bibtex
+  r-biocgenerics
   r-bslib
   r-circlize
+  r-colourpicker
   r-complexheatmap
   r-data.table
   r-dbi
@@ -32,8 +34,10 @@ depends=(
   r-iranges
   r-jsonlite
   r-magrittr
+  r-markdown
   r-patchwork
   r-plotly
+  r-promises
   r-rcolorbrewer
   r-refmanager
   r-reshape2
@@ -54,7 +58,6 @@ depends=(
   r-sortable
   r-xfun
   r-xml2
-  r-colourpicker
 )
 checkdepends=(
   r-testthat
