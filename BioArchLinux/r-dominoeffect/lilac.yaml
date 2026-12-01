@@ -7,10 +7,10 @@ repo_depends:
 - r-biomart
 - r-biostrings
 - r-data.table
-- r-genomeinfodb
 - r-genomicranges
 - r-iranges
 - r-pwalign
+- r-seqinfo
 - r-summarizedexperiment
 - r-variantannotation
 update_on:
