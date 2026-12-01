@@ -7,7 +7,6 @@ repo_depends:
 - r-biocio
 - r-biostrings
 - r-curl
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicranges
 - r-httr
@@ -15,6 +14,7 @@ repo_depends:
 - r-restfulr
 - r-rsamtools
 - r-s4vectors
+- r-seqinfo
 - r-xml
 - r-xvector
 update_on:
