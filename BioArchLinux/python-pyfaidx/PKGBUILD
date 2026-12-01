@@ -3,7 +3,7 @@
 
 pkgname=python-pyfaidx
 _name=pyfaidx
-pkgver=0.9.3
+pkgver=0.9.4
 pkgrel=1
 pkgdesc="Efficient pythonic random access to fasta subsequences."
 arch=("any")
@@ -38,7 +38,7 @@ source=(
   "${pkgname}-Anomala_cuprea_entomopoxvirus.faa.gz::https://github.com/user-attachments/files/22107565/Anomala_cuprea_entomopoxvirus.faa.gz"
 )
 
-sha256sums=('00e9f09ae865d93c4155fc45ea6b64b2786db8f176abf73ce61a888f931b4665'
+sha256sums=('a6c28e2e4c70620a6b29e221916a3342baf1fd8bf7ee0b7f815ad44956698fcd'
             '70671d3d9bae6d93da94f2fdc973036aba9587472723b274fdc6fb9d009aa8d9'
             '7ab88152e6be7bb6ff59f01ab6dab2c16fd4e12486ea9ca53a89054e32f2c388')
 
