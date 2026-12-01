@@ -6,8 +6,8 @@ repo_depends:
 - r-annotate
 - r-biocgenerics
 - r-biostrings
+- r-cigarillo
 - r-dbi
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicranges
 - r-ggplot2
@@ -22,6 +22,7 @@ repo_depends:
 - r-rsqlite
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-xvector
 update_on:
 - source: rpkgs
