@@ -4,27 +4,22 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-biocparallel
-- r-concaveman
 - r-data.table
 - r-dplyr
 - r-edger
 - r-ggplot2
 - r-limma
-- r-magrittr
-- r-plotly
-- r-purrr
 - r-ranger
-- r-s4vectors
+- r-rcpp
+- r-rhpcblasctl
 - r-singlecellexperiment
 - r-spatialexperiment
-- r-spatstat.explore
 - r-spatstat.geom
+- r-spicyr
 - r-stringr
 - r-summarizedexperiment
 - r-tibble
 - r-tidyr
-- r-tidyselect
-- r-treekor
 repo_makedepends:
 - r-testthat
 update_on:
