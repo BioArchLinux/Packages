@@ -7,12 +7,12 @@ repo_depends:
 - r-biocio
 - r-biocparallel
 - r-dplyr
-- r-genomeinfodb
 - r-genomicranges
 - r-interactionset
 - r-iranges
 - r-rhdf5
 - r-s4vectors
+- r-seqinfo
 - r-strawr
 - r-vroom
 repo_makedepends:
