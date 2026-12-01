@@ -16,7 +16,6 @@ repo_depends:
 - r-seqinr
 - r-shortread
 - r-stringr
-- r-zlibbioc
 repo_makedepends:
 - r-bh
 - r-testthat
