@@ -10,10 +10,9 @@ arch=(any)
 url="https://bioconductor.org/packages/$_pkgname"
 license=('MIT')
 depends=(
-  r-dplyr
   r-genomicranges
   r-pcatools
-  r-tibble
+  r-rmtstat
 )
 checkdepends=(
   r-rmtstat
@@ -21,12 +20,15 @@ checkdepends=(
 )
 optdepends=(
   r-biocstyle
+  r-dplyr
+  r-genomicfeatures
   r-iranges
   r-knitr
+  r-minfi
   r-minfidata
   r-rmarkdown
-  r-rmtstat
   r-testthat
+  r-tibble
   r-tidyr
   r-txdb.hsapiens.ucsc.hg19.knowngene
 )
