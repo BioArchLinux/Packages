@@ -2,7 +2,7 @@
 # Contributor: rpkak <rpkak@users.noreply.github.com>
 
 pkgname=libblake3
-pkgver=1.8.8
+pkgver=1.8.9
 pkgrel=1
 pkgdesc="the C implementation of the BLAKE3 cryptographic hash function"
 arch=(x86_64)
@@ -15,7 +15,7 @@ makedepends=(
   cmake
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
-sha256sums=('a5b927e875e16ebe76bacc1961107d2135637aab39ef227006fea27634e94cfe')
+sha256sums=('e5c4e4cc0cf38530aa34ed9db3579e0bcfb8a130029f724196a7e8ec9be69748')
 
 build() {
   cmake -B build -S "BLAKE3-$pkgver/c" \
