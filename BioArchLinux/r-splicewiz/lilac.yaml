@@ -47,6 +47,7 @@ repo_depends:
 - r-stringi
 - r-summarizedexperiment
 - r-httr
+- r-h5mread
 repo_makedepends:
 - r-rcppprogress
 - r-rsubread
