@@ -8,7 +8,6 @@ repo_depends:
 - r-bsgenome
 - r-crisprseek
 - r-data.table
-- r-genomeinfodb
 - r-genomicfeatures
 - r-genomicranges
 - r-ggplot2
@@ -18,6 +17,7 @@ repo_depends:
 - r-rbowtie
 - r-reticulate
 - r-rtracklayer
+- r-seqinfo
 - r-stringi
 - r-tidyr
 - r-tidyselect
