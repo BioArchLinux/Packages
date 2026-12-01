@@ -20,6 +20,7 @@ depends=(
   r-mclustcomp
   r-patchwork
   r-readr
+  r-rjson
   r-rlang
   r-ruv
   r-ruvseq
