@@ -4,33 +4,12 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-biocparallel
-- r-classifyr
-- r-cli
-- r-concaveman
-- r-data.table
-- r-dplyr
-- r-ggforce
 - r-ggplot2
-- r-lmertest
-- r-magrittr
-- r-pheatmap
-- r-rlang
 - r-s4vectors
-- r-scam
-- r-singlecellexperiment
-- r-spatialexperiment
-- r-spatstat.explore
-- r-spatstat.geom
-- r-summarizedexperiment
-- r-tibble
-- r-tidyr
-- r-ggthemes
-- r-coxme
-- r-lifecycle
-- r-ggh4x
-- r-ggnewscale
-- r-simpleseg
-- r-scales
+- r-rcpp
+- r-rhpcblasctl
+repo_makedepends:
+- r-rcppeigen
 update_on:
 - source: rpkgs
   pkgname: spicyR
