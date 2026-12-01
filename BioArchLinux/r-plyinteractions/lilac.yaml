@@ -5,13 +5,13 @@ maintainers:
 repo_depends:
 - r-biocgenerics
 - r-dplyr
-- r-genomeinfodb
 - r-genomicranges
 - r-interactionset
 - r-iranges
 - r-plyranges
 - r-rlang
 - r-s4vectors
+- r-seqinfo
 - r-tibble
 - r-tidyselect
 repo_makedepends:
