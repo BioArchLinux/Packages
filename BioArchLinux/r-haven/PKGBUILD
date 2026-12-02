@@ -19,8 +19,8 @@ depends=(
   r-forcats
   r-hms
   r-lifecycle
-  r-readr
   r-rlang
+  r-s7
   r-tibble
   r-tidyselect
   r-vctrs
@@ -34,7 +34,6 @@ checkdepends=(
 )
 optdepends=(
   r-covr
-  r-crayon
   r-fs
   r-knitr
   r-pillar

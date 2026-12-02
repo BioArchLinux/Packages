@@ -7,8 +7,8 @@ repo_depends:
 - r-forcats
 - r-hms
 - r-lifecycle
-- r-readr
 - r-rlang
+- r-s7
 - r-tibble
 - r-tidyselect
 - r-vctrs
