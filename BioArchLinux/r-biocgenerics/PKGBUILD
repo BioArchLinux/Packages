@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=BiocGenerics
-_pkgver=0.60.0
+_pkgver=0.60.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -37,8 +37,8 @@ optdepends=(
   r-zarrarray
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('43ed232e58d239d7841e93b8755063fb')
-b2sums=('37c00c1cf718aa7276e7f7a278c1f2a128719864301bba4b268aad8a5332a7da0db38f0a5f2b02ab9f0a5ae9c07011b44209c89af39e752bf0022a2fecd22303')
+md5sums=('203ca0ce6dbf90e95a1d529f7a1f04c5')
+b2sums=('16077c0031288022104cd0171d77c319db6d1a9d76d321d726134bf52993a5713a199cbef5eb111ef0cd82887b5470023752f6db34c34a740dcca53c2eb012cb')
 
 build() {
   mkdir build
