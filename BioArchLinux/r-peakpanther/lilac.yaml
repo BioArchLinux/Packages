@@ -3,10 +3,9 @@ maintainers:
 - github: starsareintherose
   email: kuoi@bioarchlinux.org
 repo_depends:
+- r-biocparallel
 - r-bslib
-- r-doparallel
 - r-dt
-- r-foreach
 - r-ggplot2
 - r-gridextra
 - r-lubridate
