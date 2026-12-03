@@ -1,10 +1,10 @@
 # Maintainer: Boris Shor <boris@bshor.com>
 
 _pkgname=ggeffects
-_pkgver=2.3.2
+_pkgver=2.4.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=2
+pkgrel=1
 pkgdesc="Create Tidy Data Frames of Marginal Effects for 'ggplot' from Model Outputs"
 arch=(any)
 url="https://cran.r-project.org/package=${_pkgname}"
@@ -86,8 +86,8 @@ optdepends=(
   r-withr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('8f532d73707e4827f07c50312e769bec')
-b2sums=('e08aef006871e7e36b1276fbcf3e43f86e39474f046bf78e044999b57fdf9025b675acdefbf4635a7e1a8e250757c29bdfb8b7ceae3bd9c5259f2b1376d6f885')
+md5sums=('861409f8189515fe3a61431bc4a0392a')
+b2sums=('72dae2370486da95ed30b3126f2d037fe811e45cba9801b9917e75f93ffd76b25369e78ad6fd1b894e4fabdb46af016355a2959e1679c35db5656385ab61dd36')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
