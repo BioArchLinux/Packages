@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=Biobase
-_pkgver=2.74.0
+_pkgver=2.74.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -22,8 +22,8 @@ optdepends=(
   r-tkwidgets
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('6d08ba7113681e458f1a9bd2ab3b30dd')
-b2sums=('09f07c3d95287fef20d2f8d59d420a6a751fd5786e0960fe6f8998545611e4ccc2117e4272fe12873198c748a5043cbf3a0478ddbb455cab9ba03aa8d290f0cb')
+md5sums=('cf3cad98d1cdf90e6c7e4720f02f1933')
+b2sums=('b86fa150deb94d428754c62aac9d21ff9bb7ba8bb75d2f817b7c33b14e758ae5154c60fe008acdabe0e75918225ed0a353a42efbefc0abd66d144c95b59e4da5')
 
 build() {
   mkdir build
