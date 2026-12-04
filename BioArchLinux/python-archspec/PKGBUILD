@@ -3,7 +3,7 @@
 pkgbase='python-archspec'
 pkgname=('python-archspec')
 _module='archspec'
-pkgver=0.2.8
+pkgver=0.2.9
 pkgrel=1
 pkgdesc="A library for detecting, labeling, and reasoning about microarchitectures"
 url="https://github.com/archspec/archspec"
@@ -14,7 +14,7 @@ makedepends=('cython' 'python-build' 'python-installer' 'python-wheel' 'python-p
 license=('MIT')
 arch=('any')
 source=("https://files.pythonhosted.org/packages/source/${_module::1}/$_module/$_module-$pkgver.tar.gz")
-sha256sums=('a40da17bcc6e9bb5036c1a88720457dc0967e9b353faa4f79d32bc7e55516994')
+sha256sums=('7c04c60bcc9b1958124e23c82d118b262ab27ca3d1f07ff8cacb39b0c59e8058')
 
 build() {
     cd "${srcdir}/${_module}-${pkgver}"
