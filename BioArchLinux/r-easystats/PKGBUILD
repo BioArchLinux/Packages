@@ -1,10 +1,10 @@
 # Maintainer: Boris Shor <boris@bshor.com>
 
 _pkgname=easystats
-_pkgver=0.7.6
+_pkgver=0.7.7
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=2
+pkgrel=1
 pkgdesc="Framework for Easy Statistical Modeling, Visualization, and Reporting"
 arch=(any)
 url="https://easystats.github.io/easystats/"
@@ -31,6 +31,7 @@ optdepends=(
   r-formula
   r-ggplot2
   r-glmmtmb
+  r-gt
   r-httr
   r-jsonlite
   r-knitr
@@ -45,8 +46,8 @@ optdepends=(
   r-xml2
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('a4175a8ae25b8483b355ffd5faee6569')
-b2sums=('58edfeeb31d6d91c8976af0f034eb92f9971b0fb75b58709f40eb64732f64a113f5121c442f3db92730e9aeb5bafecb87bf1036395ec9a98bb42881f67458c3c')
+md5sums=('f031da85ef4a3791eb94198b72282ced')
+b2sums=('3c2ae459e1d70f1169c9af16883308434cd2bda083bd6fbf2b5b3d5eca6eef213d700fe16aa9df00e3995d97a8a2709220d171b25d76c927c4739c3eda5723d9')
 
 build() {
   mkdir build
