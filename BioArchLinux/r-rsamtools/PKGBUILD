@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=Rsamtools
-_pkgver=2.30.0
+_pkgver=2.30.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -41,8 +41,8 @@ optdepends=(
   r-variantannotation
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('efc207791308f028bc0b3b1b7f0f15de')
-b2sums=('3fa46c6ae98dc33db6f1e995f71485c5ec6d99d30a41301bd4252f9a4fe9c4bbc32aeac4feea60563d8c3dc4e8908cfa30559457124f3df86be76a4be984b31c')
+md5sums=('ff4e73e11e9f19b4c56a67c8dd59f890')
+b2sums=('bcfb5468c0a7c442a2ddecefed018d6981da573857b97ebb222ee98d871a3aed999f732b70ab309d8ebc12dda7a3c978ed6e7e9770362cc34bf94f5999348d22')
 
 build() {
   mkdir build
