@@ -1,7 +1,7 @@
 # Maintainer: Mark Wagie <mark dot wagie at proton dot me>
 pkgname=python-types-setuptools
 _name=${pkgname#python-}
-pkgver=84.2.0.20261122
+pkgver=84.2.0.20261204
 pkgrel=1
 pkgdesc="Typing stubs for setuptools"
 arch=('any')
@@ -10,7 +10,7 @@ license=('Apache-2.0')
 depends=('python' 'python-types-docutils')
 makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 source=("https://files.pythonhosted.org/packages/source/${_name::1}/${_name//-/_}/${_name//-/_}-$pkgver.tar.gz")
-sha256sums=('5c513edc18ac4e5feb11204c379e15c26b849127f569e8d5284e380986cbdcc8')
+sha256sums=('3965c19fe0184d73df7f3b1852e284491233b9b091ee036f0c26b80544c51762')
 
 build() {
   cd "${_name//-/_}-${pkgver}"
