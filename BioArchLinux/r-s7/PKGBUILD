@@ -1,7 +1,7 @@
 # Maintainer: sukanka <su975853527@gmail.com>
 
 _pkgname=S7
-_pkgver=1.0.0
+_pkgver=1.0.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//[:-]/.}
 pkgrel=1
@@ -24,8 +24,8 @@ optdepends=(
   r-withr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('efb87f59334cee4c9ea0a8af20bf80e6')
-sha256sums=('ae5d0133421024da72e59a2c406fd63430cf0d74a0f833c40752b325f9875f8f')
+md5sums=('1030630e277f50edf0879dd9f052ab11')
+sha256sums=('1877cb63ec1a6c5e9b45b3418396d8f1fdb08111677779dea5b63c73df013fc9')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
