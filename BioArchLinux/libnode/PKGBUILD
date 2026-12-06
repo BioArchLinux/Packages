@@ -9,7 +9,7 @@
 # Contributor: TIanyi Cui <tianyicui@gmail.com>
 
 pkgname=libnode
-pkgver=26.13.1
+pkgver=26.14.0
 pkgrel=1
 pkgdesc="Evented I/O for V8 javascript - shared library"
 arch=('x86_64')
@@ -20,7 +20,7 @@ depends=('icu' 'libuv' 'libnghttp2' 'libnghttp3' 'libngtcp2' 'openssl' 'zlib' 'b
 makedepends=('python' 'procps-ng')
 conflicts=('nodejs-shared')
 source=("nodejs-${pkgver}.tar.gz::https://github.com/nodejs/node/archive/refs/tags/v${pkgver}.tar.gz")
-sha512sums=('3c7a6c70381197a4dca31a33e051b179f913d7c936be195dffaecba665ff69bafc0e74b6e2aac39b04d4a74d81353a2112dc894dbd0053b67c0c9225d098ca7d')
+sha512sums=('dea10bc5f3c2b621a114a1e4ee79dce9673acc2eb4ba24efc5edcc64af80e63d928f9506d0660822958561c9195d76001510611e24bc52d50ff4feaaf584f8b3')
 
 build() {
   cd node-${pkgver}
