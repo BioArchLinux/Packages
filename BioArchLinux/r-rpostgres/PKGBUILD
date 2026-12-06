@@ -11,13 +11,14 @@ arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
 license=('MIT')
 depends=(
-  postgresql-libs
   r-bit64
   r-blob
   r-dbi
   r-hms
   r-lubridate
+  r-rlang
   r-withr
+  postgresql-libs
 )
 makedepends=(
   boost
@@ -33,7 +34,7 @@ optdepends=(
   r-covr
   r-dbitest
   r-knitr
-  r-rlang
+  r-nanoarrow
   r-rmarkdown
   r-testthat
 )

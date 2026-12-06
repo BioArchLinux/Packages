@@ -8,6 +8,7 @@ repo_depends:
 - r-dbi
 - r-hms
 - r-lubridate
+- r-rlang
 - r-withr
 repo_makedepends:
 - r-cpp11
