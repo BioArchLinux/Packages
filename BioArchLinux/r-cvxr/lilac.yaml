@@ -3,17 +3,15 @@ maintainers:
 - github: sukanka
   email: sukanka@askk.cc
 repo_depends:
-- r-bit64
 - r-cli
-- r-ecosolver
 - r-gmp
 - r-osqp
 - r-rcpp
-- r-rmpfr
 - r-scs
 - r-clarabel
 - r-highs
 - r-slam
+- r-s7
 repo_makedepends:
 - r-rcppeigen
 update_on:
