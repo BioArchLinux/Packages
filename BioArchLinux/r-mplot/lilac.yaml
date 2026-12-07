@@ -4,17 +4,15 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-bestglm
-- r-doparallel
-- r-dorng
 - r-dplyr
-- r-foreach
+- r-furrr
+- r-future
 - r-ggplot2
 - r-glmnet
 - r-googlevis
 - r-leaps
-- r-magrittr
 - r-plyr
-- r-reshape2
+- r-rlang
 - r-scales
 - r-shiny
 - r-shinydashboard
