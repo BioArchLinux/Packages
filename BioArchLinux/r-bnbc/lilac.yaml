@@ -6,15 +6,14 @@ repo_depends:
 - r-biocgenerics
 - r-data.table
 - r-ebimage
-- r-genomeinfodb
 - r-genomicranges
-- r-hicbricks
 - r-iranges
 - r-matrixstats
 - r-preprocesscore
 - r-rcpp
 - r-rhdf5
 - r-s4vectors
+- r-seqinfo
 - r-summarizedexperiment
 - r-sva
 update_on:
