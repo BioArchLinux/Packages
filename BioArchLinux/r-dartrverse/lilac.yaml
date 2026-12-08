@@ -6,7 +6,6 @@ repo_depends:
 - r-httr
 - r-cli
 - r-rlang
-- r-biocmanager
 - r-remotes
 update_on:
 - source: rpkgs
