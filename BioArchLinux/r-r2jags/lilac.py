@@ -10,7 +10,7 @@ def pre_build():
     r_pre_build(
         _G,
         expect_license = "GPL (> 2)",
-        expect_systemrequirements = "JAGS (http://mcmc-jags.sourceforge.net)",
+        expect_systemrequirements = "JAGS (>= 5.0.0, https://mcmc-jags.sourceforge.io)",
     )
 
 def post_build():
