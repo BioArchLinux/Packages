@@ -12,7 +12,6 @@ license=('GPL-3.0-or-later')
 depends=(
   r-abind
   r-coda
-  r-r2winbugs
   r-rjags
   r-stringr
 )
