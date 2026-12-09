@@ -1,10 +1,10 @@
 # Maintainer: Shun Wang <shuonwang at gmail dot com>
 
 _pkgname=audio
-_pkgver=0.1-12
+_pkgver=0.1-13
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=2
+pkgrel=1
 pkgdesc="Audio Interface for R"
 arch=('x86_64')
 url="https://cran.r-project.org/package=$_pkgname"
@@ -15,8 +15,8 @@ depends=(
 optdepends=(
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('9548c961ee632243dc0009b7c3f7648a')
-b2sums=('b2bb2f420166f2db50f773e8dd026715dc34de4d007b65b59f46a08f14227aa82a74f6e86bf0ee86b53cdae6c306ecc7b83bfa3cffe22a7052ab6a3b9bda0aa9')
+md5sums=('10181f261ca9fed1369d486ab66b802a')
+b2sums=('1ad0fc97d8e1f7dbd8ffa1d89854d157e8e3f013d4e139b1d7857a99f873c990500a522d2bf0372962a16c9d0f9e22d133e12db0ede7a90cc51af91851820ae7')
 
 build() {
   mkdir build
