@@ -1,10 +1,10 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=jpeg
-_pkgver=0.1-11
+_pkgver=0.1-12
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=3
+pkgrel=1
 pkgdesc="Read and write JPEG images"
 arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -14,8 +14,8 @@ depends=(
   r
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('415c72850990d7889408dcfd29805613')
-b2sums=('ffa9cad7da57db429fe0030a52cdd69162e30e8da2d18fc269c49773b39cfa4473bb4ea3039f3f07b2beeb112fa9061f41d52e4656eda464af366d3e11b0ccd9')
+md5sums=('c91370fee819f81f4641ea23534f86cd')
+b2sums=('67d3b9f3e6a940cab516f533a6c585461b0089e80d9b825b1e80a1bb67cda3a61ffc0a75681567bad32af183b8c045e767895bb0b227d45b2f394db2cd9c6590')
 
 build() {
   mkdir build
