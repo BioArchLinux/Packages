@@ -11,7 +11,6 @@ repo_depends:
   - r-lifecycle
   - r-openssl
   - r-packrat
-  - r-pki
   - r-renv
   - r-rlang
   - r-rstudioapi
