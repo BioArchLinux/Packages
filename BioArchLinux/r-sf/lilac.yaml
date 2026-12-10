@@ -5,7 +5,6 @@ maintainers:
 repo_depends:
 - r-classint
 - r-dbi
-- r-magrittr
 - r-s2
 - r-units
 repo_makedepends:
