@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <myname at malacology dot net>
 
 pkgname=edirect
-pkgver=26.8.20261130
+pkgver=26.9.20261209
 pkgrel=1
 pkgdesc='E-utilities on the Unix Command Line'
 url="https://ftp.ncbi.nlm.nih.gov/entrez/entrezdirect"
@@ -9,7 +9,7 @@ source=("$pkgname-$pkgver.tar.gz::$url/versions/$pkgver/edirect-$pkgver.tar.gz")
 license=('custom: Public Domain')
 arch=(any)
 depends=('python' 'sh' 'perl' 'gzip')
-sha256sums=('09813aea89baccd6769fd62c439362003d2f2bf7bda7f0fed159033f4c9e1940')
+sha256sums=('1c6ed99c176469f2b36319b6cf087592b2a842104437f774c48bfc02ba7c91cc')
 
 package(){
   cd $pkgname
