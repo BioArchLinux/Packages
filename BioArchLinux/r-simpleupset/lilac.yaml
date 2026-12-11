@@ -1,0 +1,19 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- r-dplyr
+- r-ggplot2
+- r-patchwork
+- r-rlang
+- r-s7
+- r-scales
+- r-tidyr
+- r-tidyselect
+update_on:
+- source: rpkgs
+  pkgname: SimpleUpset
+  repo: cran
+  md5: true
+- alias: r
