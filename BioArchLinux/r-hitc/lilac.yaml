@@ -7,8 +7,10 @@ repo_depends:
 - r-genomeinfodb
 - r-genomicranges
 - r-iranges
+- r-multiplealignment
 - r-rcolorbrewer
 - r-rtracklayer
+- r-seqinfo
 update_on:
 - regex: HiTC_([\d._-]+).tar.gz
   source: regex

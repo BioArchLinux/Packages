@@ -15,8 +15,10 @@ depends=(
   r-genomeinfodb
   r-genomicranges
   r-iranges
+  r-multiplealignment
   r-rcolorbrewer
   r-rtracklayer
+  r-seqinfo
 )
 optdepends=(
   r-biocstyle
