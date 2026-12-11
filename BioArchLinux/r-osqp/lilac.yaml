@@ -3,7 +3,7 @@ maintainers:
 - github: pekkarr
   email: pekkarr@protonmail.com
 repo_depends:
-- r-r6
+- r-cli
 - r-rcpp
 - r-s7
 repo_makedepends:
