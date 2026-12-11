@@ -6,6 +6,7 @@ repo_depends:
 - r-assertthat
 - r-biocparallel
 - r-dplyr
+- r-estimability
 - r-ggplot2
 - r-limma
 - r-lme4
