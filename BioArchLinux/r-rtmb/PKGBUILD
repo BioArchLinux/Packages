@@ -1,10 +1,10 @@
 # Maintainer: sukanka <sukanka@askk.cc>
 
 _pkgname=RTMB
-_pkgver=2.0
+_pkgver=3.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=4
+pkgrel=1
 pkgdesc="'R' Bindings for 'TMB'"
 arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -28,8 +28,8 @@ optdepends=(
   r-tinytest
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('2fc174f6d64319b83ce0d12090160c10')
-b2sums=('01bc85e8b46a66db2e1ccdd1d7536499817babe1a087f5541badf8d83adb1426ce6f55e9d22fc9b5a0f268410f37e4a58d48ca1a64ede9cad43e3817849a30a0')
+md5sums=('7bcafe9a89f4adca6966970011ad779c')
+b2sums=('1f04b0dcdfeaa074078a9b0a709dc221e4d903edc687ec48209b50702dfa058e61a2512b939fe352f2fa390d5e36af0a67aa9db70d4244fbac3c1d13a2c07932')
 
 build() {
   mkdir build
