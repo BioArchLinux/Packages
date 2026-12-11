@@ -7,6 +7,7 @@ repo_depends:
 - r-dplyr
 - r-ellipsis
 - r-fansi
+- r-generics
 - r-ggplot2
 - r-lifecycle
 - r-magrittr
@@ -19,6 +20,7 @@ repo_depends:
 - r-stringr
 - r-summarizedexperiment
 - r-tibble
+- r-tidyprint
 - r-tidyr
 - r-tidyselect
 - r-ttservice
