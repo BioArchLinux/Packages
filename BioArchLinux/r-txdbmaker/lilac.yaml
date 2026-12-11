@@ -21,6 +21,7 @@ repo_depends:
 - r-seqinfo
 - r-ucsc.utils
 repo_makedepends:
+- r-genomeinfodbdata
 - r-rmariadb
 - r-runit
 update_on:
