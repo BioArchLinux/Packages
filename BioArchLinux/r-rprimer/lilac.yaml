@@ -9,6 +9,7 @@ repo_depends:
 - r-ggplot2
 - r-iranges
 - r-mathjaxr
+- r-multiplealignment
 - r-patchwork
 - r-reshape2
 - r-s4vectors
