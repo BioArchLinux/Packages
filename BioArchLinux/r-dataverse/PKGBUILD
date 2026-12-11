@@ -1,0 +1,44 @@
+# Maintainer: Boris Shor <boris@bshor.com>
+
+_pkgname=dataverse
+_pkgver=0.3.16
+pkgname=r-${_pkgname,,}
+pkgver=${_pkgver//-/.}
+pkgrel=1
+pkgdesc="Client for Dataverse 4+ Repositories"
+arch=(any)
+url="https://cran.r-project.org/package=$_pkgname"
+license=('GPL-2.0-only')
+depends=(
+  r-cachem
+  r-checkmate
+  r-httr
+  r-jsonlite
+  r-memoise
+  r-readr
+  r-xml2
+)
+optdepends=(
+  r-covr
+  r-devtools
+  r-haven
+  r-knitr
+  r-purrr
+  r-rmarkdown
+  r-testthat
+  r-tibble
+  r-yaml
+)
+source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
+md5sums=('55d9ce5fe9f6beb024205d2ab497a9b5')
+b2sums=('7239f3abc4cb17addc48f0aa480d352da442b22be06581e69ccb4d12e581507e08e6df8102b7c6fc9754ae6d7cc5281e615b6c0c0977f8a2ad908d3d1f716443')
+
+build() {
+  mkdir build
+  R CMD INSTALL -l build "$_pkgname"
+}
+
+package() {
+  install -d "$pkgdir/usr/lib/R/library"
+  cp -a --no-preserve=ownership "build/$_pkgname" "$pkgdir/usr/lib/R/library"
+}
