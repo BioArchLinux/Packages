@@ -3,7 +3,9 @@ maintainers:
 - github: starsareintherose
   email: kuoi@bioarchlinux.org
 repo_depends:
+- r-biostrings
 - r-genomicranges
+- r-multiassayexperiment
 update_on:
 - regex: ELMER.data_([\d._-]+).tar.gz
   source: regex
