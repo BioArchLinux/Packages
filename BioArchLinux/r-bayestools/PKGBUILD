@@ -20,6 +20,7 @@ depends=(
   r-mvtnorm
   r-rdpack
   r-reformulas
+  r-rjags
   r-rlang
 )
 optdepends=(
@@ -31,7 +32,6 @@ optdepends=(
   r-lme4
   r-pkgload
   r-r6
-  r-rjags
   r-rmarkdown
   r-robma
   r-rstan

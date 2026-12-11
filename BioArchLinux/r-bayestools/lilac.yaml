@@ -10,6 +10,7 @@ repo_depends:
 - r-mvtnorm
 - r-rdpack
 - r-reformulas
+- r-rjags
 - r-rlang
 - jags
 - r-bridgesampling
