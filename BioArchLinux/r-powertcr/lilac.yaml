@@ -8,6 +8,7 @@ repo_depends:
 - r-evmix
 - r-foreach
 - r-magrittr
+- r-mev
 - r-purrr
 - r-truncdist
 - r-vegan
