@@ -14,8 +14,10 @@ depends=(
   r-biocgenerics
   r-edger
   r-genomicranges
+  r-ggplot2
   r-iranges
   r-limma
+  r-rlang
   r-s4vectors
   r-summarizedexperiment
 )
