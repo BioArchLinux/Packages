@@ -6,6 +6,7 @@ repo_depends:
 - r-biocgenerics
 - r-biostrings
 - r-iranges
+- r-multiplealignment
 - r-rcpp
 - r-s4vectors
 update_on:
