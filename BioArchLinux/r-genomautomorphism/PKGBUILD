@@ -20,6 +20,7 @@ depends=(
   r-genomicranges
   r-iranges
   r-matrixstats
+  r-multiplealignment
   r-numbers
   r-s4vectors
   r-seqinfo
