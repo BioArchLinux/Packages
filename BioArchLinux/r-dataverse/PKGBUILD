@@ -4,7 +4,7 @@ _pkgname=dataverse
 _pkgver=0.3.16
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=1
+pkgrel=2
 pkgdesc="Client for Dataverse 4+ Repositories"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
