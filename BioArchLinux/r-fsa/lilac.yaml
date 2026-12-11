@@ -8,6 +8,8 @@ repo_depends:
   - r-flexparamcurve
   - r-lmtest
   - r-plotrix
+  - r-purrr
+  - r-stringdist
   - r-withr
 update_on:
   - regex: FSA_([\d._-]+).tar.gz

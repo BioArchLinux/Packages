@@ -17,6 +17,8 @@ depends=(
   r-flexparamcurve
   r-lmtest
   r-plotrix
+  r-purrr
+  r-stringdist
   r-withr
 )
 optdepends=(
