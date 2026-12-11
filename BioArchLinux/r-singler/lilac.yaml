@@ -4,6 +4,7 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-beachmat
+- r-biocgenerics
 - r-biocneighbors
 - r-biocparallel
 - r-biocsingular
@@ -12,6 +13,8 @@ repo_depends:
 - r-rcpp
 - r-s4vectors
 - r-summarizedexperiment
+repo_makedepends:
+- r-assorthead
 update_on:
 - regex: SingleR_([\d._-]+).tar.gz
   source: regex
