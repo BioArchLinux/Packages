@@ -8,6 +8,8 @@ repo_depends:
 - r-igraph
 - r-rcpp
 - r-s4vectors
+repo_makedepends:
+- r-assorthead
 update_on:
 - regex: bluster_([\d._-]+).tar.gz
   source: regex

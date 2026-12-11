@@ -19,6 +19,9 @@ depends=(
   r-s4vectors
   gcc
 )
+makedepends=(
+  r-assorthead
+)
 optdepends=(
   r-apcluster
   r-biocstyle
