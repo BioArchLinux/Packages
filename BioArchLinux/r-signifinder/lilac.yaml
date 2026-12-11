@@ -15,6 +15,7 @@ repo_depends:
 - r-ggridges
 - r-gsva
 - r-iranges
+- r-legendry
 - r-magrittr
 - r-matrixstats
 - r-maxstat
