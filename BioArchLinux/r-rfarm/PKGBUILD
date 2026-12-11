@@ -17,6 +17,7 @@ depends=(
   r-iranges
   r-jsonlite
   r-magick
+  r-multiplealignment
   r-rsvg
   r-rvest
   r-s4vectors
