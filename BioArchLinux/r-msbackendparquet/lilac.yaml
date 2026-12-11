@@ -1,0 +1,22 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- r-arrow
+- r-biocparallel
+- r-dbi
+- r-duckdb
+- r-iranges
+- r-jsonlite
+- r-mscoreutils
+- r-progress
+- r-protgenerics
+- r-s4vectors
+- r-spectra
+update_on:
+- source: rpkgs
+  pkgname: MsBackendParquet
+  repo: bioc
+  md5: true
+- alias: r
