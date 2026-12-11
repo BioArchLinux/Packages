@@ -13,11 +13,14 @@ depends=(
   r
   r-ape
   r-biostrings
+  r-cachem
   r-genomicranges
   r-httr
+  r-httr2
   r-iranges
   r-jsonlite
   r-plyr
+  r-rlang
   r-topgo
 )
 optdepends=(
