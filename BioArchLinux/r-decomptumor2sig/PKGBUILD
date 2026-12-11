@@ -14,6 +14,7 @@ depends=(
   r-biocgenerics
   r-biostrings
   r-bsgenome.hsapiens.ucsc.hg19
+  r-bsgenome.hsapiens.ucsc.hg38
   r-data.table
   r-genomeinfodb
   r-genomicfeatures
@@ -24,9 +25,11 @@ depends=(
   r-plyr
   r-quadprog
   r-readxl
+  r-rlang
   r-s4vectors
   r-summarizedexperiment
   r-txdb.hsapiens.ucsc.hg19.knowngene
+  r-txdb.hsapiens.ucsc.hg38.knowngene
   r-variantannotation
 )
 optdepends=(
