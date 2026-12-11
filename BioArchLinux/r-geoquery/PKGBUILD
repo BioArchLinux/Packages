@@ -26,6 +26,9 @@ depends=(
   r-s4vectors
   r-rvest
   r-httr2
+  r-jsonlite
+  r-rlang
+  r-biocfilecache
 )
 optdepends=(
   r-biocgenerics

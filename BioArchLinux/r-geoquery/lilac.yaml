@@ -18,6 +18,9 @@ repo_depends:
 - r-s4vectors
 - r-rvest
 - r-httr2
+- r-jsonlite
+- r-rlang
+- r-biocfilecache
 update_on:
 - regex: GEOquery_([\d._-]+).tar.gz
   source: regex
