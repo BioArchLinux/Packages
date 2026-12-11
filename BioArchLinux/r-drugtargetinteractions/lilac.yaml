@@ -8,7 +8,10 @@ repo_depends:
 - r-biomart
 - r-dplyr
 - r-ensembldb
+- r-httr2
+- r-jsonlite
 - r-rappdirs
+- r-readxl
 - r-rsqlite
 - r-s4vectors
 - r-uniprot.ws
