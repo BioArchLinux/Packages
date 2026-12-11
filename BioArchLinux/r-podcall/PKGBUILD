@@ -12,6 +12,7 @@ license=('GPL')
 depends=(
   r
   r-diptest
+  r-dplyr
   r-dt
   r-ggplot2
   r-gridextra

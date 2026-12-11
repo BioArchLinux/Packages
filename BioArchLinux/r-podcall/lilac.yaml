@@ -4,6 +4,7 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-diptest
+- r-dplyr
 - r-dt
 - r-ggplot2
 - r-gridextra
