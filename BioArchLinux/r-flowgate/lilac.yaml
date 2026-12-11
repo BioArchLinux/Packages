@@ -17,6 +17,7 @@ repo_depends:
 - r-tibble
 repo_makedepends:
 - r-testthat
+- r-vdiffr
 update_on:
 - source: rpkgs
   pkgname: flowGate
