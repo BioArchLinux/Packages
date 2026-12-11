@@ -8,7 +8,6 @@ repo_depends:
 - r-biocgenerics
 - r-biocmanager
 - r-preprocesscore
-- r-zlibbioc
 update_on:
 - regex: affy_([\d._-]+).tar.gz
   source: regex

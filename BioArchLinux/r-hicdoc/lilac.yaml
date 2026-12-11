@@ -18,7 +18,6 @@ repo_depends:
 - r-rcpp
 - r-s4vectors
 - r-summarizedexperiment
-- r-zlibbioc
 repo_makedepends:
 - r-testthat
 update_on:

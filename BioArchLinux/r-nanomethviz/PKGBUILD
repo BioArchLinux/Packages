@@ -47,7 +47,6 @@ depends=(
   r-tibble
   r-tidyr
   r-withr
-  r-zlibbioc
 )
 optdepends=(
   r-biocstyle

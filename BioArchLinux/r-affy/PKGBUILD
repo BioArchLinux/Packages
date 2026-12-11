@@ -16,7 +16,6 @@ depends=(
   r-biocgenerics
   r-biocmanager
   r-preprocesscore
-  r-zlibbioc
 )
 optdepends=(
   r-affydata

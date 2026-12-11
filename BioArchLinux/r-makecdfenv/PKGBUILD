@@ -14,7 +14,6 @@ depends=(
   r-affy
   r-affyio
   r-biobase
-  r-zlibbioc
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 sha256sums=('b9f156cdf0dd4a96c01b326f702e11ef452a111f9f70ee24d4aa21e47343572e')

@@ -8,7 +8,6 @@ repo_depends:
 - r-biocgenerics
 - r-gcrma
 - r-preprocesscore
-- r-zlibbioc
 update_on:
 - regex: affyPLM_([\d._-]+).tar.gz
   source: regex

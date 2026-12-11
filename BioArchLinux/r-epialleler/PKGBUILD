@@ -23,7 +23,6 @@ depends=(
   r-rhtslib
   r-summarizedexperiment
   r-variantannotation
-  r-zlibbioc
 )
 optdepends=(
   r-ggplot2

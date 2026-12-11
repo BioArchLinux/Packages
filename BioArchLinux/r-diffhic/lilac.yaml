@@ -21,7 +21,6 @@ repo_depends:
 - r-rtracklayer
 - r-s4vectors
 - r-summarizedexperiment
-- r-zlibbioc
 update_on:
 - regex: diffHic_([\d._-]+).tar.gz
   source: regex

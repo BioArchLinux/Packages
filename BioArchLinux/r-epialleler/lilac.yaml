@@ -12,7 +12,6 @@ repo_depends:
 - r-rhtslib
 - r-summarizedexperiment
 - r-variantannotation
-- r-zlibbioc
 update_on:
 - regex: epialleleR_([\d._-]+).tar.gz
   source: regex

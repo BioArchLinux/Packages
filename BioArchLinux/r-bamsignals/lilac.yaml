@@ -8,7 +8,6 @@ repo_depends:
 - r-iranges
 - r-rcpp
 - r-rhtslib
-- r-zlibbioc
 update_on:
 - regex: bamsignals_([\d._-]+).tar.gz
   source: regex

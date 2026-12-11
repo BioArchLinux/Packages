@@ -6,7 +6,6 @@ repo_depends:
 - r-affy
 - r-affyio
 - r-biobase
-- r-zlibbioc
 update_on:
 - regex: makecdfenv_([\d._-]+).tar.gz
   source: regex

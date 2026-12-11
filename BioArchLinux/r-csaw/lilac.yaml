@@ -16,7 +16,6 @@ repo_depends:
 - r-rsamtools
 - r-s4vectors
 - r-summarizedexperiment
-- r-zlibbioc
 update_on:
 - regex: csaw_([\d._-]+).tar.gz
   source: regex

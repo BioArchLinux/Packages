@@ -36,7 +36,6 @@ depends=(
   r-stringr
   r-summarizedexperiment
   r-tidyr
-  r-zlibbioc
 )
 optdepends=(
   r-biocgenerics

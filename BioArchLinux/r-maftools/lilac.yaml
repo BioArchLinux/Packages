@@ -6,7 +6,6 @@ repo_depends:
 - r-data.table
 - r-rcolorbrewer
 - r-rhtslib
-- r-zlibbioc
 - r-dnacopy
 - r-pheatmap
 update_on:

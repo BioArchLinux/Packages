@@ -9,7 +9,6 @@ repo_depends:
 - r-cpp11
 - r-flowcore
 - r-rhdf5lib
-- r-zlibbioc
 update_on:
 - regex: ncdfFlow_([\d._-]+).tar.gz
   source: regex

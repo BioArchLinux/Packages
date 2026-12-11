@@ -17,7 +17,6 @@ depends=(
   r-cpp11
   r-flowcore
   r-rhdf5lib
-  r-zlibbioc
 )
 optdepends=(
   r-flowstats

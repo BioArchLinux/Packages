@@ -17,7 +17,6 @@ depends=(
   r-iranges
   r-rcpp
   r-rhtslib
-  r-zlibbioc
   make
 )
 optdepends=(

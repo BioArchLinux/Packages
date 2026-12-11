@@ -8,7 +8,6 @@ repo_depends:
 - r-reshape2
 - r-rhtslib
 - r-rjson
-- r-zlibbioc
 update_on:
 - regex: Rfastp_([\d._-]+).tar.gz
   source: regex

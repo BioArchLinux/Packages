@@ -25,7 +25,6 @@ depends=(
   r-rsamtools
   r-s4vectors
   r-summarizedexperiment
-  r-zlibbioc
   gcc
   make
 )

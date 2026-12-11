@@ -28,7 +28,6 @@ repo_depends:
 - r-stringr
 - r-summarizedexperiment
 - r-tidyr
-- r-zlibbioc
 update_on:
 - regex: NoRCE_([\d._-]+).tar.gz
   source: regex

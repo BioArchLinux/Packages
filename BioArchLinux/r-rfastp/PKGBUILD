@@ -17,7 +17,6 @@ depends=(
   r-reshape2
   r-rhtslib
   r-rjson
-  r-zlibbioc
   make
 )
 optdepends=(

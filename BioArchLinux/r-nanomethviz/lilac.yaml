@@ -37,7 +37,6 @@ repo_depends:
 - r-tibble
 - r-tidyr
 - r-withr
-- r-zlibbioc
 update_on:
 - regex: NanoMethViz_([\d._-]+).tar.gz
   source: regex
