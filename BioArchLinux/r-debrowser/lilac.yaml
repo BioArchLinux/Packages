@@ -7,6 +7,7 @@ repo_depends:
 - r-annotationdbi
 - r-apeglm
 - r-ashr
+- r-bslib
 - r-clusterprofiler
 - r-colourpicker
 - r-deseq2
@@ -19,6 +20,7 @@ repo_depends:
 - r-gplots
 - r-harman
 - r-heatmaply
+- r-htmltools
 - r-igraph
 - r-iranges
 - r-jsonlite
@@ -35,6 +37,7 @@ repo_depends:
 - r-shinybs
 - r-shinydashboard
 - r-shinyjs
+- r-shinywidgets
 - r-stringi
 - r-summarizedexperiment
 - r-sva

@@ -15,6 +15,7 @@ depends=(
   r-annotationdbi
   r-apeglm
   r-ashr
+  r-bslib
   r-clusterprofiler
   r-colourpicker
   r-deseq2
@@ -27,6 +28,7 @@ depends=(
   r-gplots
   r-harman
   r-heatmaply
+  r-htmltools
   r-igraph
   r-iranges
   r-jsonlite
@@ -43,6 +45,7 @@ depends=(
   r-shinybs
   r-shinydashboard
   r-shinyjs
+  r-shinywidgets
   r-stringi
   r-summarizedexperiment
   r-sva
