@@ -5,10 +5,10 @@
 # Contributor: Grey Christoforo <first name at last name dot net>
 
 _pkgname=vctrs
-_pkgver=0.7.3
+_pkgver=0.7.4
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=2
+pkgrel=1
 pkgdesc="Vector Helpers"
 arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -37,8 +37,8 @@ optdepends=(
   r-zeallot
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('d99218820f353c359ff59fd46b52ddb3')
-b2sums=('3aa6a262f852c92e6c7a09f45dabc047f2405a606048272c9d784344aa2eac145837cdb1c00a89f8b66e1cd0343c3276d2f690b73aded24eb9896a275068390c')
+md5sums=('46ffa8ef2a43509fb2dc8ec980384894')
+b2sums=('b7ee8342b93e2bb5c4da140fd33458b00b73a70054afb6da84ea10339e20edc2b0d42f464a602961771b8d573312f6db76b14052e876140467cb004fac7d4b19')
 
 build() {
   mkdir build
