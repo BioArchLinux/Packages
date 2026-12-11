@@ -11,20 +11,31 @@ url="https://bioconductor.org/packages/${_pkgname}"
 license=('GPL')
 depends=(
   r
+  r-arrow
   r-biocfilecache
+  r-biocgenerics
+  r-biocparallel
   r-dbi
   r-dbplyr
   r-dosnow
   r-dplyr
+  r-duckdb
   r-fastcluster
   r-foreach
   r-ggplot2
+  r-iranges
+  r-jsonlite
   r-magrittr
+  r-msbackendparquet
+  r-msexperiment
   r-mzr
   r-plyr
+  r-protgenerics
   r-rcpp
   r-reshape2
   r-rsqlite
+  r-s4vectors
+  r-spectra
   r-stringr
 )
 optdepends=(
