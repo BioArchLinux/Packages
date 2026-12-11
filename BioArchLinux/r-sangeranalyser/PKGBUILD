@@ -12,6 +12,8 @@ license=('GPL')
 depends=(
   r
   r-ape
+  r-biocgenerics
+  r-biocparallel
   r-biocstyle
   r-biostrings
   r-data.table
@@ -25,8 +27,11 @@ depends=(
   r-openxlsx
   r-phangorn
   r-plotly
+  r-pwalign
+  r-rcpp
   r-reshape2
   r-rmarkdown
+  r-s4vectors
   r-sangerseqr
   r-seqinr
   r-shiny
