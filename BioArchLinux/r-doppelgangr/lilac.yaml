@@ -6,6 +6,8 @@ repo_depends:
 - r-biobase
 - r-biocparallel
 - r-digest
+- r-future
+- r-future.apply
 - r-impute
 - r-mnormt
 - r-summarizedexperiment
