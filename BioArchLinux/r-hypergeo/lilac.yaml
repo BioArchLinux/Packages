@@ -6,6 +6,7 @@ repo_depends:
 - r-contfrac
 - r-desolve
 - r-elliptic
+- r-rcpp
 repo_makedepends:
 - r-rcpparmadillo
 update_on:
