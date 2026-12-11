@@ -4,13 +4,16 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-broom
+- r-cli
 - r-corrplot
 - r-countrycode
+- r-crosstalk
 - r-dplyr
 - r-htmltools
 - r-htmlwidgets
 - r-jsonlite
 - r-purrr
+- r-rlang
 - r-rstudioapi
 - r-scales
 - r-shiny
