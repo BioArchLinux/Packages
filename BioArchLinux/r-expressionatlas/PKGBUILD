@@ -13,14 +13,28 @@ depends=(
   r
   r-biobase
   r-biocstyle
+  r-circlize
+  r-complexheatmap
+  r-dplyr
+  r-edger
+  r-genefilter
+  r-ggplot2
+  r-gplots
+  r-hdf5array
   r-httr
   r-jsonlite
   r-limma
   r-rcurl
+  r-reshape2
   r-s4vectors
+  r-singlecellexperiment
   r-summarizedexperiment
+  r-tidyr
+  r-viridis
   r-xml
   r-xml2
+  r-yaml
+  r-zellkonverter
 )
 optdepends=(
   r-knitr
