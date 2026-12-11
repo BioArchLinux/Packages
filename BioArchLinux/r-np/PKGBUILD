@@ -12,6 +12,7 @@ license=('GPL')
 depends=(
   r
   r-crs
+  r-matrixstats
   r-quadprog
   r-quantreg
 )

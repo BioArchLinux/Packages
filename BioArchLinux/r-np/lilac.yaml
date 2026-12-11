@@ -4,6 +4,7 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-crs
+- r-matrixstats
 - r-quadprog
 - r-quantreg
 update_on:
