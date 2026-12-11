@@ -11,13 +11,17 @@ url="https://bioconductor.org/packages/${_pkgname}"
 license=('GPL')
 depends=(
   r
+  r-biocparallel
   r-colorspace
   r-dplyr
   r-dt
+  r-edger
   r-ggplot2
   r-httr
   r-igraph
   r-knitr
+  r-limma
+  r-matrixgenerics
   r-rcolorbrewer
   r-rcpp
   r-reshape2
@@ -25,7 +29,9 @@ depends=(
   r-shiny
   r-shinydashboard
   r-shinyjs
+  r-summarizedexperiment
   r-testthat
+  r-withr
   r-xml2
 )
 optdepends=(

@@ -3,13 +3,17 @@ maintainers:
 - github: starsareintherose
   email: kuoi@bioarchlinux.org
 repo_depends:
+- r-biocparallel
 - r-colorspace
 - r-dplyr
 - r-dt
+- r-edger
 - r-ggplot2
 - r-httr
 - r-igraph
 - r-knitr
+- r-limma
+- r-matrixgenerics
 - r-rcolorbrewer
 - r-rcpp
 - r-reshape2
@@ -17,7 +21,9 @@ repo_depends:
 - r-shiny
 - r-shinydashboard
 - r-shinyjs
+- r-summarizedexperiment
 - r-testthat
+- r-withr
 - r-xml2
 update_on:
 - regex: levi_([\d._-]+).tar.gz
