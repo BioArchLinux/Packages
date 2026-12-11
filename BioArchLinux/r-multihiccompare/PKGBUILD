@@ -20,6 +20,7 @@ depends=(
   r-genomeinfodbdata
   r-genomicranges
   r-hiccompare
+  r-metap
   r-pbapply
   r-pheatmap
   r-qqman
