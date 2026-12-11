@@ -17,6 +17,7 @@ repo_depends:
 - r-whisker
 repo_makedepends:
 - r-gdrtestdata
+- r-mockery
 - r-testthat
 update_on:
 - source: rpkgs

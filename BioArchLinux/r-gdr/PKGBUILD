@@ -25,6 +25,7 @@ depends=(
 )
 checkdepends=(
   r-gdrtestdata
+  r-mockery
   r-testthat
 )
 optdepends=(
