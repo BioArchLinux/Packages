@@ -15,6 +15,7 @@ depends=(
   r-dt
   r-ggplot2
   r-limma
+  r-patchwork
   r-prompter
   r-reshape2
   r-rlang
@@ -22,6 +23,7 @@ depends=(
   r-scales
   r-shiny
   r-shinydashboard
+  r-simpleupset
   r-upsetr
 )
 optdepends=(
