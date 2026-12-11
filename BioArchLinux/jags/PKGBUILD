@@ -2,7 +2,7 @@
 # Contributor: miggy <jkomdl at gmail dot com>
 
 pkgname=jags
-pkgver=5.0.2
+pkgver=5.0.3
 pkgrel=1
 pkgdesc="Bayesian hierarchical models using Markov Chain Monte Carlo (MCMC) simulation"
 arch=('x86_64' 'i686')
@@ -12,7 +12,7 @@ depends=('lapack' 'libtool')
 options=('!libtool')
 makedepends=('gcc-fortran' 'lapack')
 source=(http://downloads.sourceforge.net/project/mcmc-jags/JAGS/${pkgver: 0: 1}.x/Source/JAGS-$pkgver.tar.gz)
-md5sums=('07e6d572a9f5ef136780994258393636')
+md5sums=('659f63549f84d5fcb1889eafc672e429')
 build () {
 	cd "$srcdir/JAGS-$pkgver"
 	./configure --prefix=/usr --libexecdir=/usr/lib/${pkgname}
