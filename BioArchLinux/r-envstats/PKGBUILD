@@ -13,6 +13,7 @@ depends=(
   r
   r-ggplot2
   r-nortest
+  r-rcpp
 )
 optdepends=(
   r-boot

@@ -5,6 +5,7 @@ maintainers:
 repo_depends:
 - r-ggplot2
 - r-nortest
+- r-rcpp
 update_on:
 - regex: EnvStats_([\d._-]+).tar.gz
   source: regex
