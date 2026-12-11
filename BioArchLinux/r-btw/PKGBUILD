@@ -1,10 +1,10 @@
 # Maintainer: Boris Shor <boris@bshor.com>
 
 _pkgname=btw
-_pkgver=1.5.0
+_pkgver=1.5.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=2
+pkgrel=1
 pkgdesc='A Toolkit for Connecting R and Large Language Models'
 arch=(any)
 url="https://github.com/posit-dev/btw"
@@ -46,6 +46,7 @@ optdepends=(
   r-gert
   r-gh
   r-htmltools
+  r-knitr
   r-pandoc
   r-pkgload
   r-processx
@@ -62,8 +63,8 @@ optdepends=(
   r-usethis
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('67ca8a8a5b7ac12d7f58e17535f1ccc1')
-b2sums=('821b4bc44132f58d7653210f2038510d816c789c4410377784897550f3c5514975a90d0a433a61f9d4c7dcdabbc6823dc2daedab0ef34b0cf4daea9a4413907a')
+md5sums=('ee597fb6c9baefc3479476a361261217')
+b2sums=('803d69d9d82602c60b1af651e03f5fc316bd6f3b2a9a844641bcb4ebe06835b193d331e2a990514ed86ded555be90b8c8c6081e2020303c28f42971b2e42a4c8')
 
 build() {
   mkdir build
