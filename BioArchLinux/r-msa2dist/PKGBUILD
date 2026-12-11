@@ -17,6 +17,7 @@ depends=(
   r-foreach
   r-genomicranges
   r-iranges
+  r-multiplealignment
   r-pwalign
   r-rcpp
   r-rlang
