@@ -22,9 +22,12 @@ depends=(
   r-iranges
   r-jsonlite
   r-motifmatchr
+  r-multiplealignment
+  r-pwalign
   r-rcpp
   r-rtracklayer
   r-s4vectors
+  r-seqinfo
 )
 optdepends=(
   r-bsgenome.drerio.ucsc.danrer10

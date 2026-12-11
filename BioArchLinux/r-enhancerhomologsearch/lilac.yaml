@@ -14,9 +14,12 @@ repo_depends:
 - r-iranges
 - r-jsonlite
 - r-motifmatchr
+- r-multiplealignment
+- r-pwalign
 - r-rcpp
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 update_on:
 - regex: enhancerHomologSearch_([\d._-]+).tar.gz
   source: regex
