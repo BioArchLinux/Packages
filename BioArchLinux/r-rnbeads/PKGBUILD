@@ -12,6 +12,8 @@ license=('GPL')
 depends=(
   r
   r-biocgenerics
+  r-circlize
+  r-complexheatmap
   r-ff
   r-fields
   r-genomicranges

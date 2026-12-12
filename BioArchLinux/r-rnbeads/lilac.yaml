@@ -4,6 +4,8 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-biocgenerics
+- r-circlize
+- r-complexheatmap
 - r-ff
 - r-fields
 - r-genomicranges
