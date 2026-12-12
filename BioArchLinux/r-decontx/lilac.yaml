@@ -3,21 +3,18 @@ maintainers:
 - github: pekkarr
   email: pekkarr@protonmail.com
 repo_depends:
-- r-celda
 - r-dbscan
 - r-delayedarray
 - r-ggplot2
 - r-mcmcprecision
 - r-patchwork
-- r-plyr
 - r-rcpp
 - r-rcppparallel
-- r-reshape2
 - r-rstan
 - r-rstantools
 - r-s4vectors
-- r-scater
-- r-seurat
+- r-scrapper
+- r-seuratobject
 - r-singlecellexperiment
 - r-summarizedexperiment
 - r-withr

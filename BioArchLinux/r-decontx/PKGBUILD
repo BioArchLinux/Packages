@@ -5,30 +5,27 @@ _pkgver=1.6.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
-pkgdesc="Decontamination of single cell genomics data"
+pkgdesc="Decontamination of Single Cell Genomics Data"
 arch=(x86_64)
 url="https://bioconductor.org/packages/$_pkgname"
 license=('MIT')
 depends=(
-  onetbb
-  r-celda
   r-dbscan
   r-delayedarray
   r-ggplot2
   r-mcmcprecision
   r-patchwork
-  r-plyr
   r-rcpp
   r-rcppparallel
-  r-reshape2
   r-rstan
   r-rstantools
   r-s4vectors
-  r-scater
-  r-seurat
+  r-scrapper
+  r-seuratobject
   r-singlecellexperiment
   r-summarizedexperiment
   r-withr
+  onetbb
 )
 makedepends=(
   r-bh
@@ -40,10 +37,12 @@ checkdepends=(
 )
 optdepends=(
   r-biocstyle
-  r-dplyr
+  r-covr
   r-knitr
   r-rmarkdown
+  r-scater
   r-scran
+  r-seurat
   r-singlecellmultimodal
   r-tenxpbmcdata
   r-testthat
