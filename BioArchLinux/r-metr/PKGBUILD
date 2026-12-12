@@ -4,7 +4,7 @@
 # Contributor: Viktor Drobot (aka dviktor) linux776 [at] gmail [dot] com
 
 _pkgname=metR
-_pkgver=0.19.0
+_pkgver=0.19.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -60,9 +60,9 @@ optdepends=(
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
         "fix-tests.patch")
-md5sums=('d7df8f4939971aa760491c418608869e'
+md5sums=('fb513f467645f7374177728f4dcd0489'
          '11cae80fa1a7d5cf247b879f0598d154')
-b2sums=('2ac7c5d7c235cfb0b506935fd57e6b9366fa2e1c09ecbb6ce928526084f53755fe36b2804cd346e569736eae25167281079da12e1f1979c4d9cff74478ddbec0'
+b2sums=('efb607806d3fbf71fe3aa6c2b337b9024fc647f443465c5b0ae6267c65df79d81281c10a0a07c1570e0a81374bc423cbea4d90ed8e62c787673006bec4a9fb5d'
         '11e180cc17fdbd84d50aab26d4c21ed8e79b2e217753f157e99b25c0ef55b9c1f9f8b91f33ca057b19460f2c4cb5cc5339eab5b5bf49688af281626331b168c6')
 
 
