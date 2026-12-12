@@ -25,6 +25,7 @@ repo_depends:
 - r-rsamtools
 - r-rtracklayer
 - r-scales
+- r-seqinfo
 - r-tidyr
 - r-txdbmaker
 - r-venndiagram
