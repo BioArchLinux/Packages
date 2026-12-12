@@ -7,6 +7,7 @@ repo_depends:
 - r-biocgenerics
 - r-biostrings
 - r-bsgenome
+- r-cigarillo
 - r-edaseq
 - r-genomeinfodb
 - r-genomicalignments
@@ -24,6 +25,7 @@ repo_depends:
 - r-ruvseq
 - r-s4vectors
 - r-scales
+- r-seqinfo
 - r-txdbmaker
 - r-xvector
 update_on:
