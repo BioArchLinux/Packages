@@ -14,7 +14,7 @@ repo_depends:
 - r-iranges
 - r-rbgl
 - r-s4vectors
-- r-txdbmaker
+- r-seqinfo
 update_on:
 - source: rpkgs
   pkgname: OrganismDbi
