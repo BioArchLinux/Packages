@@ -11,6 +11,7 @@ repo_depends:
 - r-ggplot2
 - r-ggsci
 - r-limma
+- r-patchwork
 - r-s4vectors
 - r-summarizedexperiment
 - r-superheat
