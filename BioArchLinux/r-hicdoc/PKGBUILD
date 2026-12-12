@@ -18,6 +18,7 @@ depends=(
   r-ggplot2
   r-gridextra
   r-gtools
+  r-hicparser
   r-interactionset
   r-multihiccompare
   r-pbapply
