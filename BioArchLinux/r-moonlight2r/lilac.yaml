@@ -4,7 +4,6 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-annotationhub
-- r-biobase
 - r-biocgenerics
 - r-circlize
 - r-clusterprofiler
@@ -37,6 +36,7 @@ repo_depends:
 - r-rtracklayer
 - r-seqminer
 - r-stringr
+- r-summarizedexperiment
 - r-tibble
 - r-tidyheatmap
 - r-tidyr
