@@ -21,7 +21,6 @@ repo_depends:
 - r-rsamtools
 - r-s4vectors
 - r-tidyr
-- r-txdbmaker
 - r-upsetr
 update_on:
 - source: rpkgs

@@ -28,8 +28,14 @@ depends=(
   r-rsamtools
   r-s4vectors
   r-tidyr
-  r-txdbmaker
   r-upsetr
+)
+optdepends=(
+  r-knitr
+  r-rmarkdown
+  r-testthat
+  r-txdbmaker
+  r-withr
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('dd7d018525365556e2ff6f246573d0b0')
