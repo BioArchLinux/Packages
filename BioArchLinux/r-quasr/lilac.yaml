@@ -9,7 +9,6 @@ repo_depends:
 - r-biocparallel
 - r-biostrings
 - r-bsgenome
-- r-genomeinfodb
 - r-genomicfeatures
 - r-genomicfiles
 - r-genomicranges
@@ -18,6 +17,7 @@ repo_depends:
 - r-rsamtools
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-shortread
 - r-txdbmaker
 repo_makedepends:
