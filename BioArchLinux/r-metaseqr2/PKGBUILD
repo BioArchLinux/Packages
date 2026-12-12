@@ -50,7 +50,6 @@ depends=(
   r-seqinfo
   r-stringr
   r-summarizedexperiment
-  r-survcomp
   r-txdbmaker
   r-venndiagram
   r-vsn

@@ -40,9 +40,9 @@ repo_depends:
 - r-rsqlite
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-stringr
 - r-summarizedexperiment
-- r-survcomp
 - r-txdbmaker
 - r-venndiagram
 - r-vsn
