@@ -7,7 +7,6 @@ repo_depends:
 - r-biocgenerics
 - r-biomart
 - r-biostrings
-- r-genomeinfodb
 - r-genomicfeatures
 - r-genomicranges
 - r-iranges
@@ -15,6 +14,7 @@ repo_depends:
 - r-rsqlite
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-txdbmaker
 update_on:
 - source: rpkgs
