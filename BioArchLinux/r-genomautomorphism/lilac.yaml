@@ -10,13 +10,13 @@ repo_depends:
 - r-doparallel
 - r-dplyr
 - r-foreach
-- r-genomeinfodb
 - r-genomicranges
 - r-iranges
 - r-matrixstats
 - r-multiplealignment
 - r-numbers
 - r-s4vectors
+- r-seqinfo
 - r-xvector
 repo_makedepends:
 - r-testthat
