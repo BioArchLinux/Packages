@@ -4,13 +4,17 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-biocmanager
+- r-bulksignalr
 - r-circlize
+- r-complexheatmap
 - r-data.table
 - r-edger
 - r-foreach
+- r-ggplot2
 - r-gplots
 - r-igraph
 - r-limma
+- r-matrixtests
 - r-multtest
 - r-pheatmap
 - r-rtsne
