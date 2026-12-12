@@ -10,7 +10,7 @@ repo_depends:
 - r-ggplot2
 - r-ggplotify
 - r-gridextra
-- r-grimport
+- r-grimport2
 - r-igraph
 - r-reshape2
 - r-rsvg

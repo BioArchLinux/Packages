@@ -18,7 +18,7 @@ depends=(
   r-ggplot2
   r-ggplotify
   r-gridextra
-  r-grimport
+  r-grimport2
   r-igraph
   r-reshape2
   r-rsvg
@@ -41,6 +41,7 @@ checkdepends=(
   r-wgcna
 )
 optdepends=(
+  r-animation
   r-annotationdbi
   r-av
   r-biobase
@@ -51,15 +52,18 @@ optdepends=(
   r-biocstyle
   r-bluster
   r-cachem
+  r-clusterprofiler
   r-delayedarray
   r-dendextend
   r-deseq2
   r-dt
   r-dynamictreecut
+  r-enrichplot
   r-expressionatlas
   r-flashclust
   r-geoquery
   r-ggdendro
+  r-gplots
   r-hdf5array
   r-htmltools
   r-htmlwidgets
@@ -81,9 +85,11 @@ optdepends=(
   r-rmarkdown
   r-rtsne
   r-runit
+  r-scater
   r-scrapper
   r-seurat
   r-shinybs
+  r-shinydashboardplus
   r-shinyjs
   r-shinywidgets
   r-sortable
@@ -95,8 +101,6 @@ optdepends=(
   r-wgcna
   r-xlsx
   r-yaml
-  r-gplots
-  r-scater
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('b3f1d49c2c3b32704f7f7d9ac5b01342')
