@@ -8,7 +8,6 @@ repo_depends:
 - r-biostrings
 - r-circlize
 - r-complexheatmap
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicfeatures
 - r-genomicranges
@@ -19,6 +18,7 @@ repo_depends:
 - r-rsqlite
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-stringr
 - r-txdbmaker
 update_on:
