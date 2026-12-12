@@ -14,6 +14,7 @@ depends=(
   r-hdf5array
   r-rcpp
   r-rhdf5
+  r-s4arrays
   zlib
 )
 makedepends=(
