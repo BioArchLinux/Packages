@@ -1,0 +1,37 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- r-biocfilecache
+- r-circlize
+- r-cli
+- r-complexheatmap
+- r-curl
+- r-doparallel
+- r-foreach
+- r-ggalluvial
+- r-ggplot2
+- r-ggrepel
+- r-glmnet
+- r-gridextra
+- r-httr2
+- r-igraph
+- r-jsonlite
+- r-matrixstats
+- r-multtest
+- r-orthogene
+- r-rann
+- r-rcurl
+- r-rlang
+- r-rtsne
+- r-scales
+- r-spatialexperiment
+- r-stabledist
+- r-summarizedexperiment
+update_on:
+- source: rpkgs
+  pkgname: BulkSignalR
+  repo: bioc
+  md5: true
+- alias: r
