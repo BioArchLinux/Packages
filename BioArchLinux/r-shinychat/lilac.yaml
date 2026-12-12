@@ -13,6 +13,7 @@ repo_depends:
   - r-jsonlite
   - r-lifecycle
   - r-promises
+  - r-r6
   - r-rlang
   - r-s7
   - r-shiny
