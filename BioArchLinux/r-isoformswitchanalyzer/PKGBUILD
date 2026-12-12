@@ -25,6 +25,7 @@ depends=(
   r-ggplot2
   r-gridextra
   r-iranges
+  r-jsonlite
   r-limma
   r-magrittr
   r-pfamanalyzer

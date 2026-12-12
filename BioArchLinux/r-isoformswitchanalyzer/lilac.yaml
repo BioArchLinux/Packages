@@ -13,11 +13,11 @@ repo_depends:
 - r-dplyr
 - r-edger
 - r-futile.logger
-- r-genomeinfodb
 - r-genomicranges
 - r-ggplot2
 - r-gridextra
 - r-iranges
+- r-jsonlite
 - r-limma
 - r-magrittr
 - r-pfamanalyzer
@@ -30,6 +30,7 @@ repo_depends:
 - r-rtracklayer
 - r-s4vectors
 - r-saturn
+- r-seqinfo
 - r-stringr
 - r-summarizedexperiment
 - r-sva
