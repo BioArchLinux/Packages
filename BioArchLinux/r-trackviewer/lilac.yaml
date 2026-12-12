@@ -10,7 +10,6 @@ repo_depends:
 - r-genomicfeatures
 - r-genomicranges
 - r-grimport
-- r-gviz
 - r-htmlwidgets
 - r-interactionset
 - r-iranges
@@ -19,6 +18,7 @@ repo_depends:
 - r-rtracklayer
 - r-s4vectors
 - r-scales
+- r-seqinfo
 - r-strawr
 - r-txdbmaker
 update_on:

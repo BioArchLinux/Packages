@@ -17,7 +17,6 @@ depends=(
   r-genomicfeatures
   r-genomicranges
   r-grimport
-  r-gviz
   r-htmlwidgets
   r-interactionset
   r-iranges
@@ -33,6 +32,7 @@ depends=(
 optdepends=(
   r-biocstyle
   r-biomart
+  r-gviz
   r-htmltools
   r-httr
   r-knitr
