@@ -20,8 +20,8 @@ depends=(
   zstd
 )
 checkdepends=(
-  r-mockery
-  r-tinytest
+  r-testthat
+  r-withr
 )
 optdepends=(
   r-biocstyle
@@ -42,7 +42,7 @@ build() {
 
 check() {
   cd "$_pkgname/tests"
-  R_LIBS="$srcdir/build" Rscript --vanilla tinytest.R
+  R_LIBS="$srcdir/build" NOT_CRAN=true Rscript --vanilla testthat.R
 }
 
 package() {

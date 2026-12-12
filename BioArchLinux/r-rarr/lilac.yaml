@@ -10,8 +10,8 @@ repo_depends:
 - r-r.utils
 - r-rlang
 repo_makedepends:
-- r-mockery
-- r-tinytest
+- r-testthat
+- r-withr
 update_on:
 - source: rpkgs
   pkgname: Rarr
