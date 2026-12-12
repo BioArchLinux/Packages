@@ -1,7 +1,7 @@
 # Maintainer: Boris Shor <boris@bshor.com>
 
 _pkgname=shinychat
-_pkgver=0.5.0
+_pkgver=0.5.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -36,8 +36,8 @@ optdepends=(
   r-withr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('d7d1425f3a5fbaf457f196a82d694e57')
-b2sums=('3e03c586efff45b797a1e0df6366374a89b73ddc7aa36f8528e982b4bcd60139669b500152915805a4bb98b2846ce78d01723f1e86ce2e5c1dfef3861a6df8ae')
+md5sums=('4c3f64380ca7efd18791750f3865e3b5')
+b2sums=('3ba2d0a383c4b6ca4efa409667b0f1f0df617225b5fae9dfe2307ca3d14911d9e0033b7eb4c3b10e553d37199e771e0c3ca27bdb48afc280da05d0f74d5d717c')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
