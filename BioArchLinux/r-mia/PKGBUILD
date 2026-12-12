@@ -27,6 +27,7 @@ depends=(
   r-matrixgenerics
   r-multiassayexperiment
   r-rcpp
+  r-rdpack
   r-rlang
   r-s4vectors
   r-scater
