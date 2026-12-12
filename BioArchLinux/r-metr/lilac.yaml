@@ -14,9 +14,8 @@ repo_depends:
 - r-lubridate
 - r-memoise
 - r-plyr
-- r-purrr
+- r-rlang
 - r-scales
-- r-sf
 - r-stringr
 repo_makedepends:
 - r-curl

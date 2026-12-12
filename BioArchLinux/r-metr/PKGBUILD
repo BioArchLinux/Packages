@@ -24,10 +24,8 @@ depends=(
   r-lubridate
   r-memoise
   r-plyr
-  r-purrr
   r-rlang
   r-scales
-  r-sf
   r-stringr
 )
 checkdepends=(
@@ -55,6 +53,7 @@ optdepends=(
   r-rcdo
   r-reshape2
   r-rnaturalearth
+  r-sf
   r-terra
   r-testthat
   r-vdiffr
