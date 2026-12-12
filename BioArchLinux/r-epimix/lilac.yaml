@@ -16,7 +16,6 @@ repo_depends:
 - r-epimix.data
 - r-experimenthub
 - r-foreach
-- r-genomeinfodb
 - r-genomicfeatures
 - r-genomicranges
 - r-ggplot2
@@ -31,6 +30,7 @@ repo_depends:
 - r-rlang
 - r-rpmm
 - r-s4vectors
+- r-seqinfo
 - r-summarizedexperiment
 - r-tibble
 - r-tidyr
