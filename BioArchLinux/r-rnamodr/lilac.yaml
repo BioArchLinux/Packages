@@ -8,7 +8,6 @@ repo_depends:
 - r-biostrings
 - r-bsgenome
 - r-colorramps
-- r-genomeinfodb
 - r-genomicalignments
 - r-genomicfeatures
 - r-genomicranges
@@ -23,6 +22,7 @@ repo_depends:
 - r-rsamtools
 - r-rtracklayer
 - r-s4vectors
+- r-seqinfo
 - r-txdbmaker
 repo_makedepends:
 - r-rnamodr.data
