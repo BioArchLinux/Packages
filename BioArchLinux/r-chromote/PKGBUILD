@@ -2,10 +2,10 @@
 # Contributor: Shun Wang <shuonwang at gmail dot com>
 
 _pkgname=chromote
-_pkgver=0.5.1
+_pkgver=0.6.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=3
+pkgrel=1
 pkgdesc="Headless Chrome Web Browser Interface"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -27,13 +27,14 @@ depends=(
 )
 optdepends=(
   r-knitr
+  r-ps
   r-rmarkdown
   r-showimage
   r-testthat
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('419e519ae89670acc158d0dc976ba21c')
-b2sums=('e892d85694283ba555eb2b81660dab27686408dc8a5511853ea626e8f9f4b8fe70233d7e9192f94eeea72d96e2d628a98a39ee73dcd6780e8a147fa86b4bde6a')
+md5sums=('f08f99a8fcc524cfb30d0b83f0649ad4')
+b2sums=('46c46b6a6a6dd7802989f17056c0775828daefe4cdb5cc8f5d2abd358b227a2bc5899901155f93939e2e007deabfa2dda0f1dfd7daee94b4a47e2958a9212bde')
 
 build() {
   mkdir build
