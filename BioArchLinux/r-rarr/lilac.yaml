@@ -6,9 +6,9 @@ repo_depends:
 - r-curl
 - r-grumpy
 - r-jsonlite
-- r-lifecycle
 - r-paws.storage
 - r-r.utils
+- r-rlang
 repo_makedepends:
 - r-mockery
 - r-tinytest
