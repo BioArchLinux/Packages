@@ -9,7 +9,6 @@ repo_depends:
 - r-biostrings
 - r-curl
 - r-dbi
-- r-genomeinfodb
 - r-genomicfeatures
 - r-genomicranges
 - r-httr
@@ -18,6 +17,7 @@ repo_depends:
 - r-rex
 - r-rsqlite
 - r-s4vectors
+- r-seqinfo
 - r-trnadbimport
 - r-txdbmaker
 - r-xml2
