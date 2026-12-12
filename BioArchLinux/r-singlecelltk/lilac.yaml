@@ -17,6 +17,7 @@ repo_depends:
 - r-complexheatmap
 - r-cowplot
 - r-data.table
+- r-decontx
 - r-delayedarray
 - r-delayedmatrixstats
 - r-deseq2
