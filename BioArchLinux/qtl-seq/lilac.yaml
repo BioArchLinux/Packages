@@ -3,11 +3,11 @@ maintainers:
   - github: kbipinkumar
     email: kbipinkumar@pm.me
 repo_depends:
-  - bwa
+  - minibwa
   - samtools
-  - snpeff
+  - htslib
   - bcftools
-  - trimmomatic
+  - fastp
 pre_build_script: |
   update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
   run_cmd(['updpkgsums'])
