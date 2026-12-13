@@ -11,6 +11,8 @@ post_build_script: |
 repo_makedepends:
   - python-oldest-supported-numpy
 update_on:
-  - source: pypi
-    pypi: scikit-learn-extra
+  - source: github
+    github: scikit-learn-contrib/scikit-learn-extra
+    use_max_tag: true
+    prefix: 'v'
   - alias: python
