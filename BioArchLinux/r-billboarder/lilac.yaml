@@ -9,7 +9,6 @@ repo_depends:
 - r-jsonlite
 - r-magrittr
 - r-rlang
-- r-scales
 - r-shiny
 repo_makedepends:
 - r-testthat
