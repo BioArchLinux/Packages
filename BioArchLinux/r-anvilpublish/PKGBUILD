@@ -12,6 +12,9 @@ license=('Artistic2.0')
 depends=(
   r
   r-anvil
+  r-anvilgcp
+  r-biocbaseutils
+  r-biocmanager
   r-httr
   r-jsonlite
   r-readr
@@ -20,7 +23,6 @@ depends=(
   r-yaml
 )
 optdepends=(
-  r-biocmanager
   r-biocstyle
   r-knitr
   r-testthat

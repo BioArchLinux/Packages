@@ -4,6 +4,9 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-anvil
+- r-anvilgcp
+- r-biocbaseutils
+- r-biocmanager
 - r-httr
 - r-jsonlite
 - r-readr
