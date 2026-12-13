@@ -1,0 +1,39 @@
+
+# Maintainer: Rongbo <wurongbo2012@hotmail.com>
+
+pkgname=minibwa
+pkgver=0.7
+pkgrel=0
+pkgdesc="Successor of bwa-mem for short-read alignment"
+arch=('x86_64' 'aarch64')
+url="https://github.com/lh3/minibwa"
+license=('MIT')
+depends=()
+makedepends=()
+checkdepends=()
+optdepends=(
+)
+provides=()
+conflicts=()
+source=(
+    ${pkgname}-${pkgver}.tar.gz::"https://github.com/lh3/minibwa/archive/refs/tags/v${pkgver}.tar.gz"
+)
+sha256sums=('8a1129bcba045e4af4b6fbf73b3fc6b42208afbab870c774c5f0cd2716d748ae')
+
+build() {
+    cd ${pkgname}-${pkgver}
+    make -j
+}
+
+check() {
+    cd ${pkgname}-${pkgver}
+    ./minibwa index test/chrM-human.fa.gz chrM-human
+    ./minibwa map chrM-human test/chrM-read_?.fa.gz > aln.sam
+}
+
+package() {
+    cd ${pkgname}-${pkgver}
+    install -D minibwa ${pkgdir}/usr/bin/minibwa
+    gzip -c minibwa.1 | install -Dm644 /dev/stdin ${pkgdir}/usr/share/man/man1/minibwa.1.gz
+    install -Dm644 LICENSE.txt ${pkgdir}/usr/share/licenses/${pkgname}/LICENSE
+}
