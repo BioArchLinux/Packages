@@ -1,7 +1,7 @@
 # Maintainer: Shun Wang <shuonwang at gmail dot com>
 
 _pkgname=mirt
-_pkgver=1.48
+_pkgver=1.49
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -38,8 +38,8 @@ optdepends=(
   r-testthat
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('80c658db3289b735ef54f2a9d5c716ca')
-b2sums=('7a43e563a7ed93fd399511e9f1c1ef5869f25474a70f3076f0eefd1f014def0887f990ab1008bfec628f86d690b0e6c2770f03e862803c6a87a3a8682d318832')
+md5sums=('717cfad8b9e7d46abfcc5dabc1118c02')
+b2sums=('21fc2fcffd13bfd112b9ee747430d81fabcd7eeca663662ba21655ff0532f9adc8dba788fdff12b458bc3de3d8605c44a7a3902b01cea5051a902b599012544a')
 
 build() {
   mkdir build
