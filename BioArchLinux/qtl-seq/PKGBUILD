@@ -3,7 +3,7 @@
 pkgname=qtl-seq
 _name=QTL-seq
 pkgver=3.0.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Pipeline for bulk segregant analysis. https://doi.org/10.7717/peerj.13170'
 arch=('any')
 url="https://github.com/YuSugihara/QTL-seq"
