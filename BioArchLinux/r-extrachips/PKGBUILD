@@ -43,8 +43,13 @@ checkdepends=(
   r-apeglm
   r-deseq2
   r-enrichedheatmap
+  r-genomicinteractions
+  r-ggforce
+  r-gviz
   r-harmonicmeanp
+  r-simpleupset
   r-testthat
+  r-venndiagram
 )
 optdepends=(
   r-apeglm

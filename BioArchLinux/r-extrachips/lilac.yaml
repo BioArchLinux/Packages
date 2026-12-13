@@ -35,8 +35,13 @@ repo_makedepends:
 - r-apeglm
 - r-deseq2
 - r-enrichedheatmap
+- r-genomicinteractions
+- r-ggforce
+- r-gviz
 - r-harmonicmeanp
+- r-simpleupset
 - r-testthat
+- r-venndiagram
 update_on:
 - source: rpkgs
   pkgname: extraChIPs
