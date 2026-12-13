@@ -3,7 +3,7 @@
 pkgname=qtl-seq2
 _name=QTL-seq
 pkgver=2.3.0
-pkgrel=1
+pkgrel=2
 provides=('qtl-seq')
 conflicts=('qtl-seq')
 pkgdesc='Pipeline for bulk segregant analysis v2. https://doi.org/10.7717/peerj.13170'
