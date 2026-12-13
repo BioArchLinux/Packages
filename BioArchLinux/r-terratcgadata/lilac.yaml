@@ -4,6 +4,7 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-anvil
+- r-anvilgcp
 - r-biocfilecache
 - r-dplyr
 - r-genomicranges
