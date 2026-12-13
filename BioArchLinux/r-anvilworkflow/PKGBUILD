@@ -11,16 +11,22 @@ url="https://bioconductor.org/packages/$_pkgname"
 license=('Artistic-2.0')
 depends=(
   r-anvil
+  r-anvilbase
   r-anvilgcp
   r-dplyr
+  r-gcptools
   r-httr
   r-jsonlite
   r-plyr
+  r-rlang
+  r-stringr
   r-tibble
+  r-tidyr
 )
 optdepends=(
   r-biocstyle
   r-knitr
+  r-rmarkdown
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('7b0ea658e72cf47cc1b015652b16ecf4')

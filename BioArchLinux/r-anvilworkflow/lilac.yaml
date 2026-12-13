@@ -4,12 +4,17 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-anvil
+- r-anvilbase
 - r-anvilgcp
 - r-dplyr
+- r-gcptools
 - r-httr
 - r-jsonlite
 - r-plyr
+- r-rlang
+- r-stringr
 - r-tibble
+- r-tidyr
 update_on:
 - source: rpkgs
   pkgname: AnVILWorkflow
