@@ -6,10 +6,10 @@
 # Contributor: Alex Branham <branham@utexas.edu>
 
 _pkgname=haven
-_pkgver=2.5.5
+_pkgver=2.6.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=2
+pkgrel=1
 pkgdesc="Import and Export 'SPSS', 'Stata' and 'SAS' Files"
 arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -42,8 +42,8 @@ optdepends=(
   r-utf8
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('facac99e920be087ad5d1d65e5f74110')
-b2sums=('b0ed3c942eb6647a55fed59e9ff872ef76dd91d30c03a92229bec4fafc327793a5a5b5e146451976da81fac1c94a1934147a235035d7ef4bf1cf2486da4d959f')
+md5sums=('d0a4558524744710c6ceb62bfa12c69c')
+b2sums=('eaeb12316311a561cb10bf13d1a479077b0dc04bdbf7dd39c08ab290841ad22ad79c5fb74d0a477d943dbad771f20a99cf732dbef7df3bb4aed2e20e2f201caf')
 
 build() {
   mkdir build
