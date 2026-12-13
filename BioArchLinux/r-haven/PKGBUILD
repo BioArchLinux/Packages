@@ -24,7 +24,7 @@ depends=(
   r-tibble
   r-tidyselect
   r-vctrs
-  readstat
+  zlib
 )
 makedepends=(
   r-cpp11
@@ -41,17 +41,9 @@ optdepends=(
   r-testthat
   r-utf8
 )
-source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
-        "system-readstat.patch")
-md5sums=('facac99e920be087ad5d1d65e5f74110'
-         '73da7cc2ff7f7c1a5d4ffbaa45e359df')
-b2sums=('b0ed3c942eb6647a55fed59e9ff872ef76dd91d30c03a92229bec4fafc327793a5a5b5e146451976da81fac1c94a1934147a235035d7ef4bf1cf2486da4d959f'
-        'a0bb3a653cc0140c9f345b1b4918c483348f03c0e0a903fb963b39592c55bf5a3c5d3d59dd808fbe9a997fa3682eec5153a67bf90f207032a4491eee3eaf9bfe')
-
-prepare() {
-  # build with system readstat
-  patch -Np1 -i system-readstat.patch
-}
+source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
+md5sums=('facac99e920be087ad5d1d65e5f74110')
+b2sums=('b0ed3c942eb6647a55fed59e9ff872ef76dd91d30c03a92229bec4fafc327793a5a5b5e146451976da81fac1c94a1934147a235035d7ef4bf1cf2486da4d959f')
 
 build() {
   mkdir build

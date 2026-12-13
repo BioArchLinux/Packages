@@ -21,7 +21,3 @@ update_on:
   repo: cran
   md5: true
 - alias: r
-- source: alpmfiles
-  pkgname: readstat
-  filename: usr/lib/libreadstat\.so\.([^.]+)
-  repo: extra
