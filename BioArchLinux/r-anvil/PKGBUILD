@@ -10,24 +10,22 @@ arch=(any)
 url="https://bioconductor.org/packages/$_pkgname"
 license=('Artistic-2.0')
 depends=(
+  r-anvilbase
   r-biocbaseutils
+  r-digest
   r-dplyr
   r-dt
   r-futile.logger
+  r-gcptools
   r-htmltools
   r-httr
   r-jsonlite
+  r-keyring
   r-miniui
   r-rapiclient
-  r-rlang
   r-shiny
   r-tibble
-  r-tidyr
-  r-tidyselect
   r-yaml
-  r-anvilbase
-  r-gcptools
-  r-keyring
 )
 optdepends=(
   r-biocstyle

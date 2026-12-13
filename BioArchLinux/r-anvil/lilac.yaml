@@ -12,15 +12,13 @@ repo_depends:
 - r-jsonlite
 - r-miniui
 - r-rapiclient
-- r-rlang
 - r-shiny
 - r-tibble
-- r-tidyr
-- r-tidyselect
 - r-yaml
 - r-anvilbase
 - r-gcptools
 - r-keyring
+- r-digest
 update_on:
 - source: rpkgs
   pkgname: AnVIL
