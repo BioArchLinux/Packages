@@ -12,6 +12,8 @@ repo_depends:
 - r-dcurver
 - r-simdesign
 - r-splines2
+repo_makedepends:
+- r-rcpparmadillo
 update_on:
 - source: rpkgs
   pkgname: mirt
