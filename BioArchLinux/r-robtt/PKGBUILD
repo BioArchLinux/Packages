@@ -41,12 +41,6 @@ source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('cf5a7ebd9eabf9b2c1e754dc901991be')
 b2sums=('92e684d87027aa735bbf2d150bf9acd1c6bcf9152d7cd26b23ba355c4be34cee8099a274dbe891267047a9106e7ef5fdb7e3ceabdc5aacedde5ecf7cb4b83e6b')
 
-prepare() {
-  # skip test that requires external files
-  sed -i '1a skip("Requires external files")' \
-      "$_pkgname/tests/testthat/test-4-diagnostics.R"
-}
-
 build() {
   mkdir build
   # compilation needs a lot of memory
