@@ -22,6 +22,8 @@ repo_depends:
 repo_makedepends:
 - r-rhtslib
 - r-edger
+- r-scran
+- r-scrapper
 - r-testthat
 update_on:
 - source: rpkgs

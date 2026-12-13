@@ -36,6 +36,8 @@ makedepends=(
 )
 checkdepends=(
   r-edger
+  r-scran
+  r-scrapper
   r-testthat
 )
 optdepends=(
