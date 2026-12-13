@@ -8,7 +8,7 @@ pkgdesc="Successor of bwa-mem for short-read alignment"
 arch=('x86_64' 'aarch64')
 url="https://github.com/lh3/minibwa"
 license=('MIT')
-depends=()
+depends=('glibc' 'libgcc' 'libgomp' 'zlib')
 makedepends=()
 checkdepends=()
 optdepends=(
@@ -22,7 +22,7 @@ sha256sums=('8a1129bcba045e4af4b6fbf73b3fc6b42208afbab870c774c5f0cd2716d748ae')
 
 build() {
     cd ${pkgname}-${pkgver}
-    make -j
+    make -j CFLAGS="${CFLAGS} -std=c99" CPPFLAGS="${CPPFLAGS}" LDFLAGS="${LDFLAGS}"
 }
 
 check() {
