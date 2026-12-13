@@ -19,6 +19,8 @@ repo_depends:
 - r-tidyselect
 - r-yaml
 - r-anvilbase
+- r-gcptools
+- r-keyring
 update_on:
 - source: rpkgs
   pkgname: AnVIL

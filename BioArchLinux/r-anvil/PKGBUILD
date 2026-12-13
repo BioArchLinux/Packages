@@ -26,6 +26,8 @@ depends=(
   r-tidyselect
   r-yaml
   r-anvilbase
+  r-gcptools
+  r-keyring
 )
 optdepends=(
   r-biocstyle
