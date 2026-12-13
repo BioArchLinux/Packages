@@ -11,9 +11,11 @@ url="https://bioconductor.org/packages/$_pkgname"
 license=('Artistic-2.0')
 depends=(
   r-anvil
+  r-anvilgcp
   r-dplyr
   r-httr
   r-jsonlite
+  r-plyr
   r-tibble
 )
 optdepends=(

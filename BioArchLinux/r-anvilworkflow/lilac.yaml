@@ -4,9 +4,11 @@ maintainers:
   email: pekkarr@protonmail.com
 repo_depends:
 - r-anvil
+- r-anvilgcp
 - r-dplyr
 - r-httr
 - r-jsonlite
+- r-plyr
 - r-tibble
 update_on:
 - source: rpkgs
