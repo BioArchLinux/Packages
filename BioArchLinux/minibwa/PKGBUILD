@@ -3,7 +3,7 @@
 
 pkgname=minibwa
 pkgver=0.7
-pkgrel=0
+pkgrel=1
 pkgdesc="Successor of bwa-mem for short-read alignment"
 arch=('x86_64' 'aarch64')
 url="https://github.com/lh3/minibwa"
