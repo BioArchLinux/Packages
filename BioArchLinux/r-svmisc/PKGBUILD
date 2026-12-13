@@ -5,15 +5,17 @@ _pkgver=1.4.3
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
-pkgdesc="Miscellaneous Functions for 'SciViews::R'"
+pkgdesc="'SciViews::R' - Miscellaneous Functions"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
 license=('GPL-2.0-only')
 depends=(
   r-cli
+  r-lifecycle
   r-rlang
 )
 optdepends=(
+  r-covr
   r-knitr
   r-rmarkdown
   r-spelling
