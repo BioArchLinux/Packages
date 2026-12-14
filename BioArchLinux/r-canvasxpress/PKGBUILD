@@ -18,6 +18,8 @@ depends=(
 checkdepends=(
   r-canvasxpress.data
   r-dplyr
+  r-ggh4x
+  r-ggpattern
   r-ggplot2
   r-readr
   r-shiny
