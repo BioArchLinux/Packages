@@ -3,6 +3,7 @@ maintainers:
 - github: pekkarr
   email: pekkarr@protonmail.com
 repo_depends:
+- r-arrow
 - r-data.table
 - r-dplyr
 - r-dt
@@ -11,18 +12,25 @@ repo_depends:
 - r-gplots
 - r-hmisc
 - r-htmltools
+- r-httr
 - r-marray
 - r-mockery
 - r-msstats
+- r-msstatsbig
+- r-msstatsbionet
 - r-msstatsconvert
 - r-msstatsptm
+- r-msstatsresponse
 - r-msstatstmt
 - r-plotly
 - r-readxl
 - r-shiny
 - r-shinybs
 - r-shinybusy
+- r-shinydashboard
+- r-shinyfiles
 - r-shinyjs
+- r-stringr
 - r-tidyr
 - r-uuid
 update_on:
