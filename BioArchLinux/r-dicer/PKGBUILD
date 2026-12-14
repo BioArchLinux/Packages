@@ -35,6 +35,7 @@ checkdepends=(
   r-e1071
   r-kernlab
   r-kohonen
+  r-nmf
   r-polca
   r-rtsne
   r-sigclust
