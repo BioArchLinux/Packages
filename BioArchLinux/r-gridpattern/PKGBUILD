@@ -1,7 +1,7 @@
 # Maintainer: Adityarup Laha <me@adityaruplaha.me>
 
 _pkgname=gridpattern
-_pkgver=1.5.1
+_pkgver=1.6.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -34,8 +34,8 @@ optdepends=(
   r-withr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('9abed343ed805efdb58510fe7bcc7d92')
-b2sums=('98ad4e95e4d49f0d08e8a8bced3e4226eb6c88628cf2868c3db8c6ec73b047362cb2a3c6aa54be601609888535982c76e9e5097e1dcad3a5efe4e85439b20c19')
+md5sums=('0cc51a516065f650d8b7dc63e6125f7a')
+b2sums=('4a91af2c78f97f36edf73ff7ebb6291dfb1ffda4e4594e9c0fae3b2996483d9f5d42f83f2dec085f50570fbabce756a5afe1e1bab1b014c847ea7b7ba5cd9335')
 
 build() {
   mkdir build
