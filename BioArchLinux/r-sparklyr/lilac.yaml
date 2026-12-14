@@ -1,0 +1,30 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- r-config
+- r-dbi
+- r-dbplyr
+- r-dplyr
+- r-generics
+- r-globals
+- r-glue
+- r-httr
+- r-jsonlite
+- r-openssl
+- r-purrr
+- r-rlang
+- r-rstudioapi
+- r-tidyr
+- r-tidyselect
+- r-uuid
+- r-vctrs
+- r-withr
+- r-xml2
+update_on:
+- source: rpkgs
+  pkgname: sparklyr
+  repo: cran
+  md5: true
+- alias: r
