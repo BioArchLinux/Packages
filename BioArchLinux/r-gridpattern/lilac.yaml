@@ -1,0 +1,16 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- r-glue
+- r-memoise
+- r-png
+- r-rlang
+- r-sf
+update_on:
+- source: rpkgs
+  pkgname: gridpattern
+  repo: cran
+  md5: true
+- alias: r

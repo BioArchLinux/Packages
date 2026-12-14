@@ -1,0 +1,51 @@
+# Maintainer: Adityarup Laha <me@adityaruplaha.me>
+
+_pkgname=gridpattern
+_pkgver=1.5.1
+pkgname=r-${_pkgname,,}
+pkgver=${_pkgver//-/.}
+pkgrel=1
+pkgdesc="'grid' Pattern Grobs"
+arch=(any)
+url="https://cran.r-project.org/package=$_pkgname"
+license=('MIT')
+depends=(
+  r-glue
+  r-memoise
+  r-png
+  r-rlang
+  r-sf
+)
+optdepends=(
+  r-ambient
+  r-aqp
+  r-artsy
+  r-ggplot2
+  r-gtable
+  r-knitr
+  r-magick
+  r-ragg
+  r-rmarkdown
+  r-scales
+  r-svglite
+  r-testthat
+  r-unicode
+  r-vdiffr
+  r-withr
+)
+source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
+md5sums=('9abed343ed805efdb58510fe7bcc7d92')
+b2sums=('98ad4e95e4d49f0d08e8a8bced3e4226eb6c88628cf2868c3db8c6ec73b047362cb2a3c6aa54be601609888535982c76e9e5097e1dcad3a5efe4e85439b20c19')
+
+build() {
+  mkdir build
+  R CMD INSTALL -l build "$_pkgname"
+}
+
+package() {
+  install -d "$pkgdir/usr/lib/R/library"
+  cp -a --no-preserve=ownership "build/$_pkgname" "$pkgdir/usr/lib/R/library"
+
+  install -d "$pkgdir/usr/share/licenses/$pkgname"
+  ln -s "/usr/lib/R/library/$_pkgname/LICENSE" "$pkgdir/usr/share/licenses/$pkgname"
+}
