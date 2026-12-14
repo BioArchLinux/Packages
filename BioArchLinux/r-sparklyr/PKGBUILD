@@ -4,7 +4,7 @@ _pkgname=sparklyr
 _pkgver=1.9.7
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=1
+pkgrel=2
 pkgdesc="R Interface to Apache Spark"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
