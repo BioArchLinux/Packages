@@ -9,7 +9,9 @@ repo_depends:
 
 pre_build_script: |
   if _G.newver:
-    update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
+    update_pkgver_and_pkgrel(_G.newver)
+  else:
+    update_pkgrel()
 
 post_build: git_pkgbuild_commit
 
@@ -18,4 +20,4 @@ update_on:
   github: snakemake/snakemake-interface-executor-plugins
   use_max_tag: true
   prefix: v
-  include_regex: v9\..*
+  include_regex: 9\..*
