@@ -1,10 +1,10 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=matrixStats
-_pkgver=1.5.0
+_pkgver=1.6.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=3
+pkgrel=1
 pkgdesc="Functions that Apply to Rows and Columns of Matrices (and to Vectors)"
 arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -22,8 +22,8 @@ optdepends=(
   r-r.rsp
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('8bece992ad950d8528407acee0bc2d1e')
-b2sums=('d55a4659e9987bf7a20a0fa59065032b31e8fa78d5b952634783bce831192379485dbff15adf7fee37d1a0be667f6f60ebb00d4906205384c1da6097748b950a')
+md5sums=('72cf0bb0c90375363eab01dbb6f4e8a4')
+b2sums=('1ca23a8d5ec4a3b8c9063fdc65d853e681117fc5a768eeabee5859e56d374f0e1ccf440a4251f42a331dee78fcbbb97175e1463397f2c8523ab166c728b717bc')
 
 build() {
   mkdir build
