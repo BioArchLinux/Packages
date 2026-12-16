@@ -4,8 +4,8 @@
 
 _pkgname=lilac
 pkgname=$_pkgname
-pkgver=2026.11.14
-pkgrel=3
+pkgver=2026.12.16
+pkgrel=1
 pkgdesc='The build bot for bioarchlinux'
 arch=(any)
 url='https://github.com/archlinuxcn/lilac'
