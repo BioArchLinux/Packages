@@ -10,6 +10,7 @@ arch=(any)
 url="https://bioconductor.org/packages/$_pkgname"
 license=('Artistic-2.0')
 depends=(
+  r-cli
   r-dplyr
   r-ggplot2
   r-rlang
