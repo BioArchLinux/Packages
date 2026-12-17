@@ -11,6 +11,10 @@ url="https://cran.r-project.org/package=$_pkgname"
 license=('GPL-2.0-or-later')
 depends=(
   r-mvtnorm
+  r-rcpp
+)
+optdepends=(
+  r-tinytest
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('f31ad965a28d4a6fe83ecd659ee53cad')

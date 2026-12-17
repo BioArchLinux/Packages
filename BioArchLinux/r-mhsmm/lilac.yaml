@@ -4,6 +4,7 @@ maintainers:
   email: kuoi@bioarchlinux.org
 repo_depends:
 - r-mvtnorm
+- r-rcpp
 update_on:
 - source: rpkgs
   pkgname: mhsmm
