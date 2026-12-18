@@ -3,7 +3,7 @@
 # Contributor: cornholio <vigo.the.unholy.carpathian@gmail.com>
 # Contributor: martin <martin pipegrep.co.uk>
 pkgname=afni
-pkgver=26.3.17
+pkgver=26.3.18
 pkgrel=1
 pkgdesc="An open-source environment for processing and displaying functional MRI data"
 arch=("x86_64")
@@ -11,7 +11,7 @@ url="http://afni.nimh.nih.gov"
 license=(custom)
 depends=("r" "tcsh" "python" "gcc-libs" "gsl" "libxpm" "glu" "openmotif" "libjpeg-turbo" "libxmu" "libxft" "freeglut")
 source=("$pkgname-$pkgver.tar.gz::https://github.com/afni/afni/archive/AFNI_$pkgver.tar.gz" "Makefile.patch")
-md5sums=('2d0f14f7b2ca085d8a20173092c186f4'
+md5sums=('294f3f25549b5047bd7dacd4e8c1a2df'
          '2cc1916ecd1e775f52d189f1dd5b0ed9')
 
 prepare() {
