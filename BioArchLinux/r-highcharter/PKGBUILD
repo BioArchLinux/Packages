@@ -30,6 +30,7 @@ depends=(
   r-tidyr
   r-xts
   r-yaml
+  r-yyjsonr
   r-zoo
 )
 optdepends=(

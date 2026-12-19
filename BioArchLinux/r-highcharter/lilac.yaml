@@ -22,6 +22,7 @@ repo_depends:
 - r-tidyr
 - r-xts
 - r-yaml
+- r-yyjsonr
 - r-zoo
 update_on:
 - regex: highcharter_([\d._-]+).tar.gz
