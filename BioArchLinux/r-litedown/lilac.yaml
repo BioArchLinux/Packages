@@ -3,7 +3,6 @@ maintainers:
 - github: starsareintherose
   email: kuoi@bioarchlinux.org
 repo_depends:
-- r-commonmark
 - r-xfun
 update_on:
 - source: rpkgs
