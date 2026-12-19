@@ -3,9 +3,11 @@ maintainers:
 - github: starsareintherose
   email: kuoi@bioarchlinux.org
 repo_depends:
+- r-carrier
 - r-cli
 - r-lifecycle
 - r-magrittr
+- r-mirai
 - r-rlang
 - r-vctrs
 update_on:
