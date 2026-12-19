@@ -6,7 +6,7 @@
 # Contributor: Alex Branham <branham@utexas.edu>
 
 _pkgname=haven
-_pkgver=2.6.0
+_pkgver=2.6.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -40,10 +40,11 @@ optdepends=(
   r-rmarkdown
   r-testthat
   r-utf8
+  r-withr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('d0a4558524744710c6ceb62bfa12c69c')
-b2sums=('eaeb12316311a561cb10bf13d1a479077b0dc04bdbf7dd39c08ab290841ad22ad79c5fb74d0a477d943dbad771f20a99cf732dbef7df3bb4aed2e20e2f201caf')
+md5sums=('9881dab97706a5365b1ce295cbf899c0')
+b2sums=('24a2035dc4f0e075aefc4320a990b843a19bc4bdb86d2cfd73e246bd9558928df01d6e69738cdd25881a68c5934447aa3c57a37a9a62f5817db6d350e5d32e91')
 
 build() {
   mkdir build
