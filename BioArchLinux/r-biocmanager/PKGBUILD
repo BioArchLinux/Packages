@@ -1,10 +1,10 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=BiocManager
-_pkgver=1.30.27
+_pkgver=1.30.28
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=2
+pkgrel=1
 pkgdesc="Access the Bioconductor Project Package Repository"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -23,8 +23,8 @@ optdepends=(
   r-withr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('b89968e90a193ae720f2d7bee31a7565')
-b2sums=('28404fa648327191b206dfde91679c24c34578c7df1125b4dea3a2a2bed414179a952138ca8673fb7e1d5ff6359e22b48fd0bba9f86ef1e2253d5b9557f4d49f')
+md5sums=('3dc367706c8f8cc6d777bf93c18e3abe')
+b2sums=('86ec3b98fa678f7f1b87bd71b9a32be9b5b519e9e40927f1a26299fcccb88ab3c79657fa55bbe55c0712fdb40ef283ff528a129e28cec1140867382913a7295c')
 
 build() {
   mkdir build
