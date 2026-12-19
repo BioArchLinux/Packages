@@ -9,7 +9,7 @@ from lilac_r_utils import r_pre_build
 def pre_build():
     r_pre_build(
         _G,
-        expect_systemrequirements = "Python (>= 2.7.0)",
+        expect_systemrequirements = "Python (>= 3.0.0)",
     )
 
 def post_build():
