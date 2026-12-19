@@ -11,7 +11,9 @@ url="https://bioconductor.org/packages/${_pkgname}"
 license=('Artistic2.0')
 depends=(
   r
+  r-cli
   r-iranges
+  r-rlang
   r-s4vectors
 )
 optdepends=(

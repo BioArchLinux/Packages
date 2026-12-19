@@ -3,7 +3,9 @@ maintainers:
 - github: starsareintherose
   email: kuoi@bioarchlinux.org
 repo_depends:
+- r-cli
 - r-iranges
+- r-rlang
 - r-s4vectors
 update_on:
 - regex: derfinderHelper_([\d._-]+).tar.gz
