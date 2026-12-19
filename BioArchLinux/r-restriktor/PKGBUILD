@@ -11,24 +11,26 @@ arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
 license=('GPL-2.0-or-later')
 depends=(
-  r-future
-  r-future.apply
-  r-ggplot2
-  r-gridextra
   r-lavaan
   r-mvtnorm
-  r-norm
-  r-progressr
+  r-nnls
   r-quadprog
-  r-scales
-  r-tmvtnorm
 )
 optdepends=(
   r-bain
+  r-future
+  r-future.apply
+  r-ggplot2
   r-knitr
+  r-lme4
   r-metadat
+  r-metafor
+  r-parallelly
+  r-progressr
   r-rmarkdown
+  r-sandwich
   r-testthat
+  r-tmvtnorm
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('1589e8eda58d4c42c9120b4e5e9f64c0')

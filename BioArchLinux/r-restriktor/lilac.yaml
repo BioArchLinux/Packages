@@ -3,17 +3,10 @@ maintainers:
 - github: pekkarr
   email: pekkarr@protonmail.com
 repo_depends:
-- r-future
-- r-future.apply
-- r-ggplot2
-- r-gridextra
 - r-lavaan
 - r-mvtnorm
-- r-norm
-- r-progressr
+- r-nnls
 - r-quadprog
-- r-scales
-- r-tmvtnorm
 update_on:
 - source: rpkgs
   pkgname: restriktor
