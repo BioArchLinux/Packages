@@ -1,7 +1,7 @@
 # Maintainer: Boris Shor <boris@bshor.com>
 
 _pkgname=tinytable
-_pkgver=0.19.0
+_pkgver=0.20.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -13,37 +13,29 @@ depends=(
   r
 )
 optdepends=(
-  r-base64enc
-  r-broom
+  r-bit64
   r-data.table
-  r-estimatr
   r-ggplot2
-  r-gh
   r-glue
-  r-htmltools
   r-litedown
-  r-magrittr
   r-marginaleffects
   r-modelsummary
   r-pandoc
-  r-pkgdown
   r-png
-  r-quarto
   r-rdatasets
   r-rmarkdown
   r-rstudioapi
   r-scales
-  r-stringi
-  r-tibble
   r-tinysnapshot
   r-tinytest
   r-tinytex
   r-webshot2
   r-xfun
+  r-zip
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('227477aae62d1332d8a93ed1db8919f2')
-b2sums=('aaa19fdab7a615da9334ab0745130da3bc35953ba958c5324ffb75f0e0858754aa11719c78224831e72710f11877198f56d085bc8ca98bdf893cf5122a34adf8')
+md5sums=('fab4d27ee35ad99c0828c6c0b4fe5def')
+b2sums=('c0a78092a2fe582bb87736c1b9022a63394a7c2fa668de097f078011719669e40a4910f6fe16118673f6904f36830412fdf848b349b398b927b13b084af55905')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
