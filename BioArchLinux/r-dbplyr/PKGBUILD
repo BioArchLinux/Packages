@@ -7,7 +7,7 @@
 # Contributor: Alex Branham <branham@utexas.edu>
 
 _pkgname=dbplyr
-_pkgver=2.6.0
+_pkgver=2.6.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -61,8 +61,8 @@ optdepends=(
   r-testthat
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('1384b443dbd4dfa5632bbf9d8b75f648')
-b2sums=('ac15527bbb498c33ca442909d837f0a8cda50d89de0c3da4b32a28e6502d18dc8b0b3606899904f5d3e44244bf08b0010a0b9c7014fd85fbd69641711686f449')
+md5sums=('98ed0d074841ecd758af60a332ecb522')
+b2sums=('24f47ba20cfa19ac281cb37c3f8d3a13828640f96e9de08950cc2f989ed35406742606435f949597ab67b22daad979810cfd698c0751e7e15ae500b265ebd7e6')
 
 prepare() {
   cd "$_pkgname/tests/testthat"
