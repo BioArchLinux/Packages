@@ -5,8 +5,8 @@ maintainers:
 repo_depends:
 - r-cli
 - r-dplyr
-- r-ellipsis
 - r-fansi
+- r-generics
 - r-ggplot2
 - r-lifecycle
 - r-magrittr
