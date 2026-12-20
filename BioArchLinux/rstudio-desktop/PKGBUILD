@@ -5,13 +5,13 @@
 
 
 pkgname=rstudio-desktop
-pkgver=2026.11.1+204
+pkgver=2026.12.0+298
 _pkgver=${pkgver//+/.}
 _srcname=rstudio
 # _srcname=rstudio-${pkgver//+/-}
 _pandocver="current"
 _quarto="FALSE"
-_gwt_version=2.13.1-montauk-daisy-4
+_gwt_version=2.13.1-parrot-balsam-2
 _java_version=17
 _soci_version="4.0.3"
 _nodeversion="25"
@@ -91,12 +91,12 @@ noextract+=("gwt-${_gwt_version}.tar.gz"
             "copilot-language-server-js-${_copilot_version}.zip"
             "rig-linux-x86_64-${_rig_version}.tar.gz"
             )
-sha256sums=('baf0a3cf65d656b75236be54069601bc4bf8339b2e649cc7d046c95a32a13be1'
+sha256sums=('bab4e319023b283e9a803f4ce9a919498621283215b95837d460e2a79000a857'
             'SKIP'
             '4b1ff9c8545c5d802fbe06ee6cd2886630e5c03bf740e269bb625b45cf934928'
             '9c54d39d431bebb50498eb23ccd02b7b688a205105c20f83cfe5e5e487bc896c'
             '310543162b3afea0f8f02a2c919c764945deb2c11f928e081569494a86378104'
-            'ca7a8469a866fe193d4f51709fbc0a7a2a416b0850d6cae1aaa9f7838786b518'
+            '50b1db0157fa868e184f556edb7850166d6901b910ab5b451c1eb69043195279'
             '27e063df84b6dadb325fa96d13951676b44b69103bb4237b061518fbf564fcf1')
 options=('!emptydirs' '!debug')
 
@@ -115,10 +115,6 @@ prepare() {
     _nvm_env
 
     cd ${srcdir}/${_srcname}
-    # Regenerate lockfile
-    pushd "src/node/desktop" &> /dev/null
-    npm install --package-lock-only --ignore-scripts
-    popd &> /dev/null
     # Do not use outdated version name of pandoc
     sed -E -e '/PANDOC_VERSION/s/"[0-9\.]+"/"'${_pandocver}'"/' -i cmake/globals.cmake
 
@@ -145,6 +141,11 @@ prepare() {
         fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + "\n");
       }
     '
+
+    # Regenerate lockfile
+    pushd "src/node/desktop" &> /dev/null
+    npm install --package-lock-only --ignore-scripts
+    popd &> /dev/null
 
     mkdir -p dependencies/common/node
     ln -sfT "$NVM_DIR/versions/node/v$_node_version" \
@@ -195,11 +196,13 @@ prepare() {
 
     # Panmirror is picked up now from Quarto repo
     ln -sfT "$srcdir/quarto" "$srcdir/${_srcname}/src/gwt/lib/quarto"
+    echo "legacy-peer-deps=true" >> "$srcdir/quarto/.npmrc"
 
     # GWT
     mkdir -p common/gwtproject
     cd common/gwtproject
     bsdtar -xf "$srcdir/gwt-$_gwt_version.tar.gz"
+    touch "gwt-$_gwt_version"
 }
 
 _build_soci() {
