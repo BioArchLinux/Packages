@@ -1,10 +1,10 @@
 # Maintainer: Guoyi <kuoi@bioarchlinux.org>
 
 _pkgname=RevGadgets
-_pkgver=1.2.1
+_pkgver=1.3.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//[:-]/.}
-pkgrel=3
+pkgrel=1
 pkgdesc="Visualization and Post-Processing of 'RevBayes' Analyses"
 arch=('any')
 url="https://cran.r-project.org/package=${_pkgname}"
@@ -38,8 +38,8 @@ optdepends=(
   r-testthat
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('70cedf691d84e7b158331e326242b136')
-b2sums=('0aa93e3c48a75a9ad9854f9f5d27979ca571736eb991a3b2a8d3888eca832bdd619631bd4f1e84e595e2b0b3d9024bcaba8e8c403e941c99a393e7c2036c1d16')
+md5sums=('3870b0fcfd9e4ed75a9c5101949a6c26')
+b2sums=('b151450831bcf448d37d961c2098fd66774698d50a781be7a031e474f7b53d686f539461373de020cfe6291608eee8417a305d9a6e45cb80800d50642941f7aa')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
