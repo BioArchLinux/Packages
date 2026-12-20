@@ -11,17 +11,20 @@ url="https://cran.r-project.org/package=${_pkgname}"
 license=('GPL-3.0-only')
 depends=(
   r-ape
+  r-coda
   r-deeptime
   r-dplyr
-  r-ggimage
   r-gginnards
   r-ggplot2
   r-ggplotify
   r-ggpp
   r-ggtree
+  r-jsonlite
   r-phytools
   r-png
+  r-purrr
   r-reshape
+  r-rlang
   r-scales
   r-tibble
   r-tidyr
