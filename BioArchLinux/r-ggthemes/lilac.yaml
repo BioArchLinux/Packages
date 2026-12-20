@@ -5,8 +5,8 @@ maintainers:
 repo_depends:
 - r-cli
 - r-ggplot2
+- r-gtable
 - r-lifecycle
-- r-purrr
 - r-rlang
 - r-scales
 - r-tibble

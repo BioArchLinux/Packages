@@ -14,8 +14,8 @@ license=('GPL-2.0-only')
 depends=(
   r-cli
   r-ggplot2
+  r-gtable
   r-lifecycle
-  r-purrr
   r-rlang
   r-scales
   r-tibble
@@ -31,7 +31,9 @@ optdepends=(
   r-mapproj
   r-maps
   r-pander
+  r-purrr
   r-quantreg
+  r-ragg
   r-spelling
   r-systemfonts
   r-testthat
