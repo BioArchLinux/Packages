@@ -21,7 +21,6 @@ depends=(
   r-httr
   r-jsonlite
   r-lifecycle
-  r-nanoparquet
   r-prettyunits
   r-rlang
   r-tibble
@@ -44,6 +43,7 @@ optdepends=(
   r-dbplyr
   r-dplyr
   r-hms
+  r-nanoparquet
   r-readr
   r-sodium
   r-testthat
