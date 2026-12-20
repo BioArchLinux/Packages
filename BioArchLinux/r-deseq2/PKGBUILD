@@ -1,9 +1,9 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=DESeq2
-_pkgver=1.54.1
+_pkgver=1.54.2
 pkgname=r-${_pkgname,,}
-pkgver=1.54.1
+pkgver=1.54.2
 pkgrel=1
 pkgdesc='Differential gene expression analysis based on the negative binomial distribution'
 arch=('x86_64')
@@ -45,7 +45,7 @@ optdepends=(
   r-vsn
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-sha256sums=('78a15de57fc88ec0f204e8ba8c234307bb12de7e97cfe4360ea304969392545f')
+sha256sums=('9f9766974e2aaccf47397aa2b217b68f66eaffae429ad02622909e0b2c35556e')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
