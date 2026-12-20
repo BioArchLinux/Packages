@@ -5,7 +5,7 @@
 # Contributor: Grey Christoforo <first name at last name dot net>
 
 _pkgname=BiocParallel
-_pkgver=1.48.0
+_pkgver=1.48.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -40,8 +40,8 @@ optdepends=(
   r-variantannotation
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('9627f336a5c0b9a9460af509bed4fed5')
-b2sums=('9687abb6237c5ac5aeca77786e6d4a36e4b1f78d41d967b681fa1b91bff80e40a9ba88194bf757ece2ef9ad3ef453f0dae796e5e539c680017f2efad9d0dd250')
+md5sums=('c04cb452ac3a60c5cf17e6dfe00e6882')
+b2sums=('f0a697840451c033b3816709c5ab569a34545a0b4dc21f6ea06cc37afd6ee5e75f1a9604893de00783a77038da30bf63136255cb8e216608bb55c1321d9cf611')
 
 prepare() {
   cd "$_pkgname"
