@@ -3,8 +3,10 @@ maintainers:
 - github: pekkarr
   email: pekkarr@protonmail.com
 repo_depends:
+- r-cli
 - r-purrr
 - r-rafalib
+- r-rlang
 - r-summarizedexperiment
 repo_makedepends:
 - r-dplyr
