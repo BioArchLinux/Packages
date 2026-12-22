@@ -14,12 +14,13 @@ arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
 license=('GPL-3.0-only')
 depends=(
-  cairo
-  freetype2
+  r-cli
   r-fontquiver
   r-htmltools
   r-rcpp
   r-systemfonts
+  cairo
+  freetype2
 )
 checkdepends=(
   r-gfonts
