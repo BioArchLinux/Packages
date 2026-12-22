@@ -5,7 +5,7 @@
 
 
 pkgname=rstudio-desktop
-pkgver=2026.12.0+298
+pkgver=2026.12.1+304
 _pkgver=${pkgver//+/.}
 _srcname=rstudio
 # _srcname=rstudio-${pkgver//+/-}
@@ -19,7 +19,7 @@ _quarto_branch="release/rstudio-cranberry-hibiscus"
 _rig_version="0.11.0"
 : ${_copilot_version:=1.551.2}
 
-pkgrel=2
+pkgrel=1
 pkgdesc="A powerful and productive integrated development environment (IDE) for R programming language"
 arch=('x86_64')
 url="https://posit.co/products/open-source/rstudio/"
@@ -91,7 +91,7 @@ noextract+=("gwt-${_gwt_version}.tar.gz"
             "copilot-language-server-js-${_copilot_version}.zip"
             "rig-linux-x86_64-${_rig_version}.tar.gz"
             )
-sha256sums=('bab4e319023b283e9a803f4ce9a919498621283215b95837d460e2a79000a857'
+sha256sums=('9d5ea384f7030cbf05058a5e21f64fdf9885d3773563b6e5d252f33bc1c2bd9f'
             'SKIP'
             '4b1ff9c8545c5d802fbe06ee6cd2886630e5c03bf740e269bb625b45cf934928'
             '9c54d39d431bebb50498eb23ccd02b7b688a205105c20f83cfe5e5e487bc896c'
