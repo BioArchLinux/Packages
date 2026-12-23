@@ -1,7 +1,7 @@
 # Maintainer: Boris Shor <boris@bshor.com>
 
 _pkgname=modelbased
-_pkgver=0.19.0
+_pkgver=0.20.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -75,8 +75,8 @@ optdepends=(
   r-withr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('988b9de84e5567f615fb9ae97ac60c0d')
-b2sums=('b45d636fd33be22abebe5f6c4be9925dbbf787d4e3634aef3c25da994a0a59a97b0a7826a2791d2e172567d5fc055ed1fc579dce81d0dd7b14910cf3ca2c291a')
+md5sums=('05ae27fe503dc039600c03508e1f2f8c')
+b2sums=('901c49c76c9f30c135f8388e91191270c6dba1c0c3b8fcf83ac0adfaefc5acadfe001c16cf7f198af92d478c78032b318632471f232dc20352d0b4df691fc3f5')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
