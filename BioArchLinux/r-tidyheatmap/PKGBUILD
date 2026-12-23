@@ -25,6 +25,7 @@ depends=(
   r-viridis
 )
 checkdepends=(
+  r-forcats
   r-spelling
   r-testthat
   r-vdiffr

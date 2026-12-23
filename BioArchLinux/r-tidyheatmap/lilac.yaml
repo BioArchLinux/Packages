@@ -17,6 +17,7 @@ repo_depends:
 - r-tidyr
 - r-viridis
 repo_makedepends:
+- r-forcats
 - r-spelling
 - r-testthat
 - r-vdiffr
