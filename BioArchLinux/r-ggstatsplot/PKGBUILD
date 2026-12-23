@@ -8,11 +8,12 @@ pkgrel=3
 pkgdesc="'ggplot2' Based Plots with Statistical Details"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
-license=('GPL-3.0-only')
+license=('MIT')
 depends=(
   r-correlation
   r-datawizard
   r-dplyr
+  r-forcats
   r-ggcorrplot
   r-ggplot2
   r-ggrepel
@@ -59,4 +60,7 @@ build() {
 package() {
   install -d "$pkgdir/usr/lib/R/library"
   cp -a --no-preserve=ownership "build/$_pkgname" "$pkgdir/usr/lib/R/library"
+
+  install -d "$pkgdir/usr/share/licenses/$pkgname"
+  ln -s "/usr/lib/R/library/$_pkgname/LICENSE" "$pkgdir/usr/share/licenses/$pkgname"
 }

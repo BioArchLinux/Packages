@@ -6,6 +6,7 @@ repo_depends:
 - r-correlation
 - r-datawizard
 - r-dplyr
+- r-forcats
 - r-ggcorrplot
 - r-ggplot2
 - r-ggrepel
