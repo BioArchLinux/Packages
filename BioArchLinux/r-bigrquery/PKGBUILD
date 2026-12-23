@@ -54,6 +54,13 @@ source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('ce2336eaa24ba2b57141ab18d58a20f6')
 b2sums=('7a9519182c8c24a0ee37903fdfacece8ad7329d0697be42a1f03da044db14e3b2995a08cf3f8779c5a47bf2d8e6a7ef4fbaa32756c78d72b7f074c4755269c51')
 
+prepare() {
+  # skip tests that need bigrquerystorage
+  sed -e '/"check_api respects inputs"/a\  skip("needs bigrquerystorage")' \
+      -e '/"explicit api selection is silent"/a\  skip("needs bigrquerystorage")' \
+      -i "$_pkgname/tests/testthat/test-bq-download.R"
+}
+
 build() {
   mkdir build
   R CMD INSTALL -l build "$_pkgname"
