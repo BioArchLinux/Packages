@@ -1,7 +1,7 @@
 # Maintainer: Boris Shor <boris@bshor.com>
 
 _pkgname=see
-_pkgver=0.15.0
+_pkgver=0.16.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -56,14 +56,15 @@ optdepends=(
   r-rlang
   r-rmarkdown
   r-rstanarm
+  r-rtdists
   r-scales
   r-testthat
   r-tidygraph
   r-vdiffr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('f7b9ee1ddf9ade0b445eae348e762c0a')
-b2sums=('f61f8365e7f54e36a0bba21df1924fa031a85b68b9b4b78da44a7199fbbf3653725e336c9f883649babde6adcd6ab4ab2994ed61418703b74b995d71f2e57cbe')
+md5sums=('abc2ca6151eb2f006970667e365be8b2')
+b2sums=('1cce0073bec12e17c57ce046e7dd7cfa6c9ac2b78007cb53a52d20a6ed8520411c80993ee12c6ef04ad698d2e8642c24f9dc856af49088287eeff277afa606f3')
 
 build() {
   mkdir build
