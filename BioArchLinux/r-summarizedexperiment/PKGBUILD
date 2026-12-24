@@ -1,7 +1,7 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=SummarizedExperiment
-_pkgver=1.44.0
+_pkgver=1.44.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -40,8 +40,8 @@ optdepends=(
   r-txdb.hsapiens.ucsc.hg19.knowngene
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('ad3aad47d2916a5147abcff1c854a739')
-b2sums=('414f9812011114db90c8a69b660ea310aa611e1cc086f621de35dcfacfbc00d67278109bc4ab90e742a4e48f74aa451507455afff1c17af449cf946cbc9b43ad')
+md5sums=('048c50055f19f0ae30522368b1d55fc9')
+b2sums=('25cf8a66da77a1898b75851c25925e9d602c8a59f5c4a59363acec5e9dbdd946b939b494579b99c926f9bca9612707f6e1f24dbcc8e7cb7f099cb1372785c838')
 
 build() {
   mkdir build
