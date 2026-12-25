@@ -42,6 +42,8 @@ repo_depends:
 - r-markdown
 - r-scales
 - r-scrapper
+- r-cli
+- r-htmltools
 repo_makedepends:
 - r-testthat
 update_on:

@@ -15,6 +15,7 @@ depends=(
   r-biocfilecache
   r-biocgenerics
   r-circlize
+  r-cli
   r-complexheatmap
   r-cowplot
   r-dplyr
@@ -24,6 +25,7 @@ depends=(
   r-genomicranges
   r-ggplot2
   r-golem
+  r-htmltools
   r-iranges
   r-jsonlite
   r-limma
@@ -57,14 +59,16 @@ optdepends=(
   r-biocmanager
   r-biocstyle
   r-covr
+  r-delayedarray
   r-dropletutils
   r-here
-  r-htmltools
   r-knitr
   r-lobstr
   r-rcolorbrewer
   r-refmanager
   r-rmarkdown
+  r-sf
+  r-spatialfeatureexperiment
   r-testthat
   r-xml2
 )
