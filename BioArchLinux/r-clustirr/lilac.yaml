@@ -3,12 +3,29 @@ maintainers:
 - github: pekkarr
   email: pekkarr@protonmail.com
 repo_depends:
-- r-blaster
+- r-biostrings
+- r-dplyr
+- r-ggforce
+- r-ggplot2
+- r-ggseqlogo
 - r-igraph
-- r-pwalign
+- r-msa
+- r-posterior
+- r-radanalysis
+- r-rblast
+- r-rcpp
+- r-rcppparallel
+- r-reshape2
+- r-rstan
+- r-rstantools
+- r-scales
 - r-stringdist
+- r-tidyr
 - r-visnetwork
 repo_makedepends:
+- r-bh
+- r-rcppeigen
+- r-stanheaders
 - r-testthat
 update_on:
 - source: rpkgs

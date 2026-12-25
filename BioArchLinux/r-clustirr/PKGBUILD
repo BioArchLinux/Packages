@@ -5,24 +5,43 @@ _pkgver=1.2.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
-pkgdesc="Clustering of immune receptor repertoires"
-arch=(any)
+pkgdesc="Clustering of Immune Receptor Repertoires"
+arch=(x86_64)
 url="https://bioconductor.org/packages/$_pkgname"
 license=('GPL-3.0-only')
 depends=(
-  r-blaster
+  r-biostrings
+  r-dplyr
+  r-ggforce
+  r-ggplot2
+  r-ggseqlogo
   r-igraph
-  r-pwalign
+  r-msa
+  r-posterior
+  r-radanalysis
+  r-rblast
+  r-rcpp
+  r-rcppparallel
+  r-reshape2
+  r-rstan
+  r-rstantools
+  r-scales
   r-stringdist
+  r-tidyr
   r-visnetwork
+)
+makedepends=(
+  r-bh
+  r-rcppeigen
+  r-stanheaders
 )
 checkdepends=(
   r-testthat
 )
 optdepends=(
   r-biocstyle
-  r-ggplot2
   r-ggrepel
+  r-htmlwidgets
   r-knitr
   r-patchwork
   r-testthat
