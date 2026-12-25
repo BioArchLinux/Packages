@@ -1,7 +1,7 @@
 pkgname=kraken2
 pkgver=2.18.0rc2
 _pkgver=${pkgver/rc/-RC}
-pkgrel=1
+pkgrel=2
 pkgdesc="Improved version of kraken ultrafast metagenomic sequence classification tool. https://doi.org/10.1186/s13059-019-1891-0"
 arch=('x86_64')
 url="https://github.com/DerrickWood/kraken2"
