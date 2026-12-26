@@ -24,7 +24,9 @@ depends=(
 )
 checkdepends=(
   r-msdata
+  r-msdatahub
   r-mzr
+  r-shinyjs
   r-testthat
 )
 optdepends=(

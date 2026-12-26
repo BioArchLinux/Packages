@@ -16,7 +16,9 @@ repo_depends:
 - r-summarizedexperiment
 repo_makedepends:
 - r-msdata
+- r-msdatahub
 - r-mzr
+- r-shinyjs
 - r-testthat
 update_on:
 - source: rpkgs
