@@ -16,6 +16,10 @@ repo_depends:
 - r-spatialexperiment
 - r-summarizedexperiment
 repo_makedepends:
+- r-scater
+- r-sfedata
+- r-spatialfeatureexperiment
+- r-tenxpbmcdata
 - r-testthat
 - r-vdiffr
 update_on:

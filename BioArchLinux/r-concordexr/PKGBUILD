@@ -25,6 +25,10 @@ depends=(
 )
 checkdepends=(
   r-biocneighbors
+  r-scater
+  r-sfedata
+  r-spatialfeatureexperiment
+  r-tenxpbmcdata
   r-testthat
   r-vdiffr
 )
