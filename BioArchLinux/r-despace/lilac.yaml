@@ -24,6 +24,7 @@ repo_depends:
 - r-spatstat.geom
 - r-terra
 repo_makedepends:
+- r-muspadata
 - r-statmod
 - r-testthat
 update_on:
