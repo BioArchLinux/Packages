@@ -16,6 +16,7 @@ repo_depends:
 - r-summarizedexperiment
 - r-urltools
 repo_makedepends:
+- r-scrnaseq
 - r-testthat
 update_on:
 - source: rpkgs

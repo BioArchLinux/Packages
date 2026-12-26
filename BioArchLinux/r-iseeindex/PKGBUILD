@@ -24,6 +24,7 @@ depends=(
   r-urltools
 )
 checkdepends=(
+  r-scrnaseq
   r-testthat
 )
 optdepends=(
