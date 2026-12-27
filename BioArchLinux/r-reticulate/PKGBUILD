@@ -62,7 +62,9 @@ build() {
 
 check() {
   cd "$_pkgname/tests"
-  R_LIBS="$srcdir/build" NOT_CRAN=true Rscript --vanilla testthat.R
+  # uv's Python bundles an ncurses without versioned symbols, which makes sh and R print warnings
+  LD_PRELOAD=/usr/lib/libncursesw.so.6 \
+    R_LIBS="$srcdir/build" NOT_CRAN=true Rscript --vanilla testthat.R
 }
 
 package() {
