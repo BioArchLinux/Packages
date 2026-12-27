@@ -6,7 +6,7 @@
 # Contributor: Sauliusl <luksaulius at gmail>
 
 _pkgname=S4Vectors
-_pkgver=0.52.1
+_pkgver=0.52.2
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -30,8 +30,8 @@ optdepends=(
   r-summarizedexperiment
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('9ba196b9f3a92f8f1b5375511e2b64dd')
-b2sums=('2bd27c4bdf11d816fcfad35ef60e14b072ca81f447c78fdeeaa125246bb7db25d0f0634cd11aba2bb99cb25cdeb336be73c4a52e2c2964f8eaba954b11080480')
+md5sums=('e5955d5b1ea318fb528b88fa9abb18e8')
+b2sums=('6b1651ad8224245ee23c6ac76718714a4b3b2ad145af856dc7b82dfc0e7eeeed7033166f13c5b5de52fe3ee883c6bb89a101e9b143a6ff8e3371029901a24284')
 
 build() {
   mkdir build
