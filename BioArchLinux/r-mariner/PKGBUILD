@@ -19,6 +19,7 @@ depends=(
   r-data.table
   r-dbscan
   r-delayedarray
+  r-dplyr
   r-genomeinfodb
   r-genomicranges
   r-glue
@@ -27,7 +28,6 @@ depends=(
   r-iranges
   r-magrittr
   r-plotgardener
-  r-plyranges
   r-progress
   r-purrr
   r-rcolorbrewer
@@ -42,12 +42,13 @@ checkdepends=(
   r-testthat
 )
 optdepends=(
-  r-dplyr
   r-experimenthub
+  r-fields
   r-knitr
   r-marinerdata
   r-rmarkdown
   r-testthat
+  r-txdb.hsapiens.ucsc.hg38.knowngene
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
         "fix-test-snapshot.patch")

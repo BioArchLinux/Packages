@@ -12,6 +12,7 @@ repo_depends:
 - r-data.table
 - r-dbscan
 - r-delayedarray
+- r-dplyr
 - r-genomeinfodb
 - r-genomicranges
 - r-glue
@@ -20,7 +21,6 @@ repo_depends:
 - r-iranges
 - r-magrittr
 - r-plotgardener
-- r-plyranges
 - r-progress
 - r-purrr
 - r-rcolorbrewer
