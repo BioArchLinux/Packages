@@ -45,12 +45,6 @@ source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_
 md5sums=('673e05884c826db960fac6653137d02a')
 b2sums=('43709de94d8d4a28031839805138e924fdc70f2bd7d31088ddfca988b0bc9702b028845696d852df4a73da8a15e15b4f54fcf80315b655c3eec005710551e0c8')
 
-prepare() {
-  # These tests download from Ensembl and UCSC, which the build chroot cannot reach
-  rm "$_pkgname/inst/unitTests/test_makeTxDbFromBiomart.R"
-  rm "$_pkgname/inst/unitTests/test_makeTxDbFromUCSC.R"
-}
-
 build() {
   mkdir build
   R CMD INSTALL -l build "$_pkgname"
