@@ -1,10 +1,10 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=fingerprint
-_pkgver=3.5.7
+_pkgver=3.5.10
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=12
+pkgrel=1
 pkgdesc="Functions to Operate on Binary Fingerprint Data"
 arch=(x86_64)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -14,10 +14,11 @@ depends=(
 )
 optdepends=(
   r-runit
+  r-testthat
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('9f3ce05294da928bc745ad06e562a709')
-b2sums=('cbd16af67bdc8a5313b0533addc97523fdc7ef537b8882b8bf752ad90cf30a92e87b567a54f16731155475ad8b819b18de4e75ef1d7f67f5f5cbc80f9755106b')
+md5sums=('7c752baaf8c6d16598078ae6f6246a01')
+b2sums=('85182d7ad773b28e2b93411973972232e8241c2f17c47dbed02be2ea4e3eb30bd0e12cac56133f22e0b281519a99480d39c5d8bd5c04324bae21242cbc81954f')
 
 build() {
   mkdir build
