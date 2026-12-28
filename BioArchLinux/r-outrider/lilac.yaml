@@ -20,9 +20,11 @@ repo_depends:
 - r-pheatmap
 - r-plotly
 - r-plyr
+- r-pracma
 - r-prroc
 - r-rcolorbrewer
 - r-reshape2
+- r-rmtstat
 - r-s4vectors
 - r-scales
 - r-summarizedexperiment
