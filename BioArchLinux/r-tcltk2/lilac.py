@@ -9,7 +9,7 @@ from lilac_r_utils import r_pre_build
 def pre_build():
     r_pre_build(
         _G,
-        expect_license = "LGPL-3 + file LICENSE",
+        expect_license = "LGPL-3",
         expect_systemrequirements = "Tcl/Tk (>= 8.5), Tktable (>= 2.9, optional)",
     )
 
