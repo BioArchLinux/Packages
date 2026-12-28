@@ -9,7 +9,7 @@ from lilac_r_utils import r_pre_build
 def pre_build():
     r_pre_build(
         _G,
-        expect_systemrequirements = "Tktable, BWidget",
+        expect_systemrequirements = "Tktable, BWidget, pandoc (>= 2.8)",
     )
 
 def post_build():
