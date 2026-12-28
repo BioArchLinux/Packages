@@ -21,19 +21,19 @@ update_on:
   provided: libcairo.so
   strip_release: true
 - source: alpm
+  alpm: freetype2
+  repo: extra
+  provided: libfreetype.so
+  strip_release: true
+- source: alpm
+  alpm: libdeflate
+  repo: extra
+  provided: libdeflate.so
+  strip_release: true
+- source: alpm
   alpm: libpng
   repo: extra
   provided: libpng16.so
-  strip_release: true
-- source: alpm
-  alpm: libtiff
-  repo: extra
-  provided: libtiff.so
-  strip_release: true
-- source: alpm
-  alpm: libtiff
-  repo: extra
-  provided: libtiffxx.so
   strip_release: true
 - source: alpm
   alpm: zlib
