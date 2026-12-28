@@ -31,7 +31,6 @@ checkdepends=(
   r-umap
 )
 optdepends=(
-  r-cba
   r-corrgram
   r-corrplot
   r-corrr
@@ -39,18 +38,15 @@ optdepends=(
   r-dendextend
   r-dendser
   r-doparallel
-  r-dplyr
   r-dt
   r-ga
   r-ggplot2
-  r-heatmaply
   r-keras
   r-knitr
   r-rmarkdown
   r-rtsne
   r-scales
   r-smacof
-  r-tensorflow
   r-testthat
   r-umap
   r-vegan

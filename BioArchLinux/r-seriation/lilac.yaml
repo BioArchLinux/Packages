@@ -10,7 +10,6 @@ repo_depends:
 - r-qap
 - r-registry
 - r-tsp
-- r-vegan
 repo_makedepends:
 - r-dbscan
 - r-dendextend
