@@ -1,10 +1,10 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=easyPubMed
-_pkgver=2.13
+_pkgver=3.1.6
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=9
+pkgrel=1
 pkgdesc="Search and Retrieve Scientific Publication Records from PubMed"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
@@ -17,8 +17,8 @@ optdepends=(
   r-rmarkdown
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('80c00e06855791697f4890fa86ce1185')
-b2sums=('a1180acc09994ea24d5823dc0fde2ce505ce070815541e4fcd5861bd17b5d75b6846f0a9ca3df8761133f95a5fadbaaf554dc6d82cb1c73ef962b0fb7cd94855')
+md5sums=('1b8d5b2e07c1d7d7c21e369d4bde0be2')
+b2sums=('3efb109efe8c842777f7c2f5d1d5c3fac6d9658a26dabce7874231597cde1360536547c679115e6806f99e8fedc6f1a0f88ac56322c82a84ad70fdd32d7e313e')
 
 build() {
   mkdir build
