@@ -8,9 +8,14 @@ pkgrel=12
 pkgdesc="(Standardised) Major Axis Estimation and Testing Routines"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
-license=('GPL-2.0-only')
+license=('GPL-3.0-or-later')
 depends=(
-  r
+  r-dplyr
+  r-ggplot2
+  r-magrittr
+  r-rlang
+  r-stringr
+  r-tidyr
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('61b1d814b07de91043918aea12ca52c0')
