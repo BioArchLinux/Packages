@@ -8,9 +8,9 @@ pkgrel=9
 pkgdesc="Search and Retrieve Scientific Publication Records from PubMed"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
-license=('GPL-2.0-only')
+license=('GPL-3.0-only')
 depends=(
-  r
+  r-rlang
 )
 optdepends=(
   r-knitr
