@@ -5,7 +5,7 @@
 # Contributor: Grey Christoforo <first name at last name dot net>
 
 _pkgname=DelayedArray
-_pkgver=0.40.0
+_pkgver=0.40.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -36,8 +36,8 @@ optdepends=(
   r-zarrarray
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('2013a4d3b51c5c5d42e7c34fccc798d0')
-b2sums=('f15dacdbea464595e84738d92a09e1909b5018e376ba823564961cc3b6425785b874ea6e5422886e156d05d4dab0d6036542f338cb26bb4dd28657e6d73038cc')
+md5sums=('96339daaff553231a4e4ab708187258c')
+b2sums=('f39e5e183b967f693be2c300875e89e484e3bcfcb04bcd4b76eb9fd78b9bfe3437273fde76cecc358372ac5d2f516de765b4cae5fc6946e9da6feca5ad38649d')
 
 build() {
   mkdir build
