@@ -8,9 +8,15 @@ pkgrel=9
 pkgdesc="General Non-Linear Optimization"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
-license=('GPL-2.0-or-later')
+license=('GPL-2.0-only')
 depends=(
+  r-future.apply
+  r-numderiv
+  r-rcpp
   r-truncnorm
+)
+makedepends=(
+  r-rcpparmadillo
 )
 source=("https://cran.r-project.org/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
 md5sums=('507e1e1a64f5f1d32b7e4e12ed19599f')

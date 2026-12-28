@@ -3,7 +3,12 @@ maintainers:
 - github: starsareintherose
   email: kuoi@bioarchlinux.org
 repo_depends:
+- r-future.apply
+- r-numderiv
+- r-rcpp
 - r-truncnorm
+repo_makedepends:
+- r-rcpparmadillo
 update_on:
 - source: rpkgs
   pkgname: Rsolnp
