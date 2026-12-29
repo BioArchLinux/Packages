@@ -1,9 +1,9 @@
 # Maintainer: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=FRASER
-_pkgver=2.4.1
+_pkgver=2.10.0
 pkgname=r-${_pkgname,,}
-pkgver=2.4.1
+pkgver=2.10.0
 pkgrel=1
 pkgdesc='Find RAre Splicing Events in RNA-Seq Data'
 arch=('x86_64')
@@ -74,7 +74,7 @@ optdepends=(
   r-txdb.hsapiens.ucsc.hg19.knowngene
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-sha256sums=('30eb9442027bed65f399cf538c8bbaadb6413fa3c6271185c03b64d6977cb4f4')
+sha256sums=('5f73ab59d0724c9700f116c2ba25222c3eaf466c4a9d0c279f4d22431f015079')
 
 build() {
   R CMD INSTALL ${_pkgname}_${_pkgver}.tar.gz -l "${srcdir}"
