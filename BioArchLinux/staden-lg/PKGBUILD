@@ -1,11 +1,11 @@
 pkgname=staden-lg
 pkgver=12.1.1
-pkgrel=3
+pkgrel=4
 pkgdesc="STADEN Last Generation"
 arch=('x86_64')
 url="https://github.com/starsareintherose/$pkgname"
 license=('GPL')
-depends=('libxt' 'libxaw' 'gcc-libs' 'bash')
+depends=('libxt' 'libxaw' 'libgcc' 'libgfortran' 'bash')
 makedepends=('fsplit' 'make' 'gcc-fortran' 'gcc' 'git')
 source=($pkgname::git+$url#tag=${pkgver})
 sha256sums=('SKIP')
