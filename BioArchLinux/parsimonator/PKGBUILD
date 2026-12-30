@@ -1,6 +1,6 @@
 pkgname=parsimonator
 pkgver=1.0.2
-pkgrel=4
+pkgrel=5
 pkgdesc="A fast open-source parsimony program"
 arch=('x86_64')
 url="https://github.com/stamatak/Parsimonator-1.0.2"
