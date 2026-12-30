@@ -2,9 +2,9 @@
 # Contributor: Mick Elliot <micke at sfu dot ca>
 pkgbase=ncbi-tools
 pkgname=ncbi-tools++
-pkgver=30.7.0
+pkgver=30.10.0
 _pkgver=${pkgver//./_}
-pkgrel=3
+pkgrel=1
 pkgdesc="Applications, scripts and C++ libraries for the analysis of biological data"
 arch=('i686' 'x86_64')
 url="https://ncbi.github.io/cxx-toolkit/"
@@ -17,7 +17,7 @@ provides=('blast+-bin' 'blast+')
 conflicts=('blast+-bin' 'blast+')
 source=(https://github.com/ncbi/ncbi-cxx-toolkit-public/archive/refs/tags/release/${pkgver}.tar.gz
         LICENSE)
-sha256sums=('81bfb82c75f4fe0e0d3cb7414d837d34d6d01089b6a06989b429e4f5c0726906'
+sha256sums=('569a7ec8236f895ed2e40bf40077876b554118e7e957fd0fec1b1c39a6770bb6'
             '78bbf3f310ff43f1b5f711e7221d51da1e6f055831bd6c6941e0650bf1261df2')
 
 build() {
