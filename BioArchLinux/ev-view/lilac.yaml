@@ -2,6 +2,8 @@ maintainers:
   - github: starsareintherose
     email: kuoi@bioarchlinux.org
 build_prefix: extra-x86_64
+repo_depends:
+  - gtk2
 post_build_script: |
   git_pkgbuild_commit()
   update_aur_repo() 
