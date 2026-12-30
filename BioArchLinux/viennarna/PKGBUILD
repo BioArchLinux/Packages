@@ -3,7 +3,7 @@
 
 pkgbase=viennarna
 pkgver=2.8.0
-pkgrel=2
+pkgrel=3
 pkgname=('viennarna' 'python-rna' 'perl-rna')
 pkgdesc="RNA Secondary Structure Prediction and Comparison"
 arch=('x86_64' 'i686')
