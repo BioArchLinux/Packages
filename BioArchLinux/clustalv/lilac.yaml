@@ -3,11 +3,24 @@ maintainers:
   - github: starsareintherose
     email: kuoi@bioarchlinux.org
 pre_build_script: |
+  import re
+  if not re.fullmatch(r'(?:19|20)\d{2}', _G.newver):
+      raise ValueError(f'Invalid Clustal V release year: {_G.newver!r}')
   update_pkgver_and_pkgrel(_G.newver)
 post_build_script: |
   git_pkgbuild_commit()
 update_on:
-  # The original website no longer hosts the project. Do not parse its HTML
-  # (or the current unrelated domain contents) as a software version.
-  - source: manual
-    manual: '1991'
+  # The old upstream is currently unavailable. Surface that failure instead
+  # of silently pinning a version or accepting an unrelated HTML page.
+  - source: cmd
+    cmd: >-
+      curl -fsSL --max-time 30 https://www.clustal.org/download/1.X/ftp.bio.indiana.edu/molbio/align/clustal/old/clustalv.note |
+      python -c 'import re, sys;
+      text = sys.stdin.buffer.read().decode("utf-8", errors="replace");
+      assert not re.search(r"<(?:!doctype|html|head|body)\b", text, re.I), "Upstream returned HTML instead of clustalv.note";
+      assert re.search(r"\bclustal\s*v\b", text, re.I), "Clustal V release note not found";
+      lines = text.splitlines();
+      fields = lines[0].split() if lines else [];
+      version = fields[-1] if fields else "";
+      assert re.fullmatch(r"(?:19|20)\d{2}", version), "Clustal V release year not found on first line";
+      print(version)'
