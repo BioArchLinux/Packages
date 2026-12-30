@@ -1,13 +1,13 @@
 # Maintainer: Bipin Kumar <kbipinkumar@pm.me>
 pkgname=cdbfasta 
 pkgver=2023.07.10
-pkgrel=2
+pkgrel=3
 pkgdesc="CDB (Constant DataBase) indexing and retrieval tools for FASTA files"
 arch=(x86_64)
 url="https://github.com/gpertea/cdbfasta"
 license=('Artistic2.0')
 makedepends=('git')
-depends=('gcc-libs' 'zlib')
+depends=('libstdc++' 'zlib')
 provides=(""${pkgname}"")
 source=(''cdbfasta::git+https://github.com/gpertea/cdbfasta.git'')
 md5sums=('SKIP')
