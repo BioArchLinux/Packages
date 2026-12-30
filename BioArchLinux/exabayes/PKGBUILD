@@ -1,10 +1,10 @@
 pkgname=exabayes
 pkgver=1.5.1
-pkgrel=6
+pkgrel=7
 pkgdesc="software package for Bayesian tree inference https://doi.org/10.1093/molbev/msu236"
 arch=('x86_64')
 url="https://cme.h-its.org/exelixis/web/software/exabayes/"
-depends=('gcc-libs')
+depends=('libgcc' 'libstdc++')
 makedepends=('make' 'gcc' 'autoconf' 'autoconf-archive')
 license=('GPL')
 source=("https://cme.h-its.org/exelixis/resource/download/software/exabayes-${pkgver}.tar.gz"
