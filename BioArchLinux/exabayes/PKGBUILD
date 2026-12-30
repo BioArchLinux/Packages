@@ -1,6 +1,6 @@
 pkgname=exabayes
 pkgver=1.5.1
-pkgrel=7
+pkgrel=8
 pkgdesc="software package for Bayesian tree inference https://doi.org/10.1093/molbev/msu236"
 arch=('x86_64')
 url="https://cme.h-its.org/exelixis/web/software/exabayes/"
@@ -15,6 +15,7 @@ md5sums=('d7382116cd38cd094a8484f05f7fdcf6'
 prepare(){
   cd $pkgname-$pkgver
   patch -p1 < $srcdir/gcc13.patch
+  sed -i '1i #include <cstdint>' src/comm/RemoteComm.hpp
 }
 
 build() {
