@@ -2,13 +2,13 @@
 
 pkgname=bowtie2
 pkgver=2.5.5
-pkgrel=1
+pkgrel=2
 pkgdesc="Tool for aligning sequencing reads to long reference sequences \
 	 https://doi.org/10.1038/nmeth.1923"
 arch=('x86_64' 'aarch64')
 url="http://bowtie-bio.sourceforge.net/bowtie2/index.shtml"
 license=('GPL-3.0-only')
-depends=('glibc' 'zstd' 'gcc-libs' 'zlib' 'python' 'bash')
+depends=('glibc' 'zstd' 'libgcc' 'libstdc++' 'zlib' 'python' 'bash')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/BenLangmead/bowtie2/archive/v${pkgver}.tar.gz")
 sha256sums=('e38d1833ec235ca27fa57589d32d897c9addf87085b7cb7bc978662954662da2')
 
