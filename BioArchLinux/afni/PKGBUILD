@@ -4,7 +4,7 @@
 # Contributor: martin <martin pipegrep.co.uk>
 pkgname=afni
 pkgver=26.3.18
-pkgrel=2
+pkgrel=3
 pkgdesc="An open-source environment for processing and displaying functional MRI data"
 arch=("x86_64")
 url="http://afni.nimh.nih.gov"
