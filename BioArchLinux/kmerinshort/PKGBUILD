@@ -3,13 +3,13 @@
 pkgname=kmerinshort
 _pkgname=KmerInShort
 pkgver=1.0.1
-pkgrel=1
+pkgrel=2
 pkgdesc="short kmer counter"
 arch=('x86_64')
 url="https://github.com/rizkg/KmerInShort"
 license=('AGPL')
 
-depends=('gcc-libs' 'zlib')
+depends=('libgcc' 'libstdc++' 'zlib')
 makedepends=('gcc' 'make' 'cmake' 'git')
 
 source=(git+https://github.com/rizkg/KmerInShort.git#tag=v${pkgver})
