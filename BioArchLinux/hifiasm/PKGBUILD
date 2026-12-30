@@ -2,12 +2,12 @@
 
 pkgname=hifiasm
 pkgver=0.25.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Haplotype-resolved de novo assembler for PacBio Hifi reads. https://doi.org/10.1038/s41592-020-01056-5"
 arch=(x86_64)
 url="https://github.com/chhylp123/hifiasm"
 license=('MIT')
-depends=('glibc' 'gcc-libs' 'zlib')
+depends=('glibc' 'libgcc' 'libstdc++' 'zlib')
 source=(
     "$pkgname-$pkgver.tar.gz::"https://github.com/chhylp123/hifiasm/archive/refs/tags/${pkgver}.tar.gz""
     "LDFLAG.patch::"https://patch-diff.githubusercontent.com/raw/chhylp123/hifiasm/pull/484.patch""
