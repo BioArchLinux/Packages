@@ -3,7 +3,7 @@
 pkgname=iqtree-mpi
 _pkgname=iqtree3
 pkgver=3.0.1
-pkgrel=2
+pkgrel=3
 pkgdesc="Efficient phylogenomic software by maximum likelihood; multicore version (OMP). https://doi.org/10.1093/molbev/msaa015"
 arch=(x86_64)
 url="https://github.com/iqtree/${_pkgname}"
@@ -21,7 +21,7 @@ prepare() {
 build() {
   cd $_pkgname
   mkdir -p build && cd build
-  cmake -DIQTREE_FLAGS=mpi ..
+  cmake -DIQTREE_FLAGS=mpi -DEIGEN3_INCLUDE_DIR=/usr/include/eigen3 ..
   make
 }
 
