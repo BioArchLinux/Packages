@@ -2,13 +2,13 @@
 pkgname=prank
 _pkgname=$pkgname-msa
 pkgver=170427
-pkgrel=2
+pkgrel=3
 pkgdesc="probabilistic multiple alignment program for DNA, codon and amino-acid sequences"
 arch=('x86_64')
 url="https://ariloytynoja.github.io/prank-msa/"
 _url="http://wasabiapp.org/download/prank"
 license=('AGPL-3.0-only')
-depends=('gcc-libs' 'glibc')
+depends=('libgcc' 'libstdc++' 'glibc')
 makedepends=('gcc' 'make')
 optdepends=('mafft: fast guide tree estimation, alignment anchoring and ancestral reconstruction to work'
 	    'exonerate: fast guide tree estimation, alignment anchoring and ancestral reconstruction to work'
