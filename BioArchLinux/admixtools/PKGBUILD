@@ -3,13 +3,13 @@
 pkgname=admixtools
 pkg=AdmixTools
 pkgver=8.0.2
-pkgrel=2
+pkgrel=3
 arch=('x86_64')
 license=('custom-admixtools')
 pkgdesc="Tools test whether admixture occurred and more \
 	 https://doi.org/10.1534/genetics.112.145037"
 url="https://github.com/DReichLab/AdmixTools"
-depends=('gsl' 'openblas' 'glibc' 'gcc-libs')
+depends=('gsl' 'openblas' 'glibc')
 source=("${url}/archive/refs/tags/v${pkgver}.tar.gz"
 	"header_cmake.patch"
 	)
