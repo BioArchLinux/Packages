@@ -3,7 +3,7 @@
 
 pkgname=google-crc32c
 pkgver=1.1.2
-pkgrel=5
+pkgrel=6
 pkgdesc="CRC32C implementation with support for CPU-specific acceleration instructions"
 arch=(x86_64)
 url="https://github.com/google/crc32c"
@@ -24,6 +24,7 @@ prepare() {
 
 build() {
   cmake -B build -S "crc32c-$pkgver" \
+      -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
       -DCMAKE_BUILD_TYPE=None \
       -DCMAKE_INSTALL_PREFIX=/usr \
       -DBUILD_SHARED_LIBS=yes \
