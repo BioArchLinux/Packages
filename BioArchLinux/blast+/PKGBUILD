@@ -6,12 +6,12 @@ pkgbase=blast-plus
 pkgname=('blast+')
 pkgver=30.10.0
 _pkgver=${pkgver//./_}
-pkgrel=1
+pkgrel=2
 pkgdesc="BLAST tool suite (blastn, blastp, blastx, psiblast) built from NCBI C++ toolkit sources"
 arch=('x86_64')
 url="https://blast.ncbi.nlm.nih.gov/"
 license=('NCBI-PD')
-depends=('bash' 'bzip2' 'curl' 'db' 'e2fsprogs' 'gcc-libs' 'giflib' 'glibc'
+depends=('bash' 'bzip2' 'curl' 'db' 'e2fsprogs' 'libgcc' 'giflib' 'glibc'
          'gnutls' 'hdf5' 'krb5' 'libjpeg-turbo' 'libpng' 'libstdc++' 'libtiff' 'libxml2'
          'libxpm' 'libxslt' 'lmdb' 'lzo' 'mariadb-libs' 'openssl' 'pcre2'
          'perl' 'python' 'sqlite' 'zlib' 'zstd')
