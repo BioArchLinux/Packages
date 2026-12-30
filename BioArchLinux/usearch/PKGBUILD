@@ -4,7 +4,7 @@ pkgname=usearch
 _pkgname=usearch12
 pkgver=12.0_beta1
 _pkgver=${pkgver//_/-}
-pkgrel=2
+pkgrel=3
 pkgdesc="Open-source usearch"
 arch=('x86_64')
 url="https://github.com/rcedgar/usearch12"
@@ -25,7 +25,8 @@ prepare() {
 build() {
   cd "$_pkgname-$_pkgver"
   cd src
-  make
+  # Bundled zlib uses pre-C23 function declarations.
+  make CC="ccache gcc -std=gnu17"
 }
 
 
