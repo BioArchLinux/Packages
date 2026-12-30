@@ -2,13 +2,13 @@
 pkgname=aster
 _pkgname=ASTER
 pkgver=1.25
-pkgrel=1
+pkgrel=2
 pkgdesc="Accurate Species Tree EstimatoR"
 arch=('x86_64')
 url="https://github.com/chaoszhang/ASTER"
 license=('AGPL-3.0-only')
 makedepends=('gcc' 'make')
-depends=('gcc-libs')
+depends=('libgcc' 'libstdc++')
 source=($url/archive/refs/tags/v${pkgver}.tar.gz)
 sha256sums=('7d5cd2218e0811f2ad5ce9e459dd14d65de46af8ee6ed84cfdba9ec40ebdf1ff')
 build() {
