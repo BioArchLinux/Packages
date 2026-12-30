@@ -2,7 +2,7 @@
 pkgname=aster
 _pkgname=ASTER
 pkgver=1.25
-pkgrel=2
+pkgrel=3
 pkgdesc="Accurate Species Tree EstimatoR"
 arch=('x86_64')
 url="https://github.com/chaoszhang/ASTER"
