@@ -1,10 +1,10 @@
 # Maintainer: bipin kumar <kbipinkumar@pm.me>
 pkgname=alevin-fry
 pkgver=0.21.1
-pkgrel=1
+pkgrel=2
 pkgdesc='A suite of tools for the rapid, accurate and memory-frugal processing single-cell and single-nucleus sequencing data'
 arch=(x86_64)
-depends=('gcc-libs' 'glibc' 'bzip2')
+depends=('libgcc' 'glibc' 'bzip2')
 makedepends=('git' 'rust' 'cmake')
 url='https://alevin-fry.readthedocs.io/en/latest/'
 license=('BSD-3-Clause')
