@@ -1,6 +1,6 @@
 pkgname=staden-lg
 pkgver=12.1.1
-pkgrel=5
+pkgrel=6
 pkgdesc="STADEN Last Generation"
 arch=('x86_64')
 url="https://github.com/starsareintherose/$pkgname"
@@ -8,7 +8,7 @@ license=('GPL')
 depends=('libxt' 'libxaw' 'libgcc' 'libgfortran' 'bash')
 makedepends=('fsplit' 'make' 'gcc-fortran' 'gcc' 'git')
 source=($pkgname::git+$url#tag=${pkgver})
-sha256sums=('SKIP')
+sha256sums=('a0f82ed5ea193b165b7d2b8bd4a054a2e8ed466ecb03b394bbd508b332471960')
 prepare(){
 cd $srcdir/$pkgname/desktop
 sed -i "s@xmep.png@Xmep.png@g" xmep.desktop
