@@ -2,12 +2,12 @@
 
 pkgname=bamtools
 pkgver=2.5.3
-pkgrel=1
+pkgrel=2
 pkgdesc="C++ API & command-line toolkit for working with BAM data"
 arch=('x86_64' 'i686')
 url="https://github.com/pezmaster31/bamtools"
 license=('custom')
-depends=('gcc-libs' 'zlib' 'jsoncpp')
+depends=('libgcc' 'libstdc++' 'zlib' 'jsoncpp')
 makedepends=('cmake')
 source=($pkgname-$pkgver.tar.gz::https://github.com/pezmaster31/bamtools/archive/v$pkgver.tar.gz)
 sha256sums=('7d4e59bac7c03bde488fe43e533692f78b5325a097328785ec31373ffac08344')
