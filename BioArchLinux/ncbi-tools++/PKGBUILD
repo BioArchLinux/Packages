@@ -3,12 +3,12 @@
 pkgname=ncbi-tools++
 pkgver=30.7.0
 _pkgver=${pkgver//./_}
-pkgrel=1
+pkgrel=2
 pkgdesc="Applications, scripts and C++ libraries for the analysis of biological data"
 arch=('i686' 'x86_64')
 url="https://ncbi.github.io/cxx-toolkit/"
 license=('NCBI-PD')
-depends=('python' 'pcre' 'sqlite' 'lzo' 'libtiff' 'giflib' 'libxpm' 'glibc' 'gcc-libs'
+depends=('python' 'pcre' 'sqlite' 'lzo' 'libtiff' 'giflib' 'libxpm' 'glibc' 'libgcc' 'libstdc++'
          'mariadb-libs' 'libpng' 'gnutls' 'libxml2' 'libxslt' 'lmdb' 'gnutls' 'openssl' 'krb5' 'mbedtls' 'hdf5' 'bzip2' 'zlib' 'lzo' 'zstd' 'bash' 'libjpeg-turbo' 'e2fsprogs' 'perl')
 optdepends=('fltk' 'wxgtk' 'fcgi')
 makedepends=('autoconf' 'cpio')
