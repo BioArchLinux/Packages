@@ -8,5 +8,5 @@ post_build_script: |
   git_pkgbuild_commit()
 update_on:
   - source: regex
-    url: "http://www.clustal.org/omega"
-    regex: 'clustal-omega-(\d+.\d+.\d+)'
+    url: "https://deb.debian.org/debian/pool/main/c/clustalo/"
+    regex: 'clustalo_(\d+\.\d+\.\d+)\.orig\.tar\.gz'
