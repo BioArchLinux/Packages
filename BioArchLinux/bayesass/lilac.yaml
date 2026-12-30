@@ -7,8 +7,11 @@ pre_build_script: |
 post_build_script: |
   git_pkgbuild_commit()
 update_on:
-  - source: regex
-    regex: Version (\d+.\d+.\d+.\d+)
-    url: https://github.com/brannala/BA3/releases
+  - source: github
+    github: brannala/BA3
+    use_max_tag: true
+    # Keep the four-component release series used by this PKGBUILD.
+    # Newer v3.x tags use a different executable layout and require HTSlib.
+    include_regex: '\d+\.\d+\.\d+\.\d+'
 
 
