@@ -4,12 +4,13 @@ pkgname=usearch
 _pkgname=usearch12
 pkgver=12.0_beta1
 _pkgver=${pkgver//_/-}
-pkgrel=1
+pkgrel=2
 pkgdesc="Open-source usearch"
 arch=('x86_64')
 url="https://github.com/rcedgar/usearch12"
 license=('GPL-3.0-or-later')
-depends=('gcc-libs')
+# The upstream Makefile links the executable statically.
+depends=()
 makedepends=('gcc' 'make' 'ccache')
 source=(${url}/archive/refs/tags/v${_pkgver}.tar.gz
 	"gcc15.patch::https://github.com/rcedgar/usearch12/compare/master...starsareintherose:usearch12:master.patch")
