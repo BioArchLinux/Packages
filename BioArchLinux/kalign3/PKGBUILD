@@ -3,7 +3,7 @@
 pkgbase=kalign3
 pkgname=('kalign3' 'python-kalign3')
 pkgver=4.0.0
-pkgrel=2
+pkgrel=3
 arch=('x86_64')
 url="https://github.com/TimoLassmann/kalign"
 license=('Apache-2.0')
