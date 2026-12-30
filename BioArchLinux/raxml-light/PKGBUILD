@@ -1,7 +1,7 @@
 pkgname=raxml-light
 _pkgname=RAxML-Light
 pkgver=1.0.9
-pkgrel=4
+pkgrel=5
 pkgdesc="A tool for computing terabyte phylogenies https://doi.org/10.1093/bioinformatics/bts309"
 arch=('x86_64')
 url="https://cme.h-its.org/exelixis/web/software/raxml-light/index.html"
@@ -13,7 +13,7 @@ md5sums=('a2740440b2d498a03bab88fbd6b7432a')
 
 build() {
   cd "${_pkgname}-$pkgver"
-  make -f Makefile.AVX.gcc
+  make -f Makefile.AVX.gcc CC="gcc -std=gnu17 -Wno-error=implicit-function-declaration"
 }
 
 package() {
