@@ -14,3 +14,5 @@ repo_depends:
   - lib32-libxview
   - lucida-fonts
   - readseq
+repo_makedepends:
+  - lib32-libxview
