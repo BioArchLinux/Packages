@@ -2,13 +2,13 @@
 # Contributor: sauliusl
 pkgname=bowtie
 pkgver=1.3.1
-pkgrel=5
+pkgrel=6
 pkgdesc="An alignment tool for short nucleotide sequences against long templates \
 	 https://doi.org/10.1186/gb-2009-10-3-r25"
 url="http://bowtie-bio.sf.net"
 arch=('x86_64' 'aarch64')
 license=('Artistic-2.0')
-depends=('gcc-libs' 'bash' 'perl' 'glibc')
+depends=('libgcc' 'libstdc++' 'bash' 'perl' 'glibc')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/BenLangmead/bowtie/archive/v${pkgver}.tar.gz")
 sha256sums=('147d9fe9652f7c5f351bfc0eb012e06981986fb43bd6bdfe88a95c02eabc6573')
 
