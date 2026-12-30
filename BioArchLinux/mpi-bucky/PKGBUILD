@@ -1,6 +1,6 @@
 pkgname=mpi-bucky
 pkgver=1.4.4
-pkgrel=3
+pkgrel=4
 pkgdesc="Bayesian Untangling of Concordance Knots https://doi.org/10.1093/bioinformatics/btq539"
 arch=('x86_64')
 conflicts=('bucky')
@@ -10,6 +10,17 @@ depends=('libgcc' 'libstdc++' 'boost-libs' 'openmpi')
 makedepends=('clang' 'boost' 'openmpi' 'git')
 source=("git+$url.git")
 sha256sums=('SKIP')
+
+prepare() {
+  cd "$srcdir/$pkgname/src"
+  # OpenMPI no longer provides the deprecated MPI C++ bindings.
+  sed -i \
+    -e 's/MPI::BOOL/MPI_C_BOOL/g' \
+    -e 's/MPI::Init(argc, argv)/MPI_Init(\&argc, \&argv)/g' \
+    -e 's/my_rank = MPI::COMM_WORLD.Get_rank()/MPI_Comm_rank(MPI_COMM_WORLD, \&my_rank)/g' \
+    -e 's/MPI::COMM_WORLD/MPI_COMM_WORLD/g' \
+    bucky.C
+}
 
 build() {
   cd "$srcdir/$pkgname/src"
