@@ -4,12 +4,12 @@
 pkgname=gsalign
 pkgnamecaps=GSAlign
 pkgver=1.0.22
-pkgrel=3
+pkgrel=4
 pkgdesc='An ultra-fast sequence alignment algorithm for intra-species genome comparison. https://doi.org/10.1186/s12864-020-6569-1'
 arch=('x86_64')
 url="https://github.com/hsinnan75/${pkgnamecaps}"
 license=('MIT')
-depends=(gcc-libs zlib)
+depends=(libgcc libstdc++ zlib)
 provides=()
 source=("${pkgver}.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz") 
 sha256sums=('832eb3f570756cf6c0165036994a184e8882b152f3163d50367caa9d0815f619')
