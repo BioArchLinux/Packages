@@ -3,7 +3,7 @@
 
 pkgname=raxml-ng
 pkgver=2.0.2
-pkgrel=2
+pkgrel=3
 pkgdesc="A phylogenetic tree inference tool which uses maximum-likelihood (ML) optimality criterion. https://doi.org/10.1093/bioinformatics/btz305"
 url='https://github.com/amkozlov/raxml-ng'
 arch=('x86_64')
@@ -16,6 +16,8 @@ provides=('raxml-ng')
 conflicts=('raxml-ng-mpi')
 prepare(){
   cd ${srcdir}/raxml-ng
+  # Resolve GitHub-relative submodule URLs before makepkg's local clone does.
+  git config submodule.libs/coraxlib.url https://github.com/Exelixis-Lab/coraxlib.git
   git submodule update --init --recursive
   sed -i "s@-std=c++11@-std=c++14@g" CMakeLists.txt
 }
