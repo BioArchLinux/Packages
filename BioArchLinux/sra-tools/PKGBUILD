@@ -7,7 +7,7 @@
 pkgname=sra-tools
 _dep=ncbi-vdb
 pkgver=3.4.1
-pkgrel=2
+pkgrel=3
 pkgdesc='A collection of tools and libraries for using data in the INSDC Sequence Read Archives'
 url="https://github.com/ncbi/sra-tools"
 source=("$pkgname-$pkgver.tar.gz::https://github.com/ncbi/sra-tools/archive/refs/tags/$pkgver.tar.gz"
@@ -16,15 +16,24 @@ source=("$pkgname-$pkgver.tar.gz::https://github.com/ncbi/sra-tools/archive/refs
 license=('NCBI-PD')
 provides=('ncbi-vdb')
 arch=(x86_64)
-depends=('python' 'glibc' 'libgcc' 'libstdc++' 'java-runtime')
+depends=('python' 'glibc' 'libgcc' 'libstdc++' 'java-runtime' 'bzip2' 'zlib' 'zstd')
 optdepends=('python-ngs: python module for ncbi sra-tools')
-makedepends=('cmake'  'doxygen' 'hdf5' 'mbedtls' 'libxml2' 'java-environment')
+makedepends=('cmake' 'doxygen' 'libxml2' 'java-environment' 'flex' 'bison')
 sha256sums=('874dcbb28b7ebffb5554839254e777b1137b0f0430815bab175068decfe96e98'
             '2fa0919b2842641ead93eeeb45047e87ca480a543b6e4eda15f94d5187e91c85')
 options=(!lto)
 prepare(){
+  # Fix invalid CMake install(SCRIPT CODE ...) syntax for CMake 4.x
+  sed -i 's|install( SCRIPT CODE|install( CODE|g' \
+    "${srcdir}/$_dep-$pkgver/build/env.cmake" \
+    "${srcdir}/$_dep-$pkgver/libs/kfg/CMakeLists.txt"
+
   cd "${srcdir}/$pkgname-$pkgver"
-  #patch -p1 < "${srcdir}/fix_xml_attribute_unused.patch"
+  sed -i 's|install( SCRIPT CODE|install( CODE|g' build/env.cmake
+  # Avoid creating venv and downloading pip/setuptools/wheel during cmake configure
+  sed -i 's|if( NOT LSB_RELEASE_ID_SHORT STREQUAL "Ubuntu" )|if( FALSE )|' build/env.cmake
+  # Avoid embedding $srcdir in usr/bin/sratools
+  sed -i 's|BUILD_PATH="\${BINDIR}"|BUILD_PATH="/usr/bin"|' tools/external/driver-tool/CMakeLists.txt
   # fix permission denied in make install,
   # and we manually install them.
   sed -i 's|/etc/ncbi|${CMAKE_CURRENT_SOURCE_DIR}/etc/ncbi|g' build/env.cmake
@@ -33,16 +42,12 @@ prepare(){
   # Move from /usr/jar/ to /usr/share/java/ngs/
   sed -i 's|install_jar( ngs-java \${CMAKE_INSTALL_PREFIX}/jar/ )|install_jar( ngs-java \${CMAKE_INSTALL_PREFIX}/share/java/ngs/ )|' ngs/ngs-java/CMakeLists.txt
 
-  # Fix Documentation and Source JARs (ngs-doc.jar, ngs-src.jar)
-  # Move from /usr/jar/ to /usr/share/doc/ngs/ (doc) and /usr/share/java/ngs/ 
-  sed -i 's|ngs-doc.jar DESTINATION \${CMAKE_INSTALL_PREFIX}/jar/|ngs-doc.jar DESTINATION \${CMAKE_INSTALL_PREFIX}/share/doc/ngs/|' ngs/ngs-java/CMakeLists.txt
+  # Fix Source JAR (ngs-src.jar)
+  # Move from /usr/jar/ to /usr/share/java/ngs/
   sed -i 's|ngs-src.jar DESTINATION \${CMAKE_INSTALL_PREFIX}/jar/|ngs-src.jar DESTINATION \${CMAKE_INSTALL_PREFIX}/share/java/ngs/|' ngs/ngs-java/CMakeLists.txt
   # 3. Fix Examples JAR (ngs-examples.jar)
   # Moves from /usr/jar/ to /usr/share/java/ngs/
   sed -i 's|\${CMAKE_INSTALL_PREFIX}/jar/|${CMAKE_INSTALL_PREFIX}/share/java/ngs/|g' ngs/ngs-java/examples/CMakeLists.txt
-  # Fix Javadoc directory
-  # Move extracted javadocs from /usr/share/javadoc/ to /usr/share/doc/ngs/ngs-docs/
-  sed -i '/SOURCEPATH \${CMAKE_CURRENT_SOURCE_DIR}/a \            INSTALL_DESTINATION share/doc/ngs/ngs-docs' ngs/ngs-java/CMakeLists.txt
   # Java Examples (move from /usr/share/examples-java to /usr/share/doc/sra-tools/examples/java)
   find ngs -name "CMakeLists.txt" -print0 | xargs -0 sed -i 's|share/examples-java|share/doc/sra-tools/examples/java|g'
   find ngs -name "CMakeLists.txt" -print0 | xargs -0 sed -i 's|examples-java|share/doc/sra-tools/examples/java|g'
@@ -60,6 +65,7 @@ build(){
   install -d  build1
   cd build1
   cmake .. -DCMAKE_BUILD_TYPE='None' \
+        -DLIBS_ONLY=OFF \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -Wno-dev \
@@ -72,6 +78,7 @@ build(){
   install -d  build1
   cd build1
   cmake .. -DCMAKE_BUILD_TYPE='None' \
+        -DTOOLS_ONLY=OFF \
         -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib \
         -DVDB_INCDIR="$srcdir/$_dep-$pkgver/interfaces/" \
         -DVDB_LIBDIR="$srcdir/$_dep-$pkgver/build1/lib/" \
@@ -80,6 +87,14 @@ build(){
         -DCMAKE_C_FLAGS="${CFLAGS} -fno-strict-aliasing -fno-aggressive-loop-optimizations" \
         -DCMAKE_CXX_FLAGS="${CXXFLAGS} -fno-strict-aliasing -fno-aggressive-loop-optimizations"
   make
+}
+
+check(){
+  LD_LIBRARY_PATH="${srcdir}/$_dep-$pkgver/build1/lib" \
+    ctest --test-dir "$pkgname-$pkgver/build1" --output-on-failure \
+      -E 'SlowTest_|Test_FasterqDump_Simple|Test_KFile_Stream|Test_WVDB|Test_Kdbmeta_delete|Test_Prefetch_out_dir_and_file|Test_NGS_Python_install'
+  ctest --test-dir "$_dep-$pkgver/build1" --output-on-failure \
+    -E 'SlowTest_|Test_CIPHER'
 }
 
 package(){
