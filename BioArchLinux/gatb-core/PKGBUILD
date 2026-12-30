@@ -4,7 +4,7 @@ pkgbase=gatb-core
 pkgname=(gatb-core gatb-core-doc)
 _pkgname=gatb-core
 pkgver=1.4.2
-pkgrel=3
+pkgrel=4
 pkgdesc="The Genome Analysis Toolbox with de-Bruijn graph"
 arch=('x86_64')
 url="https://github.com/GATB/gatb-core/tree/master"
@@ -25,19 +25,22 @@ prepare(){
   cp -rf  gatb src
   rm -rf gatb
   patch -p1 < ${srcdir}/gatb.patch
+  # This directory is configured as a standalone project by this PKGBUILD.
+  sed -i '1i cmake_minimum_required(VERSION 3.5)' CMakeLists.txt
   # fix for hdf5
   find src -type f -print0 | xargs -0 sed -i "s|hdf5/hdf5.h|hdf5.h|g"
 }
 build() {
   cd ${srcdir}/gatb-core-${pkgver}/gatb-core/src/build
   cmake .. -DINT128_FOUND=0 -Dgatb-core-version=${pkgver} \
+    -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
     -Dgatb-core-date=$(date -I) -Dgatb-core-flags="-std=c++11 -Wno-invalid-offsetof" \
     -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
   make
 
   # doc
   cd ${srcdir}/gatb-core-${pkgver}/gatb-core/doc
-  cmake . -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/share/doc/${pkgbase}
+  cmake . -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/share/doc/${pkgbase}
   make doc
 }
 
