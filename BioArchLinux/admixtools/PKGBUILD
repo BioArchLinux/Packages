@@ -3,7 +3,7 @@
 pkgname=admixtools
 pkg=AdmixTools
 pkgver=8.0.2
-pkgrel=3
+pkgrel=4
 arch=('x86_64')
 license=('custom-admixtools')
 pkgdesc="Tools test whether admixture occurred and more \
@@ -25,6 +25,8 @@ prepare(){
 build() {
   cd "${pkg}-${pkgver}"
   cd src
+  # The upstream executable rules omit their dependency on libnick.a.
+  make -C nicksrc
   make
 }
 
