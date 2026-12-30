@@ -3,7 +3,7 @@
 
 pkgbase=viennarna
 pkgver=2.8.0
-pkgrel=1
+pkgrel=2
 pkgname=('viennarna' 'python-rna' 'perl-rna')
 pkgdesc="RNA Secondary Structure Prediction and Comparison"
 arch=('x86_64' 'i686')
@@ -53,7 +53,7 @@ package_viennarna() {
   depends=('perl'
             'python'
            'mpfr'
-           'gsl' 'glibc' 'gcc-libs' 'cblas' 'gmp' 'lapack' 'r')
+           'gsl' 'glibc' 'libgcc' 'libgomp' 'libstdc++' 'cblas' 'gmp' 'lapack' 'r')
   optdepends=('gri: create 2D plots of secondary structure landscape with RNA2Dfold')
   provides=('Kinfold=1.4'
             'RNAforester=2.0'
@@ -117,7 +117,7 @@ package_viennarna() {
 }
 
 package_python-rna() {
-  depends=('python' viennarna="${pkgver}" 'glibc' 'gcc-libs' 'cblas' 'mpfr' 'gsl' 'gmp')
+  depends=('python' viennarna="${pkgver}" 'glibc' 'libgcc' 'libgomp' 'libstdc++' 'cblas' 'mpfr' 'gsl' 'gmp')
   cd "${srcdir}/ViennaRNA-${pkgver}"
   install -Dm644 COPYING "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
   cd interfaces/Python
@@ -125,7 +125,7 @@ package_python-rna() {
 }
 
 package_perl-rna() {
-  depends=('perl' viennarna="${pkgver}" 'glibc' 'gcc-libs' 'cblas' 'mpfr' 'gsl' 'gmp')
+  depends=('perl' viennarna="${pkgver}" 'glibc' 'libgcc' 'libgomp' 'libstdc++' 'cblas' 'mpfr' 'gsl' 'gmp')
   cd "${srcdir}/ViennaRNA-${pkgver}"
   install -Dm644 COPYING "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
   cd interfaces/Perl

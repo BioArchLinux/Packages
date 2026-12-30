@@ -4,7 +4,7 @@
 pkgname=sdsl-lite
 _packager=vgteam
 pkgver=2.4
-pkgrel=1
+pkgrel=2
 pkgdesc="Succinct Data Structure Library"
 arch=('i686' 'x86_64')
 url="https://github.com/vgteam/sdsl-lite"
@@ -13,7 +13,8 @@ depends=(
         'libdivsufsort'
         'nodejs-d3'
         'glibc'
-        'gcc-libs'
+        'libgcc'
+        'libstdc++'
 )
 makedepends=('cmake' 'quilt' 'doxygen')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/vgteam/sdsl-lite/archive/refs/tags/v${pkgver}-vgteam.tar.gz"

@@ -4,12 +4,12 @@
 
 pkgname=soci
 pkgver=4.1.4
-pkgrel=3
+pkgrel=4
 pkgdesc="Database access library for C++"
 arch=('i686' 'x86_64')
 url="http://soci.sf.net"
 license=('custom:boost')
-depends=('gcc-libs' 'glibc' 'sqlite3' 'unixodbc')
+depends=('libgcc' 'libstdc++' 'glibc' 'sqlite3' 'unixodbc')
 makedepends=('cmake' 'postgresql-libs' 'boost')
 optdepends=('oracle-instantclient-basic: support for oracle databases'
             'libmysqlclient: support for mysql databases'

@@ -5,13 +5,13 @@
 
 pkgname=gri
 pkgver=2.12.27
-pkgrel=2
+pkgrel=3
 epoch=1
 pkgdesc="A script-based language for scientific graphics programming"
 arch=('i686' 'x86_64')
 license=('GPL-3.0-or-later')
 url="http://gri.sourceforge.net/"
-depends=('perl' 'glibc' 'readline' 'gcc-libs' 'netcdf')
+depends=('perl' 'glibc' 'readline' 'libgcc' 'libstdc++' 'netcdf')
 makedepends=('ghostscript' 'netcdf' 'imagemagick' 'texlive-core' 'perl-perl4-corelibs' 'git')
 source=('gri::git+https://github.com/dankelley/gri.git')
 md5sums=('SKIP')

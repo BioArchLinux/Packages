@@ -6,7 +6,7 @@
 pkgname=r-mkl
 _name=R
 pkgver=4.6.2
-pkgrel=1
+pkgrel=2
 pkgdesc="Language and environment for statistical computing and graphics, linked to the Intel(R) MKL."
 _pkgdesc="Language and environment for statistical computing and graphics"
 arch=('x86_64')
@@ -21,7 +21,10 @@ depends=('intel-oneapi-mkl'
          'icu'
          'glib2'
          'java-runtime'
-         'gcc-libs'
+         'libgcc'
+         'libgfortran'
+         'libgomp'
+         'libquadmath'
          'glibc'
          'libtirpc'
          'libjpeg-turbo'
