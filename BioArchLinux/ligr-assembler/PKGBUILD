@@ -1,7 +1,7 @@
 pkgname=ligr-assembler
 _pkgname=LIGR-Assembler
 pkgver=2.05
-pkgrel=3
+pkgrel=4
 pkgdesc='sequence assembly program'
 arch=('x86_64')
 url='https://sourceforge.net/projects/ligr-assembler/'
@@ -12,7 +12,8 @@ sha1sums=('4259cce4c5e24ca1d41d0406acc5b7d05638762b')
 
 build() {
   cd $srcdir/$_pkgname-$pkgver/src
-  make 
+  # Legacy qsort/bsearch callbacks predate the const void * prototypes.
+  make CC="gcc -std=gnu17 -Wno-error=incompatible-pointer-types"
 }
 
 package() {
