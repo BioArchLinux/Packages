@@ -4,12 +4,12 @@ pkgbase=gatb-core
 pkgname=(gatb-core gatb-core-doc)
 _pkgname=gatb-core
 pkgver=1.4.2
-pkgrel=2
+pkgrel=3
 pkgdesc="The Genome Analysis Toolbox with de-Bruijn graph"
 arch=('x86_64')
 url="https://github.com/GATB/gatb-core/tree/master"
 license=('AGPL')
-depends=('gcc-libs')
+depends=('libgcc' 'libstdc++')
 makedepends=('gcc' 'make' 'cmake' 'doxygen' 'hdf5' 'boost' 'graphviz')
 
 source=(${_pkgname}-${pkgver}.tar.gz::https://github.com/GATB/gatb-core/archive/refs/tags/v${pkgver}.tar.gz
