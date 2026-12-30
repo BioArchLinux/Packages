@@ -2,7 +2,7 @@
 # Contributor: Abhishek Dasgupta <abhidg@gmail.com>
 pkgname=primer3
 pkgver=2.6.1
-pkgrel=3
+pkgrel=4
 pkgdesc="Tool to design flanking oligo nucleotides for DNA amplification. https://doi.org/10.1093/nar/gks596"
 arch=('i686' 'x86_64')
 license=('GPL2')
@@ -10,6 +10,11 @@ depends=('libgcc' 'libstdc++')
 url="https://github.com/$pkgname-org/$pkgname"
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
 sha256sums=('805cef7ef39607cd40f0f5bb8b32e35e20007153a0a55131dd430ce644c8fb9e')
+
+prepare() {
+  # stdlib.h already supplies the correct strtod prototype.
+  sed -i '/^extern double strtod();/d' "$srcdir/$pkgname-$pkgver/src/read_boulder.c"
+}
 
 build() {
   cd "$srcdir"/$pkgname-$pkgver/src
