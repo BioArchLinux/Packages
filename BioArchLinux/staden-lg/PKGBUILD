@@ -1,6 +1,6 @@
 pkgname=staden-lg
 pkgver=12.1.1
-pkgrel=4
+pkgrel=5
 pkgdesc="STADEN Last Generation"
 arch=('x86_64')
 url="https://github.com/starsareintherose/$pkgname"
@@ -15,23 +15,24 @@ sed -i "s@xmep.png@Xmep.png@g" xmep.desktop
 sed -i "s@xsap.png@Xsap.png@g" xsap.desktop
 }
 build(){
+local _cc="gcc -std=gnu89 -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=incompatible-pointer-types"
 # build easy
 for pkgalone in ted newted abi alf Misc cop convert expGetSeq frog getMCH indexseqlibs bap/osp-bits
 do
 cd $srcdir/$pkgname/src/$pkgalone
-make
+make CC="$_cc"
 done
 
 # compile x related
 cd $srcdir/$pkgname/src/staden
 bash gen_a.sh
-make mep dap sap splitp1 splitp2 splitp3 gip sethelp convert_project sapf nipf xmep xdap xsap
+make CC="$_cc" mep dap sap splitp1 splitp2 splitp3 gip sethelp convert_project sapf nipf xmep xdap xsap
 cd $srcdir/$pkgname/src/bap
-make bap xbap
+make CC="$_cc" bap xbap
 for pkgalone in vepe update_subclones scf
 do
 cd $srcdir/$pkgname/src/$pkgalone
-make
+make CC="$_cc"
 done
 }
 package(){
