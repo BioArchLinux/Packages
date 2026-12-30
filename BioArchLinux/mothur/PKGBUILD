@@ -4,13 +4,13 @@
 
 pkgname=mothur
 pkgver=1.48.6
-pkgrel=3
+pkgrel=4
 pkgdesc='A bioinformatics program for analyzing microbial communities.'
 arch=('x86_64')
 url='https://www.mothur.org/'
 license=('GPL-3.0-only')
 provides=('uchime')
-depends=('readline' 'glibc' 'gcc-libs' 'boost-libs' 'hdf5' 'gsl')
+depends=('readline' 'glibc' 'libgcc' 'libstdc++' 'boost-libs' 'hdf5' 'gsl')
 makedepends=('boost')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/${pkgname}/${pkgname}/archive/v${pkgver}.tar.gz"
         "boost-gcc-fixes.patch"
