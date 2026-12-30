@@ -9,7 +9,7 @@ post_build_script: |
   update_aur_repo()
 update_on:
   - source: cmd
-    cmd: curl -sS https://github.com/zwickl/garli/tree/master/garli/tags | jq -r '.payload.tree.items[] | select(.name | test("^[0-9]+\\.[0-9]+-release$")) | .name | match("[0-9]+\\.[0-9]+") | .string' | sort -Vr | head -n 1
+    cmd: curl -fsSL 'https://api.github.com/repos/zwickl/garli/contents/garli/tags?ref=master' | jq -er '[.[] | .name | select(test("^[0-9]+\\.[0-9]+-release$")) | sub("-release$"; "")] | sort_by(split(".") | map(tonumber)) | last'
   - alias: alpm-lilac
     alpm: ncl
     strip_release: true
