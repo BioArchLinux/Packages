@@ -2,7 +2,7 @@
 
 pkgname=decenttree
 pkgver=1.0.0
-pkgrel=2
+pkgrel=3
 pkgdesc="Fast Neighbor-Joining and other distance-based methods for phylogenetics \
 	https://doi.org/10.1093/bioinformatics/btad536"
 arch=(x86_64)
