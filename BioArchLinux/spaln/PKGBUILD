@@ -1,37 +1,56 @@
 # Maintainer: Bipin Kumar <kbipinkumar@pm.me>
 
 pkgname=spaln
-pkgver=3.0.2
-pkgrel=3
+pkgver=3.0.9
+pkgrel=0
 pkgdesc='Splicing-aware transcript (cDNA/EST or protein sequences) alignment to genomic DNA'
 arch=('x86_64')
 url='https://github.com/ogotoh/spaln'
-license=('GPL2')
+license=('GPL-2.0-or-later')
 depends=('zlib' 'perl' 'glibc' 'libgcc' 'libstdc++')
-source=("${pkgname}-${pkgver}.tar.gz::https://github.com/ogotoh/spaln/archive/refs/tags/ver${pkgver}.tar.gz"
+source=("${pkgname}-${pkgver}.tar.gz::https://github.com/ogotoh/spaln/archive/refs/tags/ver.${pkgver}.tar.gz"
         "spaln.sh"
         "spaln.csh"
-        "harden.patch::https://patch-diff.githubusercontent.com/raw/ogotoh/spaln/pull/65.diff")
-sha256sums=('830e02617c90cd9f245b406e29d4ab03fe29712832eff837ce24431db14a5555'
+        "harden.patch")
+sha256sums=('432730994b9e6dbb4ee8e310a2336a9829dbd1d7b731e453ece6526cf071eeae'
             '9a0b4fa808ab2d88d277cbe5d49b6ed02eff768c45409cba70d4132230ca676d'
             '9b77f3a31dd260703a8cefc6416794fc0ddb04999cd5078be9c5a287664561d1'
-            '689b5e7166a03dcb8c62d47bc526bf3df6aa085dbbfd4fb215b4dcb6518ca63b')
+            '3946347fe02a08822a132916cee6c870d843841611700a10eb60b72ea2003f13')
 
 prepare() {
-  cd ${pkgname}-ver${pkgver}/src
+  cd ${pkgname}-ver.${pkgver}/src
   patch -p2 < "${srcdir}"/harden.patch
   CFLAGS=${CFLAGS} ./configure --exec_prefix=/usr/bin --table_dir=/usr/share/spaln/table --alndbs_dir=/usr/share/spaln/seqdb
   
 }
 
 build() {
-  cd ${pkgname}-ver${pkgver}/src 
+  cd ${pkgname}-ver.${pkgver}/src
   make -j1
   
 }
 
+check() {
+  local tmpdir
+  tmpdir=$(mktemp -d)
+  trap 'rm -rf "$tmpdir"' RETURN
+
+  cd "$tmpdir"
+  gzip -cd "${srcdir}/${pkgname}-ver.${pkgver}/seqdb/dictdisc_g.gf.gz" > dictdisc_g.gf
+  gzip -cd "${srcdir}/${pkgname}-ver.${pkgver}/seqdb/dictdisc.cf.gz" > dictdisc.cf
+
+  export PATH="${srcdir}/${pkgname}-ver.${pkgver}/src:${PATH}"
+  export ALN_TAB="${srcdir}/${pkgname}-ver.${pkgver}/table"
+  export ALN_DBS="$tmpdir"
+
+  spaln -Wdictdisc_g.bkn -KD dictdisc_g.gf
+  local out
+  out=$(spaln -Q7 -O4 -d dictdisc_g dictdisc.cf)
+  test -n "$out"
+}
+
 package() {
-  cd ${pkgname}-ver${pkgver}/src
+  cd ${pkgname}-ver.${pkgver}/src
   make DESTDIR=${pkgdir} install
   # set paths to tables and alndbs
   install -dm755 "${pkgdir}"/etc/profile.d/
