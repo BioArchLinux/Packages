@@ -2,12 +2,12 @@
 pkgname=star
 _pkgname=STAR
 pkgver=2.7.11b
-pkgrel=1
+pkgrel=2
 pkgdesc="RNA-seq aligner"
 arch=('x86_64')
 url="https://github.com/alexdobin/STAR"
 license=('MIT')
-depends=('gcc-libs' 'zlib' 'glibc')
+depends=('libgcc' 'libstdc++' 'libgomp' 'zlib' 'glibc')
 makedepends=('vim')
 optdepends=()
 source=(https://github.com/alexdobin/STAR/archive/refs/tags/$pkgver.tar.gz)
