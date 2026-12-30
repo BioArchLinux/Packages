@@ -3,13 +3,13 @@
 # Contributor: Bipin Kumar <kbipinkumar@pm.me>
 pkgname=canu
 pkgver=2.3
-pkgrel=2
+pkgrel=3
 pkgdesc="A single molecule sequence assembler for large and small genomes. https://doi.org/10.1101/gr.215087.116"
 arch=('i686' 'x86_64')
 url="https://canu.readthedocs.io/en/latest/"
 license=('GPL-2.0-only AND BSD-3-Clause AND LicenseRef-Public Domain')
 makedepends=('git')
-depends=('gcc-libs' 'glibc' 'perl' 'mhap' 'zlib' 'xz' 'curl' 'bzip2')
+depends=('libgcc' 'libstdc++' 'libgomp' 'glibc' 'perl' 'mhap' 'zlib' 'xz' 'curl' 'bzip2')
 optdepends=('gnuplot')
 options=('staticlibs')
 source=("${pkgname}.${pkgver}.tar.xz::https://github.com/marbl/canu/releases/download/v${pkgver}/canu-${pkgver}.tar.xz"
