@@ -8,5 +8,5 @@ post_build_script: |
   git_pkgbuild_commit()
 update_on:
   - source: regex
-    url: "http://www.clustal.org/download/current"
-    regex: 'clustalw-(\d+.\d+)'
+    url: "https://deb.debian.org/debian/pool/main/c/clustalw/"
+    regex: 'clustalw_(\d+\.\d+)\+lgpl\.orig\.tar\.gz'

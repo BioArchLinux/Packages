@@ -2,7 +2,7 @@
 
 pkgname=clustalw
 pkgver=2.1
-pkgrel=7
+pkgrel=8
 pkgdesc='Multiple alignment of nucleic acid and protein sequences (command line tool). https://doi.org/10.1093/bioinformatics/btm404'
 arch=('x86_64')
 url='http://www.clustal.org/clustal2'
@@ -14,7 +14,7 @@ depends=(
 makedepends=(
 )
 options=(!emptydirs)
-source=("${pkgname}-${pkgver}.tar.gz::http://www.clustal.org/download/current/clustalw-${pkgver}.tar.gz")
+source=("${pkgname}-${pkgver}.tar.gz::https://deb.debian.org/debian/pool/main/c/clustalw/clustalw_${pkgver}+lgpl.orig.tar.gz")
 sha256sums=('e052059b87abfd8c9e695c280bfba86a65899138c82abccd5b00478a80f49486')
 
 build() {
