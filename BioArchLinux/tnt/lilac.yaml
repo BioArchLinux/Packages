@@ -3,12 +3,22 @@ maintainers:
   - github: starsareintherose
     email: kuoi@bioarchlinux.org
 pre_build_script: |
+  import re
+  if not re.fullmatch(r'\d{4}\.\d{2}\.\d{2}', _G.newver):
+      raise ValueError(f'Invalid TNT release date: {_G.newver!r}')
   update_pkgver_and_pkgrel(_G.newver)
 post_build_script: |
   git_pkgbuild_commit()
 update_on:
   - source: cmd
-    cmd: curl -sS -k https://www.lillo.org.ar/phylogeny/ | grep 'tnt' | sed 's@-@.@g' | awk '{print $6}'
+    cmd: >-
+      curl -fsSL --retry 3 https://www.lillo.org.ar/phylogeny/tnt/ |
+      python -c 'import datetime, html, re, sys;
+      text = re.sub(r"<[^>]*>", " ", html.unescape(sys.stdin.buffer.read().decode("windows-1252", errors="replace")));
+      match = re.search(r"last\s+update\s*:\s*([A-Za-z]+\s+\d{1,2},\s+\d{4})", text, re.I);
+      assert match is not None, "TNT release date not found on upstream page";
+      date = re.sub(r"\s+", " ", match.group(1));
+      print(datetime.datetime.strptime(date, "%B %d, %Y").strftime("%Y.%m.%d"))'
 repo_depends:
   - ncurses5-compat-libs
   - pvm
