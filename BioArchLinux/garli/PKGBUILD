@@ -1,11 +1,11 @@
 pkgname=garli
 pkgver=2.1
-pkgrel=5
+pkgrel=6
 pkgdesc="Phylogenetic analysis of molecular sequence data using the maximum-likelihood criterion"
 arch=('x86_64')
 url="https://github.com/zwickl/garli"
 license=('GPL2')
-depends=('gcc-libs' 'ncl')
+depends=('libgcc' 'libstdc++' 'ncl')
 makedepends=('make' 'autoconf' 'git')
 source=("git+$url.git")
 sha256sums=('SKIP')
