@@ -3,7 +3,7 @@
 pkgname=kmerinshort
 _pkgname=KmerInShort
 pkgver=1.0.1
-pkgrel=2
+pkgrel=3
 pkgdesc="short kmer counter"
 arch=('x86_64')
 url="https://github.com/rizkg/KmerInShort"
@@ -24,6 +24,7 @@ prepare() {
 build() {
   cd "$_pkgname"/build
   cmake ../ -DCMAKE_C_FLAGS='-Wno-error' -DCMAKE_CXX_FLAGS='-Wno-error' \
+    -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
     -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
   make
 }
