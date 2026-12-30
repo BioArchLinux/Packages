@@ -2,10 +2,10 @@
 
 pkgname=pid_children
 pkgver=2024.07.22
-pkgrel=1
+pkgrel=2
 pkgdesc='A simple program outputs descendant process ids for each pid given on the command line'
 arch=(x86_64)
-depends=(gcc-libs)
+depends=(libgcc)
 makedepends=(git rust)
 conflicts=(pid_children)
 provides=("pid_children=$pkgver")
