@@ -3,12 +3,12 @@
 # Contributor: Damir Perisa <damir.perisa@bluewin.ch>
 pkgname=muscle
 pkgver=5.3
-pkgrel=2
+pkgrel=3
 pkgdesc="Multiple sequence alignment software enabling improved estimates of phylogenetic tree confidence by ensemble bootstrapping. https://doi.org/10.1101/2021.06.20.449169"
 arch=('i686' 'x86_64')
 url="https://github.com/rcedgar/muscle"
 license=('GPL-3.0-or-later')
-depends=('gcc-libs' 'glibc')
+depends=('libgcc' 'libstdc++' 'libgomp' 'glibc')
 makedepends=('python' 'bash' 'wget')
 source=($pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
 sha256sums=('74b22a94e630b16015c2bd9ae83aa2be2c2048d3e41f560b2d4a954725c81968')
