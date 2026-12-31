@@ -1,0 +1,29 @@
+--- a/gatb-core/gatb-core/thirdparty/hdf5/src/H5Dio.c
++++ b/gatb-core/gatb-core/thirdparty/hdf5/src/H5Dio.c
+@@ -470,7 +470,7 @@
+     if(TRUE == H5S_select_shape_same(mem_space, file_space) &&
+             H5S_GET_EXTENT_NDIMS(mem_space) != H5S_GET_EXTENT_NDIMS(file_space)) {
+-        void *adj_buf = NULL;   /* Pointer to the location in buf corresponding  */
++        const void *adj_buf = NULL; /* Pointer to the location in buf corresponding */
+                                 /* to the beginning of the projected mem space.  */
+ 
+         /* Attempt to construct projected dataspace for memory dataspace */
+         if(H5S_select_construct_projection(mem_space, &projected_mem_space,
+@@ -481,7 +481,7 @@
+ 
+         /* Switch to using projected memory dataspace & adjusted buffer */
+         mem_space = projected_mem_space;
+-        buf = adj_buf;
++        buf = (void *)adj_buf; /* The read caller supplied a writable buffer. */
+     } /* end if */
+ 
+ 
+@@ -696,7 +696,7 @@
+     if(TRUE == H5S_select_shape_same(mem_space, file_space) &&
+             H5S_GET_EXTENT_NDIMS(mem_space) != H5S_GET_EXTENT_NDIMS(file_space)) {
+-        void *adj_buf = NULL;   /* Pointer to the location in buf corresponding  */
++        const void *adj_buf = NULL; /* Pointer to the location in buf corresponding */
+                                 /* to the beginning of the projected mem space.  */
+ 
+         /* Attempt to construct projected dataspace for memory dataspace */
+         if(H5S_select_construct_projection(mem_space, &projected_mem_space,

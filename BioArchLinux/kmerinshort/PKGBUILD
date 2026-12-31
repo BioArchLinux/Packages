@@ -3,7 +3,7 @@
 pkgname=kmerinshort
 _pkgname=KmerInShort
 pkgver=1.0.1
-pkgrel=4
+pkgrel=5
 pkgdesc="short kmer counter"
 arch=('x86_64')
 url="https://github.com/rizkg/KmerInShort"
@@ -13,15 +13,19 @@ depends=('libgcc' 'libstdc++' 'zlib')
 makedepends=('gcc' 'make' 'cmake' 'git')
 
 source=(git+https://github.com/rizkg/KmerInShort.git#tag=v${pkgver}
-        hdf5-generated-headers.patch)
+        hdf5-generated-headers.patch
+        hdf5-projection-types.patch)
 sha256sums=('SKIP'
-            '317e250000ef2837c5f9791289929039f75cdf6b98eeb7c6b022c88109e0e108')
+            '317e250000ef2837c5f9791289929039f75cdf6b98eeb7c6b022c88109e0e108'
+            '5e27f3088e4dad4db559703fdfbd0ea785cdd999d1a338d1932f4fd3ed300d36')
 prepare() {
   cd "$_pkgname"
   git submodule update --init --recursive
   # The generated HDF5 headers are shipped in this pinned submodule. Copy
   # them instead of registering filenames as CMake TARGETs.
   patch -Np1 -i "$srcdir/hdf5-generated-headers.patch"
+  # Match H5S_select_construct_projection's const void ** output parameter.
+  patch -Np1 -i "$srcdir/hdf5-projection-types.patch"
   mkdir -p build
 
   sed -i '/sys\/vtimes.h/d' gatb-core/gatb-core/src/gatb/system/impl/SystemInfoCommon.cpp
