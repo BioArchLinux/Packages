@@ -3,7 +3,7 @@
 pkgname=kmerinshort
 _pkgname=KmerInShort
 pkgver=1.0.1
-pkgrel=3
+pkgrel=4
 pkgdesc="short kmer counter"
 arch=('x86_64')
 url="https://github.com/rizkg/KmerInShort"
@@ -12,11 +12,16 @@ license=('AGPL')
 depends=('libgcc' 'libstdc++' 'zlib')
 makedepends=('gcc' 'make' 'cmake' 'git')
 
-source=(git+https://github.com/rizkg/KmerInShort.git#tag=v${pkgver})
-sha256sums=('SKIP')
+source=(git+https://github.com/rizkg/KmerInShort.git#tag=v${pkgver}
+        hdf5-generated-headers.patch)
+sha256sums=('SKIP'
+            '317e250000ef2837c5f9791289929039f75cdf6b98eeb7c6b022c88109e0e108')
 prepare() {
   cd "$_pkgname"
   git submodule update --init --recursive
+  # The generated HDF5 headers are shipped in this pinned submodule. Copy
+  # them instead of registering filenames as CMake TARGETs.
+  patch -Np1 -i "$srcdir/hdf5-generated-headers.patch"
   mkdir -p build
 
   sed -i '/sys\/vtimes.h/d' gatb-core/gatb-core/src/gatb/system/impl/SystemInfoCommon.cpp
