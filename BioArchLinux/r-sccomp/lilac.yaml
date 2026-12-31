@@ -3,7 +3,9 @@ maintainers:
 - github: pekkarr
   email: pekkarr@protonmail.com
 repo_depends:
+- cmdstan
 - r-cli
+- r-cmdstanr
 - r-crayon
 - r-dplyr
 - r-fansi

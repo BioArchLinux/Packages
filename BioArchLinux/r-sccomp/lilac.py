@@ -9,6 +9,7 @@ from lilac_r_utils import r_pre_build
 def pre_build():
     r_pre_build(_G,
                 expect_systemrequirements = "CmdStan (https://mc-stan.org/users/interfaces/cmdstan), C++14",
+                extra_r_depends_cb = lambda _: ["cmdstanr"],
                )
 
 def post_build():
