@@ -3,7 +3,7 @@
 pkgname=kmerinshort
 _pkgname=KmerInShort
 pkgver=1.0.1
-pkgrel=5
+pkgrel=6
 pkgdesc="short kmer counter"
 arch=('x86_64')
 url="https://github.com/rizkg/KmerInShort"
@@ -15,7 +15,7 @@ makedepends=('gcc' 'make' 'cmake' 'git')
 source=(git+https://github.com/rizkg/KmerInShort.git#tag=v${pkgver}
         hdf5-generated-headers.patch
         hdf5-projection-types.patch)
-sha256sums=('SKIP'
+sha256sums=('893fafc17ad04a3173703c51ad5d99521ba06d6f5bad3845b43569c77a21478e'
             '317e250000ef2837c5f9791289929039f75cdf6b98eeb7c6b022c88109e0e108'
             '5e27f3088e4dad4db559703fdfbd0ea785cdd999d1a338d1932f4fd3ed300d36')
 prepare() {
