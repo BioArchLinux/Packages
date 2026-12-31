@@ -2,7 +2,7 @@
 
 pkgname=tracy
 pkgver=0.7.8
-pkgrel=3
+pkgrel=4
 pkgdesc="Basecalling, alignment, assembly and deconvolution of Sanger Chromatogram trace files. https://doi.org/10.1186/s12864-020-6635-8"
 arch=('x86_64')
 url="https://github.com/gear-genomics/tracy"
@@ -15,6 +15,9 @@ sha256sums=('c7866ce5283408d1ecc8ca0fd5123858e3b4be15944f8ef30c5e8b2d77a75b67')
 prepare(){
 	cd $srcdir/$pkgname
 	git submodule update --init --recursive
+	# /usr/include is already a default search path. Adding it with -isystem
+	# breaks libstdc++'s include_next lookup with recent GCC.
+	sed -i 's/-isystem ${HTSLIBINCDIR}//g;s/-isystem ${BOOSTINCDIR}//g' Makefile
 }
 
 build(){
