@@ -5,7 +5,7 @@ _pkgname=paran
 _pkgver=1.5.6
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
-pkgrel=3
+pkgrel=4
 pkgdesc="Horn's Test of Principal Components/Factors"
 arch=(any)
 url="https://cran.r-project.org/package=$_pkgname"
