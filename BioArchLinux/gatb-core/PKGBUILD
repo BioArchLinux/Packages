@@ -4,7 +4,7 @@ pkgbase=gatb-core
 pkgname=(gatb-core gatb-core-doc)
 _pkgname=gatb-core
 pkgver=1.4.2
-pkgrel=4
+pkgrel=5
 pkgdesc="The Genome Analysis Toolbox with de-Bruijn graph"
 arch=('x86_64')
 url="https://github.com/GATB/gatb-core/tree/master"
@@ -27,6 +27,9 @@ prepare(){
   patch -p1 < ${srcdir}/gatb.patch
   # This directory is configured as a standalone project by this PKGBUILD.
   sed -i '1i cmake_minimum_required(VERSION 3.5)' CMakeLists.txt
+  # The documentation is also configured as a standalone CMake project.
+  sed -i '1i cmake_minimum_required(VERSION 3.5)\nproject(gatb-core-doc NONE)' \
+    ../doc/CMakeLists.txt
   # fix for hdf5
   find src -type f -print0 | xargs -0 sed -i "s|hdf5/hdf5.h|hdf5.h|g"
 }
