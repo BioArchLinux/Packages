@@ -14,7 +14,7 @@ _securityver=2
 _updatever=7
 pkgver=${_majorver}.${_minorver}.${_securityver}.u${_updatever}
 # pkgver=${_majorver}.u${_updatever}
-pkgrel=4
+pkgrel=5
 _git_tag=jdk-${_majorver}.${_minorver}.${_securityver}+${_updatever}
 # _git_tag=jdk-${_majorver}+${_updatever}
 arch=('x86_64')
@@ -90,6 +90,11 @@ build() {
   # collect2: error: ld returned 1 exit status
   _CFLAGS=${CFLAGS/-fexceptions/}
   _CXXFLAGS=${CXXFLAGS/-fexceptions/}
+  # JDK 23's fontmanager compilation does not propagate the system HB flags.
+  local _harfbuzz_cflags
+  _harfbuzz_cflags=$(pkg-config --cflags harfbuzz)
+  _CFLAGS+=" ${_harfbuzz_cflags}"
+  _CXXFLAGS+=" ${_harfbuzz_cflags}"
 
   # CFLAGS, CXXFLAGS and LDFLAGS are ignored as shown by a warning
   # in the output of ./configure unless used like such:
