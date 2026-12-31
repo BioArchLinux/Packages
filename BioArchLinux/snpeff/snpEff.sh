@@ -25,4 +25,43 @@ else
     fi
 fi
 
-exec "$JAVA_EXEC" -jar '/usr/share/java/snpEff/snpEff.jar' "${@}"
+exec_jar() {
+    exec "$JAVA_EXEC" -jar '/usr/share/java/snpEff/snpEff.jar' "${@}"
+}
+
+USE_DEFAULT_CONFIG=1
+if [ "$#" -eq 0 ] || [ -f "./snpEff.config" ]; then
+    USE_DEFAULT_CONFIG=0
+else
+    case "$1" in
+        -h|-help|--help|-version)
+            USE_DEFAULT_CONFIG=0
+            ;;
+    esac
+fi
+
+if [ "$USE_DEFAULT_CONFIG" -eq 1 ]; then
+    for arg in "$@"; do
+        case "$arg" in
+            -c|-C|-config|-Config|-CONFIG)
+                USE_DEFAULT_CONFIG=0
+                break
+                ;;
+        esac
+    done
+fi
+
+if [ "$USE_DEFAULT_CONFIG" -eq 1 ]; then
+    CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/snpeff"
+    USER_CONFIG="$CONFIG_DIR/snpEff.config"
+    if [ ! -f "$USER_CONFIG" ]; then
+        mkdir -p "$CONFIG_DIR"
+        cp '/usr/share/java/snpEff/snpEff.config' "$USER_CONFIG"
+        if [ -n "$XDG_DATA_HOME" ]; then
+            sed -i "s|~/.local/share/snpeff|$XDG_DATA_HOME/snpeff|g" "$USER_CONFIG"
+        fi
+    fi
+    exec_jar "${@}" -c "$USER_CONFIG"
+else
+    exec_jar "${@}"
+fi

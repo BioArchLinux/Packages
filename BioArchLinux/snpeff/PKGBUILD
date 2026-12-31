@@ -5,14 +5,14 @@ _pkgname=SnpEff
 _pkg2=SnpSift
 pkgver=5.4c
 _pkgver2=5.4b
-pkgrel=3
+pkgrel=5
 pkgdesc="Genetic variant annotation and effect prediction toolbox. doi:10.4161/fly.19695"
 arch=('any')
 url="https://pcingola.github.io/SnpEff/"
 provides=('SnpSift')
 license=('MIT')
-depends=('java-runtime>=21' 'python' 'perl' 'antlr4')
-makedepends=('maven' 'java-environment>=21' 'git')
+depends=('java-runtime>=21' 'sh')
+makedepends=('maven' 'java-environment>=21')
 source=("$_pkgname-$pkgver.tar.gz::https://github.com/pcingola/SnpEff/archive/refs/tags/v$pkgver.tar.gz"
         "$_pkg2-${_pkgver2}.tar.gz::https://github.com/pcingola/SnpSift/archive/refs/tags/v${_pkgver2}.tar.gz"
         "https.patch::https://patch-diff.githubusercontent.com/raw/pcingola/SnpSift/pull/84.patch"
@@ -22,13 +22,18 @@ source=("$_pkgname-$pkgver.tar.gz::https://github.com/pcingola/SnpEff/archive/re
 sha512sums=('01b2958af4e48da7939b33b6936dd2339461c0452a5a68abe09b45f33452910bd812b0274db4d2dc0057f32d6e441b72d2d6bf0817af2131091099c94d72695b'
             '93edac1813220045330d571576f17554d31323db59af8fc23012f18cd015be20c533014e4cb9748b5349ab0941db58443c6730164dd4b35eb5602fbd9168daa6'
             'eb802167761ea7de0b7fdb60b0cc9440d40ea21fe6ed164dc900452e224d71039a8e187e1b7a6499b91338580378c33aa678a23b81f3e27f0f939a4cd3ef6a0c'
-            'a4efd1aa0418ed5b156b5f85c6299bd3d3e2422364446ee5cb58d827f60512b7bfc8c44b23add54795ccd093c104574cd210c552a5c978c8d11195f38ad29d43'
-            '53304f77ba01ad45008ca0b86f84e9797093abc09e0b72689bbb14c0b876aac77be19ffe2a968ce9958d776c1aa29aa056d1faba04609f9a53dfca7b26b00884')
+            'bac8bb455686d144e5f384c8585dfdf8bcc128a83c22ea2ab060db00c84522e04190bec3068e2051b119d9eebb4b03bd1e4f59ac64940103a957d3a911963374'
+            '679834875cc344c5e913b9f3063f63351b02daf2da783096f9bf7bbac4234c57f6c7c9cb00ae96a53cf8f321bbfae4ad1ce60c0ba9cea41328c217d1dfbcc829')
 prepare() {
 
     cd "${srcdir}/$_pkgname-$pkgver"
     # add correct version in pom.xml of SnpEff
         sed -i "6s/\(<version>\).*\(<\/version>\)/\1${pkgver}\2/g" pom.xml
+    # configure default data and database paths under user's home (~/.local/share/snpeff)
+        sed -i \
+            -e 's|^data\.dir = \./data/$|data.dir = ~/.local/share/snpeff/data/|' \
+            -e 's|= \./db/|= ~/.local/share/snpeff/db/|g' \
+            config/snpEff.config
     # fix pom.xml of SnpSift
         cd "${srcdir}/$_pkg2-${_pkgver2}"
         ## fix http sources for dependencies
