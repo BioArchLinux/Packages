@@ -2,33 +2,38 @@
 # Contributor: sukanka <su975853527 at gmail>
 pkgname=augustus
 _pkgname=Augustus
-pkgver=3.5.0
-pkgrel=5
+pkgver=3.6.0
+pkgrel=0
 pkgdesc="A eukaryotic gene prediction program"
 arch=('i686' 'x86_64')
 url="http://augustus.gobics.de/"
-license=('custom:Artistic-2.0')
-depends=('bamtools'  'boost-libs' 'gsl' 'mysql++' 'sqlite' 'python' 'lpsolve' 'perl' 'htslib' 'python-pandas' 'python-numpy' 'python-biopython' 'mariadb-libs' 'gcc-libs' 'glibc' 'bash')
+license=('Artistic-2.0')
+depends=('bamtools' 'boost-libs' 'gsl' 'mysql++' 'sqlite' 'python' 'lpsolve' 'perl' 'htslib' 'python-pandas' 'python-numpy' 'python-biopython' 'mariadb-libs' 'libgcc' 'libstdc++' 'glibc' 'bash' 'mimalloc')
 makedepends=('boost' 'suitesparse' 'samtools' )
-source=($pkgname-$pkgver.tar.gz::https://github.com/Gaius-Augustus/Augustus/archive/v$pkgver.tar.gz
-	"$pkgname.patch::https://github.com/Gaius-Augustus/Augustus/pull/395.patch")
-sha256sums=('5ed6ce6106303b800c5e91d37a250baff43b20824657b853ae04d11ad8bdd686'
-            'f6676c6f9e5fade9adaf6a457fd87c9401a5ebc5f6aa4a87037990dd381afd1d')
+source=($pkgname-$pkgver.tar.gz::https://github.com/Gaius-Augustus/Augustus/archive/v$pkgver.tar.gz)
+sha256sums=('d1c50bb2b2f79c86c1dfa4ef52a5a082d9f4f24cf28f9a3e181207e80eac8757')
 
 prepare() {
   cd $_pkgname-$pkgver
-  patch -p1 < $srcdir/$pkgname.patch
+  find . -name "Makefile" -exec sed -i 's/-std=c++11/-std=c++17/g; s/-std=c++0x/-std=c++17/g' {} +
 }
 
 build() {
   cd $_pkgname-$pkgver
-  make SAMTOOLS=/usr/include/bam PREFIX="$pkgdir"/usr INSTALLDIR=${pkgdir}/usr/lib/augustus
+  make SAMTOOLS=/usr/include/bam auxprogs
+  make SAMTOOLS=/usr/include/bam MIMALLOC=true pgo
+}
+
+check() {
+  cd $_pkgname-$pkgver
+  make unit_test
+  make test
 }
 
 package() {
   cd $_pkgname-$pkgver
   install -d ${pkgdir}/usr/bin
-  make DESTDIR="$pkgdir" PREFIX="$pkgdir"/usr INSTALLDIR=${pkgdir}/usr/lib/augustus install
+  make DESTDIR="$pkgdir" prefix=/usr INSTALLDIR=${pkgdir}/usr/lib/augustus install
 
   # fix broken links
   for bin in {augustus,etraining,prepareAlign,fastBlockSearch}
