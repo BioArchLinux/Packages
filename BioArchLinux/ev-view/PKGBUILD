@@ -2,7 +2,7 @@
 
 pkgname=ev-view
 pkgver=20160216.161212
-pkgrel=4
+pkgrel=5
 pkgdesc="A tool for visualization of evs results."
 arch=(x86_64)
 url="https://github.com/js-arias/ev-view"
@@ -21,7 +21,9 @@ pkgver(){
 
 prepare(){
   cd $srcdir
-  cp Makefile $pkgname/ 
+  cp Makefile $pkgname/
+  # drawTree has no parameters; C23 no longer accepts the extra argument.
+  sed -i 's/drawTree(FALSE)/drawTree()/g' "$pkgname/src/tview.c"
 }
 
 
