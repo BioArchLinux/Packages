@@ -1,7 +1,7 @@
 # Maintainer: Pekka Ristola <pekkarr [at] protonmail [dot] com>
 
 _pkgname=sccomp
-_pkgver=1.8.0
+_pkgver=2.6.0
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -56,8 +56,8 @@ optdepends=(
   r-tidysinglecellexperiment
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('38fa3fb4d650ac6866ba2586deaf34e6')
-b2sums=('0d1374553310470136e97f037c7ac9d4d28768be43409ce7f76e37eba5e7851f6248cf71375078334daf77fa9d7b8249be93d6ff34e08d8bc54430139212903d')
+md5sums=('7db4a6a591006660649eb17638ea3f18')
+b2sums=('4f0041909af7e05859d390a0f18acd0f47a90343d1c9564e466a3e7181b998dfe198c76e2e468e46d67a7fc3db14b33be193387328a7e04a527117eec212db20')
 
 build() {
   mkdir build
