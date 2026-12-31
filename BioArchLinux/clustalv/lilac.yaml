@@ -4,7 +4,7 @@ maintainers:
     email: kuoi@bioarchlinux.org
 pre_build_script: |
   import re
-  if not re.fullmatch(r'(?:19|20)\d{2}', _G.newver):
+  if not isinstance(_G.newver, str) or not re.fullmatch(r'(?:19|20)\d{2}', _G.newver):
       raise ValueError(f'Invalid Clustal V release year: {_G.newver!r}')
   update_pkgver_and_pkgrel(_G.newver)
 post_build_script: |
