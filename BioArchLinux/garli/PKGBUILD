@@ -1,6 +1,6 @@
 pkgname=garli
 pkgver=2.1
-pkgrel=7
+pkgrel=8
 pkgdesc="Phylogenetic analysis of molecular sequence data using the maximum-likelihood criterion"
 arch=('x86_64')
 url="https://github.com/zwickl/garli"
@@ -16,7 +16,8 @@ build() {
   autoheader
   automake --add-missing
   autoreconf --force --install -v
-  ./configure --prefix=/usr -with-ncl=/usr --disable-shared --enable-static
+  CXXFLAGS="$CXXFLAGS -std=gnu++17" \
+    ./configure --prefix=/usr -with-ncl=/usr --disable-shared --enable-static
   make
 }
 
