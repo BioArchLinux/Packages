@@ -3,7 +3,7 @@
 
 pkgname=raxml-ng-mpi
 pkgver=1.2.2
-pkgrel=3
+pkgrel=4
 pkgdesc="A phylogenetic tree inference tool which uses maximum-likelihood (ML) optimality criterion. https://doi.org/10.1093/bioinformatics/btz305"
 url='https://github.com/amkozlov/raxml-ng'
 arch=('x86_64')
@@ -29,5 +29,5 @@ build(){
 }
 package() {
   cd ${srcdir}/raxml-ng/bin
-  install -Dm755 $pkgname "${pkgdir}/usr/bin/${pkgname}"
+  install -Dm755 raxml-ng "${pkgdir}/usr/bin/${pkgname}"
 }
