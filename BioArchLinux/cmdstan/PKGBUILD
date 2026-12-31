@@ -4,7 +4,7 @@
 
 pkgname=cmdstan
 pkgver=2.40.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Command line interface to Stan, a platform for statistical modeling and high-performance statistical computation"
 arch=(x86_64)
 url="https://mc-stan.org/"
