@@ -13,3 +13,5 @@ update_on:
     github: ogotoh/spaln
     use_max_tag: true
     prefix: 'ver.'
+  - source: manual
+    manual: 1
