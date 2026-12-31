@@ -90,7 +90,8 @@ build(){
 }
 
 check(){
-  LD_LIBRARY_PATH="${srcdir}/$_dep-$pkgver/build1/lib" \
+  LD_LIBRARY_PATH="${srcdir}/$_dep-$pkgver/build1/lib:${srcdir}/$pkgname-$pkgver/build1/lib" \
+  PYTHONPATH="${srcdir}/$pkgname-$pkgver/ngs/ngs-python" \
     ctest --test-dir "$pkgname-$pkgver/build1" --output-on-failure \
       -E 'SlowTest_|Test_FasterqDump_Simple|Test_KFile_Stream|Test_WVDB|Test_Kdbmeta_delete|Test_Prefetch_out_dir_and_file|Test_NGS_Python_install'
   ctest --test-dir "$_dep-$pkgver/build1" --output-on-failure \
