@@ -1,0 +1,20 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- cmdstan
+- r-checkmate
+- r-data.table
+- r-jsonlite
+- r-posterior
+- r-processx
+- r-r6
+- r-rlang
+- r-withr
+update_on:
+- source: github
+  github: stan-dev/cmdstanr
+  use_latest_release: true
+  prefix: v
+- alias: r
