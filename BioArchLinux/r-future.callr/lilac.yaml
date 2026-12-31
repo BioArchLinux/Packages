@@ -1,0 +1,17 @@
+build_prefix: extra-x86_64
+maintainers:
+- github: adityaruplaha
+  email: me@adityaruplaha.me
+repo_depends:
+- r-callr
+- r-future
+- r-parallelly
+repo_makedepends:
+- r-future.apply
+- r-listenv
+update_on:
+- source: rpkgs
+  pkgname: future.callr
+  repo: cran
+  md5: true
+- alias: r
