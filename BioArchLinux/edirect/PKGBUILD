@@ -2,7 +2,7 @@
 
 pkgname=edirect
 pkgver=27.0.20261228
-pkgrel=1
+pkgrel=2
 pkgdesc='E-utilities on the Unix Command Line'
 url="https://ftp.ncbi.nlm.nih.gov/entrez/entrezdirect"
 source=("$pkgname-$pkgver.tar.gz::$url/versions/$pkgver/edirect-$pkgver.tar.gz")
@@ -10,6 +10,17 @@ license=('custom: Public Domain')
 arch=(any)
 depends=('python' 'sh' 'perl' 'gzip')
 sha256sums=('64d893924e03c1c00934b7b76a5f065a53cbaec634b32be0f93b75abf6bf9c69')
+
+prepare() {
+  cd "$srcdir/$pkgname"
+  # Avoid ebook-tools' einfo and Mono's xbuild, including internal calls
+  # and command examples. Do not alter API endpoints such as einfo.fcgi,
+  # help filenames, or the einfo option accepted by test-eutils.
+  find . -type f -exec grep -Iq . {} \; \
+    -exec sed -i -E 's/\<(einfo|xbuild)([[:space:]]+-)/\1.ncbi\2/g' {} +
+  mv einfo einfo.ncbi
+  mv xbuild xbuild.ncbi
+}
 
 package(){
   cd $pkgname
