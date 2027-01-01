@@ -2,7 +2,7 @@
 # Contributor: Guoyi Zhang <guoyizhang at malacology dot net>
 
 _pkgname=GenomicDataCommons
-_pkgver=1.38.0
+_pkgver=1.38.1
 pkgname=r-${_pkgname,,}
 pkgver=${_pkgver//-/.}
 pkgrel=1
@@ -44,8 +44,8 @@ optdepends=(
   r-variantannotation
 )
 source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('0a555f6f8b791d1a4ab4fd85f27c4e01')
-b2sums=('d357f141d6fe03e4dc46a345949b09bf104b861da7a2607c945bbf92650268e1e7407184d49674da8ebc07d6c2c35de25c7e7bc558f613fd314eb670547dfa04')
+md5sums=('5e9c10b3fff4adcf45b5226bd3e86418')
+b2sums=('8bcd17bf49577124046e08eca61af7515d367f63166be1c30614c3bce9d109e7fabb1491ab1844161bbc5383eca50526e7558de1fd80227b165f6cd848ab8ef7')
 
 build() {
   mkdir build
