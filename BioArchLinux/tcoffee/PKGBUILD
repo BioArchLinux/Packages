@@ -4,13 +4,13 @@
 # Contributor: Damir Perisa <damir.perisa@bluewin.ch>
 pkgname=tcoffee
 pkgver=13.46.13.4e2b3b0d
-pkgrel=1
+pkgrel=2
 arch=('i686' 'x86_64')
 license=('GPL2')
 pkgdesc="An alignment tool for Protein, DNA and RNA sequences. https://doi.org/10.1006/jmbi.2000.4042"
 url="http://www.tcoffee.org"
 makedepends=('gcc-fortran')
-depends=('gcc-libs')
+depends=('libgcc' 'libstdc++')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/cbcrg/tcoffee/archive/refs/tags/Version_${pkgver}.tar.gz")
 sha256sums=('44f08b8699864cb1dab82d616d994d2a32a1a6644672fb5f68343b2332ce349e')
 
