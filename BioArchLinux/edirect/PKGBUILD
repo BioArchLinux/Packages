@@ -2,13 +2,14 @@
 
 pkgname=edirect
 pkgver=27.0.20261228
-pkgrel=2
+pkgrel=3
 pkgdesc='E-utilities on the Unix Command Line'
 url="https://ftp.ncbi.nlm.nih.gov/entrez/entrezdirect"
 source=("$pkgname-$pkgver.tar.gz::$url/versions/$pkgver/edirect-$pkgver.tar.gz")
 license=('custom: Public Domain')
-arch=(any)
+arch=('x86_64')
 depends=('python' 'sh' 'perl' 'gzip')
+makedepends=('go>=1.27.3')
 sha256sums=('64d893924e03c1c00934b7b76a5f065a53cbaec634b32be0f93b75abf6bf9c69')
 
 prepare() {
@@ -17,22 +18,56 @@ prepare() {
   # and command examples. Do not alter API endpoints such as einfo.fcgi,
   # help filenames, or the einfo option accepted by test-eutils.
   find . -type f -exec grep -Iq . {} \; \
-    -exec sed -i -E 's/\<(einfo|xbuild)([[:space:]]+-)/\1.ncbi\2/g' {} +
+    -exec sed -i -E \
+      -e 's/\<(einfo|xbuild)([[:space:]]+-)/\1.ncbi\2/g' \
+      -e 's|\$pth/help/|$pth/../share/doc/edirect/|g' {} +
   mv einfo einfo.ncbi
   mv xbuild xbuild.ncbi
+
+  # Keep the shell frontends, but use our locally built private executables.
+  local program
+  for program in xtract transmute rchive; do
+    sed -i "s|^compiled=.*|compiled=\"\\\$pth/../lib/edirect/$program\"|" "$program"
+  done
+}
+
+build() {
+  cd "$srcdir/$pkgname/cmd"
+  export CGO_ENABLED=0 GOTOOLCHAIN=local GOPATH="$srcdir/go"
+  mkdir -p "$srcdir/build"
+  local program
+  for program in xtract transmute rchive; do
+    go build -mod=readonly -trimpath -buildvcs=false -ldflags='-s -w' \
+      -o "$srcdir/build/$program" "$program.go"
+  done
+}
+
+check() {
+  [[ $(printf '<a><b>1</b></a>\n' |
+    "$srcdir/build/xtract" -pattern a -element b) == 1 ]]
+  "$srcdir/build/transmute" -version
+  "$srcdir/build/rchive" -version
 }
 
 package(){
-  cd $pkgname
-  for file in $(find . -type f -executable)
-do
-  install -Dm755 $file $pkgdir/usr/bin/$file
-done
+  cd "$srcdir/$pkgname"
+  local file program
+  while IFS= read -r -d '' file; do
+    install -Dm755 "$file" "$pkgdir/usr/bin/${file#./}"
+  done < <(find . -type f -executable \
+    ! -path './cmd/*' ! -path './eutils/*' -print0)
 
-  mkdir -p $pkgdir/usr/share/doc/$pkgname
-  cd help
-  for hlp in $(ls *)
-do 
-  install -Dm644 $hlp $pkgdir/usr/share/doc/$pkgname/$hlp
-done
+  for program in xtract transmute rchive; do
+    install -Dm755 "$srcdir/build/$program" "$pkgdir/usr/lib/edirect/$program"
+  done
+  for file in help/*; do
+    install -Dm644 "$file" "$pkgdir/usr/share/doc/$pkgname/${file##*/}"
+  done
+  for file in data/*; do
+    install -Dm644 "$file" "$pkgdir/usr/share/$pkgname/data/${file##*/}"
+  done
+  # Go helpers locate help and transliteration data beside their executable.
+  ln -s ../../share/doc/edirect "$pkgdir/usr/lib/edirect/help"
+  ln -s ../../share/edirect/data "$pkgdir/usr/lib/edirect/data"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
