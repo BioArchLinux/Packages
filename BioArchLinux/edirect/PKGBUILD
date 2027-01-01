@@ -2,7 +2,7 @@
 
 pkgname=edirect
 pkgver=27.0.20261228
-pkgrel=3
+pkgrel=4
 pkgdesc='E-utilities on the Unix Command Line'
 url="https://ftp.ncbi.nlm.nih.gov/entrez/entrezdirect"
 source=("$pkgname-$pkgver.tar.gz::$url/versions/$pkgver/edirect-$pkgver.tar.gz")
