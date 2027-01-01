@@ -29,6 +29,7 @@ repo_depends:
 - r-tidyr
 - r-tidyselect
 repo_makedepends:
+- r-loo
 - r-testthat
 - r-tidyseurat
 update_on:

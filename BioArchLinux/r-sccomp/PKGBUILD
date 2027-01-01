@@ -40,6 +40,7 @@ depends=(
 makedepends=(
 )
 checkdepends=(
+  r-loo
   r-testthat
   r-tidyseurat
 )
@@ -57,9 +58,18 @@ optdepends=(
   r-tidyseurat
   r-tidysinglecellexperiment
 )
-source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz")
-md5sums=('7db4a6a591006660649eb17638ea3f18')
-b2sums=('4f0041909af7e05859d390a0f18acd0f47a90343d1c9564e466a3e7181b998dfe198c76e2e468e46d67a7fc3db14b33be193387328a7e04a527117eec212db20')
+source=("https://bioconductor.org/packages/release/bioc/src/contrib/${_pkgname}_${_pkgver}.tar.gz"
+        "fix-stan-models.patch")
+md5sums=('7db4a6a591006660649eb17638ea3f18'
+         '6b3fba69d57f420e43f978253c134a9a')
+b2sums=('4f0041909af7e05859d390a0f18acd0f47a90343d1c9564e466a3e7181b998dfe198c76e2e468e46d67a7fc3db14b33be193387328a7e04a527117eec212db20'
+        '3474eb69e1c2d05e9871a7129e0fb672d4bbef97ff93f9ce97b6912c31b6d1803a3d54ef12a6fc8e40a41929c2e7130abcb70b68511fdff318e3113e46fdbce5')
+
+prepare() {
+  # https://github.com/MangiolaLaboratory/sccomp/issues/313
+  # https://github.com/MangiolaLaboratory/sccomp/pull/312
+  patch -d "$_pkgname" -Np1 < fix-stan-models.patch
+}
 
 build() {
   mkdir build
