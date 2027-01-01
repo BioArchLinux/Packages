@@ -5,7 +5,7 @@
 
 _base=SYMPHONY
 pkgname=coin-or-${_base,,}
-pkgver=5.7.3
+pkgver=5.7.4
 pkgrel=1
 pkgdesc="COIN-OR solver for mixed-integer linear programs (MILPs)"
 arch=(x86_64)
@@ -18,7 +18,7 @@ depends=(
   coin-or-osi
 )
 source=("$_base-releases-$pkgver.tar.gz::$url/archive/releases/$pkgver.tar.gz")
-sha512sums=('9f3c4f3df8ef00618af7a593a48dca8ce312ae8b418fd6e8b754d2e716b7b8b8dbbd6c1a9fef53e04cc70aa523de66a49481943ed2d44defc3476932d2a37dda')
+sha512sums=('20448f36d5cec2899e85292d4459b37f9031b49f292b79f9c2f61a00b5d325b7140b4fa59cfec4a42fcc2a0a59efd123e975dcdf5431a091008316d9d44f8813')
 
 build() {
   cd "$_base-releases-$pkgver/$_base"
