@@ -3,12 +3,12 @@
 
 pkgname=avida
 pkgver=2.14.0
-pkgrel=2
+pkgrel=3
 pkgdesc="A software platform to study evolution of digital organisms"
 arch=('i686' 'x86_64')
 url="https://github.com/devosoft/avida"
 license=('GPL3' 'custom')
-depends=('gcc-libs' 'ncurses')
+depends=('libgcc' 'libstdc++' 'ncurses')
 makedepends=('cmake' 'git')
 source=("avida-$pkgver.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz"
 "apto::git+https://github.com/dmbryson/apto.git"
